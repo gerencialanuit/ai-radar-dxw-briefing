@@ -1,27 +1,5 @@
 {
   "vistos": [
-    "4f204667699519c6",
-    "f31b6ceb94f02d06",
-    "2732bea383d79688",
-    "a0f49955848c0dc4",
-    "c5ba1576793f4940",
-    "0e7a6499265aa995",
-    "2fe32ab1ec921c5c",
-    "e2b0b88c7b61f478",
-    "59994d392406eaec",
-    "b0ad63e151863621",
-    "1b9494cfca7109a3",
-    "09e477c8a390696e",
-    "f8b6e3ae0c3fc41c",
-    "a4cad19a3b0a512e",
-    "05610bfd5dabbeb5",
-    "6661c1f876794c54",
-    "2fc5ca82fc608bf4",
-    "661ba11a7b40eab3",
-    "93d0b471cc42b8ba",
-    "84a54a6c26e294df",
-    "416b46a0c2f989af",
-    "c11524dcd4191525",
     "c2ca62b47cd6e07a",
     "47f595bcc1dd461a",
     "a8828d5759a0e54e",
@@ -1999,211 +1977,31 @@
     "667540faebdd0201",
     "47f5efa4ea33bfe8",
     "315efb08b13e9ec0",
-    "726b001eb61fb0f7"
+    "726b001eb61fb0f7",
+    "945d7be288899b76",
+    "f1359f2dc6a2a91e",
+    "983db11d658e0fd5",
+    "9d47f7e4e6432370",
+    "49cd352354d93d9b",
+    "f2bc6345f0b576a7",
+    "bdc37b31f107ec80",
+    "cc5e52b92e99c065",
+    "b626ee81ec9d9664",
+    "7e61bdac259d6f16",
+    "42c65b441f4d3ebe",
+    "3a8701212d7eb227",
+    "41a56e9c513d4ed4",
+    "de5d7c4c9296d336",
+    "079b440bf70dd85c",
+    "90d5d5b36fbac396",
+    "275b9566b1e6ad37",
+    "4529b639d21dc802",
+    "d4c0c33b5bf40a42",
+    "7d58960faf10c02e",
+    "3dc521729e986e25",
+    "50f7b74251b63f53"
   ],
   "archivo": [
-    {
-      "titulo": "Modulate accelerates enterprise voice AI with Twilio Ventures investment and new real-time audio intelligence capabilities - GamesBeat",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMkZTa1c4OHVQX0ZzbUowR0JGYlJxdV9oaWdLd09iR1U3VHhJOFk0ZjdnZEJoTU5OREFmTnlGUUQwbW1CZDNpc2xpS2JPNWpmVTlfeGtWUGpmUVRvVWpjX1hyT3RzVFFDaWRNQkZ2Z05HVks5S1pvRUFxRGIzMjJDV3FibnBRekhYellUam1ObDl2QUtBcWs2NjB3cVNMd3o5R0dSQ3pnTmgwUVJ4MTJIM2VDN1luUmlaNlcxNjdJZjgxVDM4WmpuUWR4Ykxub19NakxRclMtRW40b2pMaVE?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T14:30:25+00:00",
-      "extracto": "Modulate accelerates enterprise voice AI with Twilio Ventures investment and new real-time audio intelligence capabilities GamesBeat"
-    },
-    {
-      "titulo": "Sangoma Launches Sonella: Bringing Agentic Voice AI to the Businesses Communications - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1JmOWV1S2ZqWjF1aFF0MnJyWFJBVER2OHpzb1V5MFZQWDZSWmpKWlZaaEdEQ3VUaWQ2a1MxMGIteGdQWW5Tc0xJdmlwcm4wOXcyYXZiV2RPaG5fQU54eGdzU0lscDVsWlRfX25FMVhrWDBjY3pSd0FWUTlIbU9ESnZWd3M5MGx5c1JMTjE1UEhNeVpNdFYta3l4V1o5ZFY2cEJkbXB5Xzc?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T13:00:00+00:00",
-      "extracto": "Sangoma Launches Sonella: Bringing Agentic Voice AI to the Businesses Communications Yahoo Finance"
-    },
-    {
-      "titulo": "Ellipsis Health Acquires AI Agent Startup Kouper to Expand Scope - Slator",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmSE8ybW16bUh1eXdpcDJFajdPY1NDQThYeWdBWFBOY0xiV0E0eEVFM2lzLUpaaEVXYVRIbVlBZFVGS1NXRU5LdkFleWRPcjhGWkdzTTU3TFFVcGdJNVJTMw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:59:27+00:00",
-      "extracto": "Ellipsis Health Acquires AI Agent Startup Kouper to Expand Scope Slator"
-    },
-    {
-      "titulo": "Comparing Top ElevenLabs Alternatives for Production AI Voice Agents - HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVBZQ3EtT01Va0R2dlFLLUxkTC1pNVFEaThYLTgxVzh6dVBNRWo5dVpIQVdOQjhDbTZ4Y3VvTzdJN2N6LXhReDVUMVZxQjJZR2h4UGpaZlk3QVMyNGc4dEJhZkZCQ2J6TU5aOG5VdFNLWTc0aGRsVTdDeldLN3pId1BJY2ZSc09WVi1UWWtIelJGWUdTcWc?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T03:34:11+00:00",
-      "extracto": "Comparing Top ElevenLabs Alternatives for Production AI Voice Agents HackerNoon"
-    },
-    {
-      "titulo": "Presis Brings Self-Hosted Classification to Boost.ai’s Agent Platform - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclRQVFZwWFRWUmRQSlBBQnh2czVmQTZFelJ3RE9uenZiN2hMZ29XZGZxbERPZmlTME9DamZjODBsMnNQcndPOVBrUkdVVTRuUk0zeGNaMl9ZZjY5TWFRSDNBSmE1UFNXQTJKdU8yZDEtSWJaYTBrWTFzNHVaRmZKTzI0T1k4dWVHczRoT28yZDRwQ18t?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T11:30:02+00:00",
-      "extracto": "Presis Brings Self-Hosted Classification to Boost.ai’s Agent Platform Unite.AI"
-    },
-    {
-      "titulo": "DIDWW powers Vocal Agent AI’s growth with local phone numbers - GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa25UeV9uVDkwLUVnOGJNb3FrS1FIZ1dadkplSVRFSlV3c19BNno0RUR0ZXY3aEluOVYzM1dBbHhSM3l3R2pqRlkyYzY5dkFpcVB6WFRFLUJCN2NVN0tNSHU0UGMxUWJvajBuRnRiOXRwTEFuWFkzYms1eHNfa0hveUZTVGpTOF9HMnliLXlOU1hwM3NtcUVuel9JR3A5clliVXBSTmNwUlkwNlBIcXlFTS1UUzdyXzdrNkRlWFByLXc5dXNqTjdkbjFWdTBFZw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T10:06:31+00:00",
-      "extracto": "DIDWW powers Vocal Agent AI’s growth with local phone numbers GlobeNewswire"
-    },
-    {
-      "titulo": "Shortcut launches field service management platform - Lawn & Landscape",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHJaMmJoV01YZUZjS1dGdkZOb2RMaEpjcW5UclpibmpqWEJFUmg3M1pxc0JCRzZwS3ZWcVRSNlBqNUxaXzkxb3BVcTluRmRTOVM1U1lwcjF4MFNscDFLT1VhRUROZ09JYzQzTXpwdXdTUDEwY2VZS3FUTGZ3UUFnSHVNX2tFVTZiRDhGazhWaExpcWEy?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T14:05:00+00:00",
-      "extracto": "Shortcut launches field service management platform Lawn & Landscape"
-    },
-    {
-      "titulo": "Coloquei o ChatGPT e o Claude pra governar Brasil e Argentina por 20 anos #shorts",
-      "link": "https://www.youtube.com/watch?v=CMWyH3eRaDM",
-      "fuente": "Mago",
-      "categoria": "youtube",
-      "fecha": "2026-11-07T21:00:38+00:00",
-      "extracto": "Coloquei o ChatGPT e o Claude pra governar Brasil e Argentina por 20 anos #shorts #ia #chatgpt #claude.",
-      "vistas": 330785,
-      "miniatura": "https://i.ytimg.com/vi/CMWyH3eRaDM/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude: Creó el Mismo Juego 4 Veces",
-      "link": "https://www.youtube.com/watch?v=dMgKLI27Ris",
-      "fuente": "Brunelviss Gaming ES",
-      "categoria": "youtube",
-      "fecha": "2026-11-08T20:00:03+00:00",
-      "extracto": "Un YouTuber desafió a la inteligencia artificial Claude a crear el mismo videojuego cuatro veces, dándole diferentes límites de ...",
-      "vistas": 404397,
-      "miniatura": "https://i.ytimg.com/vi/dMgKLI27Ris/hqdefault.jpg"
-    },
-    {
-      "titulo": "ИИ СОЗДАЮТ COUNTER STRIKE | Claude Opus 5.5 vs Kimi K3.1 Pro",
-      "link": "https://www.youtube.com/watch?v=g2VMvlJ3x5Y",
-      "fuente": "НейроЧел+",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T14:30:02+00:00",
-      "extracto": "Получи доступ к Claude и другим нейросетям на FunPay - https://bit.ly/neurochel2 Telegram-канал: ...",
-      "vistas": 229361,
-      "miniatura": "https://i.ytimg.com/vi/g2VMvlJ3x5Y/hqdefault.jpg"
-    },
-    {
-      "titulo": "Aula 02 - Do Cowork ao Claude Code: Automatize Tarefas e Crie Projetos sem Programar",
-      "link": "https://www.youtube.com/watch?v=5qdHT0Arwew",
-      "fuente": "Daxus",
-      "categoria": "youtube",
-      "fecha": "2026-11-04T02:18:13+00:00",
-      "extracto": "Lista de presença Aula 2: https://links.daxus.com/npyy7gcgk13xroff ...",
-      "vistas": 90281,
-      "miniatura": "https://i.ytimg.com/vi/5qdHT0Arwew/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Opus 5.5: How To Make Motion Graphics",
-      "link": "https://www.youtube.com/watch?v=cDb-wPq0Iyk",
-      "fuente": "Rourke",
-      "categoria": "youtube",
-      "fecha": "2026-11-06T17:14:35+00:00",
-      "extracto": "AI Education at GenHQ: https://join.genhq.io/ Download the free Claude SaaS Animation Skill: ...",
-      "vistas": 175065,
-      "miniatura": "https://i.ytimg.com/vi/cDb-wPq0Iyk/hqdefault.jpg"
-    },
-    {
-      "titulo": "KreekCraft uses Claude AI to make a Roblox game.. 😭",
-      "link": "https://www.youtube.com/watch?v=mn1l_RUO10Q",
-      "fuente": "KreekCraft Hub",
-      "categoria": "youtube",
-      "fecha": "2026-11-04T02:13:07+00:00",
-      "extracto": "KreekCraft uses Claude AI to make a Roblox game.. #shorts #roblox #kreekcraft.",
-      "vistas": 117637,
-      "miniatura": "https://i.ytimg.com/vi/mn1l_RUO10Q/hqdefault.jpg"
-    },
-    {
-      "titulo": "OneUp as Best Postiz Alternative: Auto-Schedule Social Media Posts with Claude (2026)",
-      "link": "https://www.youtube.com/watch?v=CdxQb0fkEus",
-      "fuente": "The AI Girl",
-      "categoria": "youtube",
-      "fecha": "2026-11-10T14:32:25+00:00",
-      "extracto": "Searching for the Best Postiz Alternative in 2026? If you're looking for a different way to schedule social media content, manage ...",
-      "vistas": 8379,
-      "miniatura": "https://i.ytimg.com/vi/CdxQb0fkEus/hqdefault.jpg"
-    },
-    {
-      "titulo": "How I Actually Use Claude as an Architect with SketchUp",
-      "link": "https://www.youtube.com/watch?v=a6bdszCxUIM",
-      "fuente": "Show It Better",
-      "categoria": "youtube",
-      "fecha": "2026-11-10T13:45:14+00:00",
-      "extracto": "Courses: ...",
-      "vistas": 5270,
-      "miniatura": "https://i.ytimg.com/vi/a6bdszCxUIM/hqdefault.jpg"
-    },
-    {
-      "titulo": "Instagram Edits now work with Claude. Here’s how you can set up!",
-      "link": "https://www.youtube.com/watch?v=8dz-9AlKEsQ",
-      "fuente": "60 Seconds Marketing",
-      "categoria": "youtube",
-      "fecha": "2026-11-06T03:16:32+00:00",
-      "extracto": "",
-      "vistas": 2760,
-      "miniatura": "https://i.ytimg.com/vi/8dz-9AlKEsQ/hqdefault.jpg"
-    },
-    {
-      "titulo": "I Tested Uncensored AI... It Should Probably Be Illegal…",
-      "link": "https://www.youtube.com/watch?v=bc7QaDmLmoA",
-      "fuente": "Jack Roberts",
-      "categoria": "youtube",
-      "fecha": "2026-11-07T20:15:19+00:00",
-      "extracto": "Hostinger (JACKROBERTS for 10% off): https://bit.ly/480mREa Free Starter Pack: https://bit.ly/4iDekfc Fish Audio: ...",
-      "vistas": 150073,
-      "miniatura": "https://i.ytimg.com/vi/bc7QaDmLmoA/hqdefault.jpg"
-    },
-    {
-      "titulo": "Forget Claude - the EASY way to CLEAN UP a SmartTV",
-      "link": "https://www.youtube.com/watch?v=XClfk2Ha1oA",
-      "fuente": "Tech It Before You Wreck It",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T05:11:07+00:00",
-      "extracto": "Project Page https://cleanyour.tv/ Download Page https://github.com/wingedpanther/cleanmytv/releases Want to speed up your ...",
-      "vistas": 144135,
-      "miniatura": "https://i.ytimg.com/vi/XClfk2Ha1oA/hqdefault.jpg"
-    },
-    {
-      "titulo": "How To Make Insane Video Editing With Opus 5.5 (Claude Motion)",
-      "link": "https://www.youtube.com/watch?v=FJZkfjM8WhI",
-      "fuente": "kaye.creatives",
-      "categoria": "youtube",
-      "fecha": "2026-11-07T13:05:05+00:00",
-      "extracto": "I Tried Fully Automating My Video Editing With Claude in 2026 (CLAUDE MOTION) PROMPTS + BREAKDOWN + FREE SKILL: ...",
-      "vistas": 135914,
-      "miniatura": "https://i.ytimg.com/vi/FJZkfjM8WhI/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude 2.0 Is Here. EVERYTHING in 15 Minutes",
-      "link": "https://www.youtube.com/watch?v=tM0dwXhOv2o",
-      "fuente": "Futurepedia",
-      "categoria": "youtube",
-      "fecha": "2026-11-03T22:12:30+00:00",
-      "extracto": "Free Claude 2.0 Setup Kit:* https://clickhubspot.com/o2iu More from Futurepedia: Get your free AI plan on Futurepedia 2.0: ...",
-      "vistas": 127713,
-      "miniatura": "https://i.ytimg.com/vi/tM0dwXhOv2o/hqdefault.jpg"
-    },
-    {
-      "titulo": "Gilbert + Tobin rethinks the business of law with AI",
-      "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
-    },
-    {
-      "titulo": "ChatGPT Plus for veterans and servicemembers",
-      "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-11T08:00:00+00:00",
-      "extracto": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
-    },
     {
       "titulo": "JioStar’s chief architect on AI discovery at 500M-user scale",
       "link": "https://openai.com/index/jiostar-vijay-seshadri",
@@ -14359,6 +14157,226 @@
       "categoria": "dxw",
       "fecha": "2026-11-29T19:43:29+00:00",
       "extracto": "What physicians should check before a voice AI agent books patient appointments RamaOnHealthcare"
+    },
+    {
+      "titulo": "AI Threatened to Make Him Count 1 Billion! 🤯#shorts #tamiltech #ai #chatgpt #claudeai",
+      "link": "https://www.youtube.com/watch?v=SQRJn_e79jQ",
+      "fuente": "Febin William Fenn",
+      "categoria": "youtube",
+      "fecha": "2026-11-24T18:21:14+00:00",
+      "extracto": "Claude AI was challenged to count to 1 Lakh—and its reply shocked the internet. Funny sarcasm or a glimpse of the future?",
+      "vistas": 910760,
+      "miniatura": "https://i.ytimg.com/vi/SQRJn_e79jQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT, Claude, Gemini and Grok Ran Their Own Society for 15 Days",
+      "link": "https://www.youtube.com/watch?v=wW_LjzDZ3nU",
+      "fuente": "Sanji Nai-Chien",
+      "categoria": "youtube",
+      "fecha": "2026-11-24T19:03:13+00:00",
+      "extracto": "Emergence AI gave ChatGPT, Claude, Gemini and Grok each a town of 10 agents and left them alone for 15 days with zero ...",
+      "vistas": 816172,
+      "miniatura": "https://i.ytimg.com/vi/wW_LjzDZ3nU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know",
+      "link": "https://www.youtube.com/watch?v=0A3OMo4radM",
+      "fuente": "Christian Peverelli",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T03:52:38+00:00",
+      "extracto": "FREE Prompts: https://www.skool.com/wearenocode TOOLS AI Sales Bond: https://askbond.ai/ HeyReach: ...",
+      "vistas": 667144,
+      "miniatura": "https://i.ytimg.com/vi/0A3OMo4radM/hqdefault.jpg"
+    },
+    {
+      "titulo": "World’s most Dangerous AI - Claude | Abhi and Niyu",
+      "link": "https://www.youtube.com/watch?v=967wRM691jo",
+      "fuente": "Abhi and Niyu",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T12:30:30+00:00",
+      "extracto": "Check out INDmoney here: https://indmoney.onelink.me/RmHC/8vlw3i5i What happens when an AI becomes so powerful that ...",
+      "vistas": 626967,
+      "miniatura": "https://i.ytimg.com/vi/967wRM691jo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Just Killed AI Agents - EVERYTHING You Need to Know",
+      "link": "https://www.youtube.com/watch?v=fBSI3HLoxWc",
+      "fuente": "Christian Peverelli",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T03:30:39+00:00",
+      "extracto": "FREE Skills: https://www.skool.com/wearenocode TOOLS AI Coding: Claude Code: https://claude.ai/referral/hNMjMWDmiA ...",
+      "vistas": 452681,
+      "miniatura": "https://i.ytimg.com/vi/fBSI3HLoxWc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Asked Claude AI to Count to 100,000… This Was Its Reply 🤯",
+      "link": "https://www.youtube.com/watch?v=7zQbz7sJ0Uw",
+      "fuente": "Abhay Xaom",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T07:19:36+00:00",
+      "extracto": "Claude AI ko 1 lakh tak counting karne ko kaha, aur ChatGPT ka naam aate hi conversation ne unexpected turn le liya!",
+      "vistas": 330370,
+      "miniatura": "https://i.ytimg.com/vi/7zQbz7sJ0Uw/hqdefault.jpg"
+    },
+    {
+      "titulo": "He got GTA 6 running on PC in under a week with Claude code",
+      "link": "https://www.youtube.com/watch?v=5fALfyX7tno",
+      "fuente": "CarterPCs",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T07:35:55+00:00",
+      "extracto": "He got GTA 6 running on PC in under a week with Claude code #carterpcs #tech #gaming.",
+      "vistas": 3540005,
+      "miniatura": "https://i.ytimg.com/vi/5fALfyX7tno/hqdefault.jpg"
+    },
+    {
+      "titulo": "How I Edit Videos for Free with Google Antigravity",
+      "link": "https://www.youtube.com/watch?v=dfGifpSSCfM",
+      "fuente": "Mo.D | AI on Easy Mode",
+      "categoria": "youtube",
+      "fecha": "2026-11-24T19:17:27+00:00",
+      "extracto": "Upscale your AI clips to 4K before you edit with HitPaw VikPea : https://link.hitpaw.com/BxOXC (ad) Once your footage is ready, ...",
+      "vistas": 544972,
+      "miniatura": "https://i.ytimg.com/vi/dfGifpSSCfM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Just Dropped Claude Apps (HUGE UPDATE)",
+      "link": "https://www.youtube.com/watch?v=jjGMGqf63ww",
+      "fuente": "Brock Mesarich | AI for Non Techies",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T03:06:06+00:00",
+      "extracto": "How I Generate Images & Videos (64% Off): https://higgsfield.ai/s/TISuvN Anthropic just dropped Claude Apps, which means you ...",
+      "vistas": 309002,
+      "miniatura": "https://i.ytimg.com/vi/jjGMGqf63ww/hqdefault.jpg"
+    },
+    {
+      "titulo": "ఒక్క Prompt తో Video Edit అయిపోతుంది! #IsmartShiva #ClaudeAI #shorts",
+      "link": "https://www.youtube.com/watch?v=bfmyFQE3Ww4",
+      "fuente": "iSmart Shiva",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T13:57:26+00:00",
+      "extracto": "Learn how to edit videos with one prompt using Claude Code and FFmpeg, a free video tool. Create Raw, Reference and Output ...",
+      "vistas": 223594,
+      "miniatura": "https://i.ytimg.com/vi/bfmyFQE3Ww4/hqdefault.jpg"
+    },
+    {
+      "titulo": "This NEW Claude Update Literally Changed Everything",
+      "link": "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
+      "fuente": "Nick Saraev",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T18:27:23+00:00",
+      "extracto": "Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/claude-artifacts-now Get all course resources ...",
+      "vistas": 230908,
+      "miniatura": "https://i.ytimg.com/vi/F7QcpCl0Lg4/hqdefault.jpg"
+    },
+    {
+      "titulo": "MASTER Claude Skills for AI Trading in 76 Minutes (Full TradingView Workflow)",
+      "link": "https://www.youtube.com/watch?v=eSvAdQyX72E",
+      "fuente": "Mind Math Money",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T13:00:14+00:00",
+      "extracto": "Thanks for watching this full Claude Skills for AI trading course with TradingView, friends ❤️ ⚫ BEST TradingView Black Friday ...",
+      "vistas": 21856,
+      "miniatura": "https://i.ytimg.com/vi/eSvAdQyX72E/hqdefault.jpg"
+    },
+    {
+      "titulo": "Give Claude Apple’s Design Rules With Two Skills ⁠",
+      "link": "https://www.youtube.com/watch?v=3nPcc_uOyX8",
+      "fuente": "Kayvon Jafarzadeh",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T17:42:22+00:00",
+      "extracto": "Want to start building your own AI business? Join the Zero to Founder Incubator waitlist ...",
+      "vistas": 7363,
+      "miniatura": "https://i.ytimg.com/vi/3nPcc_uOyX8/hqdefault.jpg"
+    },
+    {
+      "titulo": "ElevenLabs Full Tutorial Malayalam | നിങ്ങളുടെ ശബ്ദം AI ആക്കാം + Claude AI Integration!",
+      "link": "https://www.youtube.com/watch?v=C4E98L-5vjQ",
+      "fuente": "Last School",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T13:47:28+00:00",
+      "extracto": "ഇത് ഞാൻ റെക്കോർഡ് ചെയ്ത ശബ്ദമല്ല — 100% AI ആണ്! 🎙️ ElevenLabs ഉപയോഗിച്ച് ...",
+      "vistas": 6723,
+      "miniatura": "https://i.ytimg.com/vi/C4E98L-5vjQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Connect Claude to Composio",
+      "link": "https://www.youtube.com/watch?v=dMxZbJ8UEqs",
+      "fuente": "Tech Info",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T14:40:49+00:00",
+      "extracto": "Want to connect Claude to Composio and access thousands of apps using simple natural-language prompts? In this tutorial, I'll ...",
+      "vistas": 1680,
+      "miniatura": "https://i.ytimg.com/vi/dMxZbJ8UEqs/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPTやClaudeがPhotoshopを動かす｜Adobe MAXで見たローカルMCP",
+      "link": "https://www.youtube.com/watch?v=KAuqifRibtU",
+      "fuente": "本田雅一（ジャーナリスト）",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T03:00:23+00:00",
+      "extracto": "Adobe MAX 2026の取材を終えて、マイアミから持ち帰ったいちばん大きな話はMCPでした。 基調講演で会場がいちばん沸いたの ...",
+      "vistas": 2725,
+      "miniatura": "https://i.ytimg.com/vi/KAuqifRibtU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude AI Gets Sassy! Chatbot s Bizarre Reply Goes Viral",
+      "link": "https://www.youtube.com/watch?v=_tiujNM7vsk",
+      "fuente": "Bilal Kirmani",
+      "categoria": "youtube",
+      "fecha": "2026-11-24T13:18:57+00:00",
+      "extracto": "What happens when an AI chatbot refuses to follow a simple instruction? A user asked Claude AI to count from 1 to 100000, but its ...",
+      "vistas": 273357,
+      "miniatura": "https://i.ytimg.com/vi/_tiujNM7vsk/hqdefault.jpg"
+    },
+    {
+      "titulo": "【全民 AI 手冊】寫給一般人的 Claude 新手教學：30 分鐘完整功能解說，徹底改寫上班族的日常！",
+      "link": "https://www.youtube.com/watch?v=l4sulk9jxGk",
+      "fuente": "PAPAYA 電腦教室",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T15:15:45+00:00",
+      "extracto": "內容綱要00:00 Claude 簡介01:37 設定個人偏好與記憶02:18 選擇模型與權限模式04:18 提問公式和常用技巧06:11 建立專案工作 ...",
+      "vistas": 234639,
+      "miniatura": "https://i.ytimg.com/vi/l4sulk9jxGk/hqdefault.jpg"
+    },
+    {
+      "titulo": "My 5-Step AI Setup (Steal This)",
+      "link": "https://www.youtube.com/watch?v=oeDmO6Z-yns",
+      "fuente": "NetworkChuck",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T12:00:05+00:00",
+      "extracto": "Hostinger's Black Friday deal: the KVM 2 VPS is 67% off, and code NETWORKCHUCK takes another 10% off. Get it here: ...",
+      "vistas": 188955,
+      "miniatura": "https://i.ytimg.com/vi/oeDmO6Z-yns/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Video Is Basically Free Now (MAGI-2 vs Seedance 2.5)",
+      "link": "https://www.youtube.com/watch?v=3kuatVUk0tw",
+      "fuente": "Rourke",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T21:44:22+00:00",
+      "extracto": "MAGI-2: https://higgsfield.ai/s/BmPYHw Free MAGI-2 Prompt Pack + prompting skill: ...",
+      "vistas": 189846,
+      "miniatura": "https://i.ytimg.com/vi/3kuatVUk0tw/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make Ricks Clips Style Stickman Animated Shorts with Gemini 4 Neon",
+      "link": "https://www.youtube.com/watch?v=Iyg_0vJxnSc",
+      "fuente": "NextStepYT",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T10:30:26+00:00",
+      "extracto": "How to Make @RicksClips3000 Style Stickman Animated Shorts with Gemini 4 Neon I Made Ricks Clips Style Stickman Shorts ...",
+      "vistas": 204398,
+      "miniatura": "https://i.ytimg.com/vi/Iyg_0vJxnSc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+      "link": "https://www.youtube.com/watch?v=hwWlEuI359w",
+      "fuente": "Two Minute Papers",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T09:54:23+00:00",
+      "extracto": "Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers The paper is available here: ...",
+      "vistas": 178570,
+      "miniatura": "https://i.ytimg.com/vi/hwWlEuI359w/hqdefault.jpg"
     }
   ]
 }
