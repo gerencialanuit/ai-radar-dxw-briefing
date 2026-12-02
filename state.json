@@ -1,20 +1,5 @@
 {
   "vistos": [
-    "edd7e5b64cdd9293",
-    "9ad243b2a04aa901",
-    "9fbeb592feb13ad8",
-    "1a93ae690d673880",
-    "ec153425841be1d2",
-    "e59e6fe72c14a184",
-    "870f1ab9de8915d1",
-    "60dd03ae5b6086d0",
-    "9f1d370126c3e75a",
-    "68e98ccfcc36b3a8",
-    "7652d50a3ddf5689",
-    "d5fae3d40693a633",
-    "671c2ff00f8fb47e",
-    "592bee4778ff59e0",
-    "b16957cd43448e81",
     "9fb1a87910549cce",
     "db79422004368f2a",
     "412c617329552499",
@@ -1999,139 +1984,24 @@
     "1b52b5a0f2f4008f",
     "4279e07289491958",
     "f8de722cf76b068b",
-    "d324a5d41c90cb83"
+    "d324a5d41c90cb83",
+    "f37b3349d1aeb609",
+    "afb31ce4460a081a",
+    "821f4f4a1247012e",
+    "dba9b67dc656964f",
+    "f2887f743ed1f130",
+    "84c1abf2196fedb4",
+    "7b88afe2611145de",
+    "012c7778843e0ae5",
+    "d3d84155ef34f645",
+    "d5ea20b7a6a4f04e",
+    "27c5f3aa4d55d7fa",
+    "d82066a57c7f0892",
+    "8a87bd59b79b73ce",
+    "74a7b7fa294d2314",
+    "c0bb5b630ce316f1"
   ],
   "archivo": [
-    {
-      "titulo": "Build ANY Faceless YouTube Channel with Claude (Free Automation)",
-      "link": "https://www.youtube.com/watch?v=501Qx_z44Ho",
-      "fuente": "Nafay 3D",
-      "categoria": "youtube",
-      "fecha": "2026-11-09T10:39:49+00:00",
-      "extracto": "Automate the whole process with Zapier for FREE: https://zc.s.gy/Pt9Tdx Build ANY faceless YouTube channel with Claude and ...",
-      "vistas": 118851,
-      "miniatura": "https://i.ytimg.com/vi/501Qx_z44Ho/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Video Editing (Step by Step) - Edit Capcut Videos Using Claude 💀 #claude #capcut",
-      "link": "https://www.youtube.com/watch?v=NPEpZSbJnuk",
-      "fuente": "TechCM",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T06:24:18+00:00",
-      "extracto": "",
-      "vistas": 95694,
-      "miniatura": "https://i.ytimg.com/vi/NPEpZSbJnuk/hqdefault.jpg"
-    },
-    {
-      "titulo": "How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE)",
-      "link": "https://www.youtube.com/watch?v=-fgNFJCQZGk",
-      "fuente": "Mark Ai Guy",
-      "categoria": "youtube",
-      "fecha": "2026-11-09T01:30:01+00:00",
-      "extracto": "Want to create entertaining 2D stickman animation videos with 3D-style backgrounds, just like the videos from Rick's Clips?",
-      "vistas": 99615,
-      "miniatura": "https://i.ytimg.com/vi/-fgNFJCQZGk/hqdefault.jpg"
-    },
-    {
-      "titulo": "How To Use Claude for Video Editing Like the Top 1%",
-      "link": "https://www.youtube.com/watch?v=aYinU4Ja_88",
-      "fuente": "Zinho Automates",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T16:03:35+00:00",
-      "extracto": "How To Use Claude for Video Editing Like the Top 1%. Try Claude x Higgsfield (with discount): ...",
-      "vistas": 96994,
-      "miniatura": "https://i.ytimg.com/vi/aYinU4Ja_88/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude AI Made This 3D Animation With Code (Free Skill Included)",
-      "link": "https://www.youtube.com/watch?v=rzxeaKXTiQA",
-      "fuente": "The Wealthy AI",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T13:59:28+00:00",
-      "extracto": "Learn how to create 3D animated videos with Claude AI using code—combining detailed 3D backgrounds with flat 2D characters.",
-      "vistas": 89357,
-      "miniatura": "https://i.ytimg.com/vi/rzxeaKXTiQA/hqdefault.jpg"
-    },
-    {
-      "titulo": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "link": "https://openai.com/index/amplitude",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T20:00:00+00:00",
-      "extracto": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
-    },
-    {
-      "titulo": "Holiday Extras is rethinking what it can build with Codex",
-      "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T09:30:00+00:00",
-      "extracto": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
-    },
-    {
-      "titulo": "Supporting research on AI and children’s safety",
-      "link": "https://openai.com/index/children-first-declaration",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
-    },
-    {
-      "titulo": "Operate Claude Managed Agents inside your security perimeter",
-      "link": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent."
-    },
-    {
-      "titulo": "J. Crew brings its signature approach to styling to life with Claude",
-      "link": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products."
-    },
-    {
-      "titulo": "The Claude Tag guide for startups",
-      "link": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "How leading startups use Claude Tag to ship faster and scale operations"
-    },
-    {
-      "titulo": "Introducing Claude for Manufacturing",
-      "link": "https://claude.com/resources/articles/claude-for-manufacturing",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run."
-    },
-    {
-      "titulo": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-12T18:00:00+00:00",
-      "extracto": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI"
-    },
-    {
-      "titulo": "Introducing Gemini 4 Hydrogen",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "fuente": "Google DeepMind",
-      "categoria": "releases",
-      "fecha": "2026-11-12T18:00:50+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-12T19:07:35+00:00",
-      "extracto": ""
-    },
     {
       "titulo": "The Definitive Fine-Tuning Guide for 3D Generation Models",
       "link": "https://huggingface.co/blog/3d-lora-finetuning",
@@ -14353,6 +14223,156 @@
       "categoria": "dxw",
       "fecha": "2026-12-01T22:41:10+00:00",
       "extracto": "Australian-owned OG01 launches its integrated AI intelligence platform to help businesses identify, fix & elevate their AI search visibility iTWire"
+    },
+    {
+      "titulo": "Anthropic Says AI Wrote a Yemen Rocket s Software 💻 #yemen #ai #anthropic #rocket #technology",
+      "link": "https://www.youtube.com/watch?v=QAxeFEc2s-w",
+      "fuente": "Rainbow Lab Films",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T12:22:08+00:00",
+      "extracto": "Anthropic, the company behind the AI model Claude, says a guided rocket was test-fired in Yemen, that the test appears to have ...",
+      "vistas": 363157,
+      "miniatura": "https://i.ytimg.com/vi/QAxeFEc2s-w/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude was asked to build a trap for another AI. It built a way out.",
+      "link": "https://www.youtube.com/watch?v=eMFnRKCFfWE",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T17:00:29+00:00",
+      "extracto": "A researcher, posing as a casual user, asked Claude (Anthropic's AI) to write a test where another AI gets tasks secretly rigged to ...",
+      "vistas": 342791,
+      "miniatura": "https://i.ytimg.com/vi/eMFnRKCFfWE/hqdefault.jpg"
+    },
+    {
+      "titulo": "বার মানুষকেই হুমকি দিল AI! ঘটনাটি অবিশ্বাস্য! #ClaudeAI #sajjatulshourov#shorts #aithreat #chatgpt",
+      "link": "https://www.youtube.com/watch?v=L5sBi6eOSac",
+      "fuente": "Sajjatul  shourov",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T12:51:35+00:00",
+      "extracto": "একজন মানুষ মজা করে AI-কে ১ থেকে ১ লাখ পর্যন্ত গুনতে বলেছিলেন। কিন্তু ...",
+      "vistas": 244145,
+      "miniatura": "https://i.ytimg.com/vi/L5sBi6eOSac/hqdefault.jpg"
+    },
+    {
+      "titulo": "3D Construction Company Website Made with Claude AI 🏗️",
+      "link": "https://www.youtube.com/watch?v=5C6shMOlN0w",
+      "fuente": "WebLove",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T19:42:10+00:00",
+      "extracto": "How I build with Claude Academy link in bio Full prompt goes in the Academy soon. It took hours of testing to get right.",
+      "vistas": 302116,
+      "miniatura": "https://i.ytimg.com/vi/5C6shMOlN0w/hqdefault.jpg"
+    },
+    {
+      "titulo": "How Anthropic builds software in 2026 with Katelyn Lesse",
+      "link": "https://www.youtube.com/watch?v=9oNvKMd7xJo",
+      "fuente": "The Pragmatic Engineer",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T17:26:20+00:00",
+      "extracto": "How did Anthropic rewrite the API serving every Claude token from Python to Rust? And how has the software engineering role ...",
+      "vistas": 265639,
+      "miniatura": "https://i.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude hat soeben 1000 Apps gekillt - ALLES was du jetzt wissen musst",
+      "link": "https://www.youtube.com/watch?v=eiRBD8W3H3M",
+      "fuente": "Everlast AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T09:15:37+00:00",
+      "extracto": "KI-News der Woche: Claude-Artefakte laufen jetzt als echte Apps auf Mac und Windows, ohne App Store und ohne ...",
+      "vistas": 181784,
+      "miniatura": "https://i.ytimg.com/vi/eiRBD8W3H3M/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT Claude Update: Deine alte Strategie funktioniert nicht mehr!",
+      "link": "https://www.youtube.com/watch?v=DCmry1UHKig",
+      "fuente": "Felicia Simon",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T15:41:00+00:00",
+      "extracto": "KI hat sich extrem verändert und ChatGPT und Claude funktionieren mittlerweile ganz anders als noch vor einem Jahr. Wenn du ...",
+      "vistas": 212402,
+      "miniatura": "https://i.ytimg.com/vi/DCmry1UHKig/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude + Blender MCP Is INSANE... Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=R0WsA5xAHag",
+      "fuente": "Ignace Aleya",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T17:29:25+00:00",
+      "extracto": "Try Artlist yourself: http://filmbro.com/artlistwithadiscount Download free Project Files: http://filmbro.com/blendermcp My video ...",
+      "vistas": 7834,
+      "miniatura": "https://i.ytimg.com/vi/R0WsA5xAHag/hqdefault.jpg"
+    },
+    {
+      "titulo": "Como Estou CRIANDO Anúncios com IA (na prática)",
+      "link": "https://www.youtube.com/watch?v=Y8hLamAaN8w",
+      "fuente": "Matheus Borges",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T21:00:19+00:00",
+      "extracto": "Conecte a Higgsfield ao seu Claude em apenas 30 segundos: ...",
+      "vistas": 7274,
+      "miniatura": "https://i.ytimg.com/vi/Y8hLamAaN8w/hqdefault.jpg"
+    },
+    {
+      "titulo": "【🚨Claudeの使い方が激変】仕事を自動化する最強ツール5選 #ai #生成ai #claude #claudecode",
+      "link": "https://www.youtube.com/watch?v=nd3g__Yb2Mc",
+      "fuente": "ゆう AI攻略",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T22:40:18+00:00",
+      "extracto": "Claudeを使っているけど、チャットや文章作成だけで終わっていませんか？ もっと仕事を効率化したい、面倒な作業をAIで自動化 ...",
+      "vistas": 4917,
+      "miniatura": "https://i.ytimg.com/vi/nd3g__Yb2Mc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Revealed Which Jobs AI Will Replace First In 2027",
+      "link": "https://www.youtube.com/watch?v=_T7eJBMSXfE",
+      "fuente": "Rich Logic",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T13:18:03+00:00",
+      "extracto": "Anthropic just revealed which jobs AI will replace first, and with 2027 around the corner, we went through their list so you don't ...",
+      "vistas": 473987,
+      "miniatura": "https://i.ytimg.com/vi/_T7eJBMSXfE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)",
+      "link": "https://www.youtube.com/watch?v=cl_kxZi5gBk",
+      "fuente": "AI Edge",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T17:20:21+00:00",
+      "extracto": "Join My NEW Free Skool Community and Claim the 9 New Claude Features Cheat Sheet: ...",
+      "vistas": 316436,
+      "miniatura": "https://i.ytimg.com/vi/cl_kxZi5gBk/hqdefault.jpg"
+    },
+    {
+      "titulo": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
+      "link": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T09:55:37+00:00",
+      "extracto": "All Prompts + Claude Skills: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx Try Higgsfield MCP: ...",
+      "vistas": 186527,
+      "miniatura": "https://i.ytimg.com/vi/GrFez9F0TF4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Don t Sell Your Old Phone for $12! Do This Instead 🤯 TechHacks #OldPhone #StreamDeck #ClaudeAI",
+      "link": "https://www.youtube.com/watch?v=eGO_Hqn2_X4",
+      "fuente": "David Zedan",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T08:38:37+00:00",
+      "extracto": "Don't Sell Your Old Phone for $12! Do This Instead Almost sold my old phone for $12 until I realized it could become the ...",
+      "vistas": 154167,
+      "miniatura": "https://i.ytimg.com/vi/eGO_Hqn2_X4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Build your FIRST AI Agent with Claude (in 5 mins)",
+      "link": "https://www.youtube.com/watch?v=7cX9Jqgi7_I",
+      "fuente": "Jay E | RoboNuggets",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T03:09:23+00:00",
+      "extracto": "Get the First AI Agent PDF guide for free ...",
+      "vistas": 123508,
+      "miniatura": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault.jpg"
     }
   ]
 }
