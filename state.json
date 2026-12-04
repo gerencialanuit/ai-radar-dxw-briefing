@@ -1,19 +1,5 @@
 {
   "vistos": [
-    "f63c3a89a4a568fc",
-    "373ccb71d73183ed",
-    "1540949fc94a0a73",
-    "e7141a547620e36d",
-    "b21badaba68b7ddd",
-    "a1cb5153d926c0b7",
-    "1589da184a66b42e",
-    "69f6ed7d9fc3c2f7",
-    "29acfff9c6511e43",
-    "2c3e1707ad8307ff",
-    "f074e8630df28454",
-    "0dcdc0b3ff3bf942",
-    "0452363e497715b6",
-    "6cdb8d11c1fc6913",
     "734f70eda79b34f5",
     "0c6e0bc329963007",
     "8609c8430de45eb3",
@@ -1999,121 +1985,23 @@
     "560b4601a3a00ec7",
     "5651d3ecf2eddb3f",
     "eeb337d844319233",
-    "49c407801beff22c"
+    "49c407801beff22c",
+    "0dd551b4658ec018",
+    "d923368b1f8119f5",
+    "ca2475fd12826803",
+    "3fc145e6a89254b8",
+    "f6dc1a1527b1be41",
+    "343b8782e8ecce23",
+    "f6b1cc452eeaf320",
+    "7f85cfd5507a5504",
+    "5a37986e1a2833d6",
+    "d0c66f2620b0003c",
+    "cb1fe9ada1a2a19f",
+    "1244d13eb1d5c6de",
+    "a0480b282eea0574",
+    "1574cd38f1f1fceb"
   ],
   "archivo": [
-    {
-      "titulo": "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back",
-      "link": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-16T18:43:35+00:00",
-      "extracto": "Nvidia's board of directors \"isn't considering\" having Jensen Huang return as CEO, according to a report from CNBC. A source tells the outlet the board \"is focused on an investigation into Huang, and is not in discussions to bring him back.\" Since Huang's resignation last week, tech executives, along with current and former Nvidia employees, [ ]"
-    },
-    {
-      "titulo": "Audible is trying to make it easier to find audiobooks you’ll actually like",
-      "link": "https://www.theverge.com/tech/1034083/audible-audio-discovery-ai-feature-availability",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-16T14:00:00+00:00",
-      "extracto": "Audible is introducing an AI-assisted synopsis feature that's designed to help users determine whether they'll enjoy an audiobook before they jump in and start listening to it. The new audio discovery feature combines audiobook samples, AI overviews, and author commentary to give users more information before choosing their next story, in addition to recommended audiobook [ ]"
-    },
-    {
-      "titulo": "Google Maps can now create trip itineraries for you",
-      "link": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-16T14:00:00+00:00",
-      "extracto": "Google is launching a new AI trip-planning feature for Maps that allows the app to create custom itineraries for you and provide real-time details about each stop. The update, which is rolling out to the Gemini-powered Ask Maps chatbot inside the app, lets you plan a one-day outing or a trip spanning several days. As [ ]"
-    },
-    {
-      "titulo": "The Nvidia scandal isn’t slowing down",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-16T13:00:00+00:00",
-      "extracto": "For years, Jensen Huang has had an almost unprecedented power to shape AI's advancement as Nvidia's CEO, cofounder, and president. As The Verge wrote last week, Nvidia's chips are \"the bedrock upon which advanced AI technology in the US is being built.\" Ever-increasing demand has consistently outpaced supply, leading AI CEOs to essentially bow at [ ]"
-    },
-    {
-      "titulo": "US moves to cut China’s remote access to AI chips",
-      "link": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-16T19:10:09+00:00",
-      "extracto": "Trump bets China won’t mind US blocking remote access to AI chips."
-    },
-    {
-      "titulo": "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
-      "link": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-16T14:06:16+00:00",
-      "extracto": "Huang is weighing a return just days after resigning amid a deepening scandal."
-    },
-    {
-      "titulo": "If AI Does the Entry-Level Work, Who Becomes the Next Generation of Leaders?",
-      "link": "https://www.marketingaiinstitute.com/blog/ai-and-the-future-of-work-maicon-2026",
-      "fuente": "Marketing AI Institute",
-      "categoria": "business",
-      "fecha": "2026-11-16T13:30:01+00:00",
-      "extracto": "SmarterX founder and CEO Paul Roetzer opened MAICON 2026 with a striking admission: Had ChatGPT existed in 2000, he likely never would have gotten his start in marketing."
-    },
-    {
-      "titulo": "Understanding Positional Embeddings in Modern LLMs",
-      "link": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "fuente": "Ahead of AI (Raschka)",
-      "categoria": "business",
-      "fecha": "2026-11-15T12:10:37+00:00",
-      "extracto": "The Methods Behind How LLMs Represent Token Positions"
-    },
-    {
-      "titulo": "How to Build an Artificial Intelligence Revolution for All - Time Magazine",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUDg4LXBrcXB5UEVHNFE0LTdYSXM0N21ia01nSWs0TnBxcmlvRUpWYjY5X0JTVE1zVEstWjJqR0pVbDhtaWdER0NzSDRDWjFyZzBzeG9xdGE0QmR1RjNUcWw2Yy15UEpnOVVybkc2Z21zYXZ2SktTZF9Ecm9KckNZZFVsZGtWMEJDQnI3QkFHYmRNRXhIajZDZWNDRQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-16T13:30:06+00:00",
-      "extracto": "How to Build an Artificial Intelligence Revolution for All Time Magazine"
-    },
-    {
-      "titulo": "Clemson University to launch three new degree programs in artificial intelligence - Clemson News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0g2TDRrOE9RYmJ0WXRENWxSYW5zd0l3LWxidnV3SHZzS0J0U2NEN3hwM3RLcV9fTWYyUTZ4ZzVpUGlld2tEU19JM1ZwOFVILVA4NEJKVmJYZXppdjRWenJNY3YtUU1ibkV4YlYtbG1NQ05LZDV5Q0tyd0tsYXB0ajlaazMwZE5Zc0FyS2Y0RTBJNzdiWmNfcUVHaGQzdjFQVnZVNzE5d2FrZVE?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-16T15:32:17+00:00",
-      "extracto": "Clemson University to launch three new degree programs in artificial intelligence Clemson News"
-    },
-    {
-      "titulo": "Your AI is smarter. Is your business still working the same way? - CIO",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXBtR283S0dRLTl4aHNDd3hiRjVHTjl1N1dRSENqOFJ0YkhjeEJ2dlFidmhxOHVRdGxWcXBfUEpmbGZ4MXFydmlpQllJLXNNMW4zLXM2a3pRbDlTd2gyWkxxMm5IcWlvOHJyRVpYZG8yVjh0UFAzOXFpQnJmNlJNclFZX3k5SW4xc1JSTU9hQUVwbktwTkRkQzdkMFk0MWFEb0ZjNFBB?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-16T09:02:34+00:00",
-      "extracto": "Your AI is smarter. Is your business still working the same way? CIO"
-    },
-    {
-      "titulo": "Artificial Intelligence in Retail and Small Business CRM Data Architecture - North Penn Now",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU4tOUpiWk8yeUtkY2hoRlNhQ042NDRQUVVRSGJNRzJNbFdkVk95TGtWakZfaExYWFBpZEFudnlTbmJpWkQxYXJsZGw2aDQyODhqdEZCQmdOSVhUUGJxX0tEaGlqQ3MyV05uZmU4dW50NG1xY2I0M290b2ZrY0pYLWNPUHBxcWI5YWRUXzBmbVlBVFFvSEVCZXRPaEFUa2F3QTFGWVlpOFlRUlpvUnVSYldSSjB3SGNPSlBXelFuNnc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-16T12:40:01+00:00",
-      "extracto": "Artificial Intelligence in Retail and Small Business CRM Data Architecture North Penn Now"
-    },
-    {
-      "titulo": "Exclusive | Trump Administration to Name Nvidia Among AI ‘National Champions’ - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbVZuRkZvWWp2cTVZRkh3Tm96YThHTGFtSmk4TjhOMWZqT0xsSXZkbEFQRzRZcWFaMHlzNGYxZHBzTF9YYUZJa0ktNFNua1ZiLTVvNDRNZGViZlFxMVVsQlZXM09faWZOSDZkNDRiaTJjYXFfMUgxN3p1UWZkZXVuOEQxUFJRSHI4TG9yRU1kT0Rlb2ZoUGQtQUNndkdnajdTZmc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-16T03:59:00+00:00",
-      "extracto": "Exclusive | Trump Administration to Name Nvidia Among AI ‘National Champions’ WSJ"
-    },
-    {
-      "titulo": "FILE PHOTO: Illustration shows \"AI Artificial Intelligence\" words and keyboard - The Daily News | Texas' Oldest Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdURYVldBQUNjck5FSkF2MWhETlo1b1pyNVdjUjdGbGkzVk5FTVUzc0ttU2p5aVFvUEpOWU9XbnBhTjhqeUVMRjRSUDN2VUdUbTNicG5YN0FxTmZwRDgxUHk2WXhFR09PWWVoSW5NenJNRnp2c3l6U2h4YWlQZWsyeTRuemdGMGd3emtPQThKckRtSGJsMl9RMTZMMjNLeHg5VU1tOWFXZllWMUQ0VGhieHllTmJLaDhRUHNDaEZ1ajB0dWQyM2NFT1RIemdybnpvREVmOXZuMUJQLUEwR2pJckJJZXdYbVBxcDl0WVl0aloybm4wdW1aTXF4VGNvcGs?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-16T11:18:47+00:00",
-      "extracto": "FILE PHOTO: Illustration shows \"AI Artificial Intelligence\" words and keyboard The Daily News | Texas' Oldest Newspaper"
-    },
     {
       "titulo": "Maria Ressa on AI overreliance: ‘Don’t outsource the nuances’ Rappler CEO and Nobel Peace Prize laureate Maria Ressa warns that growing overreliance on artificial intelligence could weaken critical thinking and harm newsrooms. Full story: https://www...",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUEZGaTYybW8xTXpabGtEdEFaQ0g3U0Z2TTRTTzJmRnhMN3hOUk9EYk9Dd0JVMmdzd3ZPbnBTbE5pRmZ1a0Zzd3g2Q2JhRjFsMlVKSmtyeEhYQ0drN3ltNUxQU3dmYWZDcExfN0dUb0NIdkN5NmJWQzhoYnhPOXFpYXZBTnVEQjhIY1E3bXNRc1IwYTVNa3d3eV9lMHIwRUVhWGVIVmRqOXI5T3loT3FjbE9aTnBwN0ctb1NqekJLNmh3clpucGhxMVIyYlNGQ3hGS01kWVljOV9FQlk?oc=5",
@@ -14353,6 +14241,146 @@
       "categoria": "dxw",
       "fecha": "2026-12-03T18:19:24+00:00",
       "extracto": "The Practical Guide to AI Search Visibility: What It Covers and Where to Start Security Boulevard"
+    },
+    {
+      "titulo": "Claude Opus बनाम फिटनेस कोच",
+      "link": "https://www.youtube.com/watch?v=QaRJyaLaar8",
+      "fuente": "Professor Of AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T14:42:12+00:00",
+      "extracto": "",
+      "vistas": 1864657,
+      "miniatura": "https://i.ytimg.com/vi/QaRJyaLaar8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude прочитал соглашения Яндекса. На что мы согласились? #shorts",
+      "link": "https://www.youtube.com/watch?v=tIzkL0MzvZ8",
+      "fuente": "Нейронки Петра",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T15:02:25+00:00",
+      "extracto": "Мы все принимаем соглашения, не читая. Ну кто-то же должен их прочитать. Claude осилил больше сотни документов ...",
+      "vistas": 545187,
+      "miniatura": "https://i.ytimg.com/vi/tIzkL0MzvZ8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Os Engenheiros da Anthropic Pararam de Criar Agentes de IA (Veja o Que Eles Usam Agora)",
+      "link": "https://www.youtube.com/watch?v=FcKzRHRuC9A",
+      "fuente": "Factual",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T15:31:13+00:00",
+      "extracto": "Dois engenheiros da Anthropic subiram num palco e disseram: nós paramos de construir agentes e começamos a construir skills.",
+      "vistas": 279811,
+      "miniatura": "https://i.ytimg.com/vi/FcKzRHRuC9A/hqdefault.jpg"
+    },
+    {
+      "titulo": "Думал что нашел замену Клоду #ai #astra #claude #fable #opus #vibecoding #claudecode",
+      "link": "https://www.youtube.com/watch?v=pY2oXZbKsdI",
+      "fuente": "MYSELF",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T14:23:49+00:00",
+      "extracto": "",
+      "vistas": 162233,
+      "miniatura": "https://i.ytimg.com/vi/pY2oXZbKsdI/hqdefault.jpg"
+    },
+    {
+      "titulo": "7 AI GitHub repos blowing up right now (all FREE)",
+      "link": "https://www.youtube.com/watch?v=byR1sFpVlAI",
+      "fuente": "Simon Høiberg",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T13:48:01+00:00",
+      "extracto": "Try FeedHive, our AI social media automation tool: Use with MCP, Claude Code, OpenClaw, Grok Bot, and many more, or use our ...",
+      "vistas": 164688,
+      "miniatura": "https://i.ytimg.com/vi/byR1sFpVlAI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Master Claude + Figma MCP: 5 Essential Design Workflows",
+      "link": "https://www.youtube.com/watch?v=eezZBVMaBqU",
+      "fuente": "Jan Mraz UX",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T16:57:57+00:00",
+      "extracto": "What if you could use Claude to create design systems, write product specifications, animate interfaces, and turn your Figma ...",
+      "vistas": 2170,
+      "miniatura": "https://i.ytimg.com/vi/eezZBVMaBqU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Artlist AI: Kling 4.0 + MCP Complete Workflow (Image, Video Voiceover)",
+      "link": "https://www.youtube.com/watch?v=AWmgqLqKKdU",
+      "fuente": "AI Zayan",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T00:36:09+00:00",
+      "extracto": "Discover the power of Artlist AI, Kling 4.0, and MCP integration in this complete step-by-step tutorial! Learn how to create ...",
+      "vistas": 36365,
+      "miniatura": "https://i.ytimg.com/vi/AWmgqLqKKdU/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to connect Meta Ads to Claude",
+      "link": "https://www.youtube.com/watch?v=QEDoKixHhJQ",
+      "fuente": "Learn With Shopify",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T18:00:33+00:00",
+      "extracto": "Click on the link on screen to watch the full length tutorial Meta AI explained for beginners tutorial. Learn the critical permission ...",
+      "vistas": 2159,
+      "miniatura": "https://i.ytimg.com/vi/QEDoKixHhJQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude только что убил MCP #claudecode #нейросети",
+      "link": "https://www.youtube.com/watch?v=vW29wf7U6I8",
+      "fuente": "Ruslana Grey",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T14:11:14+00:00",
+      "extracto": "Подарок в Telegram: напишите слово ПУЛЬТ боту @ruslana_efir_bot. Ссылка на бота в профиле канала. Раньше, чтобы ...",
+      "vistas": 1557,
+      "miniatura": "https://i.ytimg.com/vi/vW29wf7U6I8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Three.js + Claude = CRAZY GOOD",
+      "link": "https://www.youtube.com/watch?v=NH2pyPoNbG8",
+      "fuente": "Nikandr Surkov",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T17:05:15+00:00",
+      "extracto": "AI just changed everything in Three.js: Claude Fable 5.2 and Gemini 4 Neon now build wild 3D worlds that run in a web browser.",
+      "vistas": 199458,
+      "miniatura": "https://i.ytimg.com/vi/NH2pyPoNbG8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude just killed architects",
+      "link": "https://www.youtube.com/watch?v=iutHfK8rf2c",
+      "fuente": "Maverick Maltin | ChatGPT, Claude, & AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T01:59:48+00:00",
+      "extracto": "Claude just killed architects. You can now take a photo of any floor plan, even one you sketched on a napkin, and Claude turns it ...",
+      "vistas": 157418,
+      "miniatura": "https://i.ytimg.com/vi/iutHfK8rf2c/hqdefault.jpg"
+    },
+    {
+      "titulo": "How good is AI at CAD design?",
+      "link": "https://www.youtube.com/watch?v=tXCgog-LRwM",
+      "fuente": "3D Printer Academy",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T04:37:44+00:00",
+      "extracto": "In this video we'll see how good AI actually is at designing things for 3D printing. We'll have it redesign one of our favorite ...",
+      "vistas": 270461,
+      "miniatura": "https://i.ytimg.com/vi/tXCgog-LRwM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just KILLED Architects 🤯",
+      "link": "https://www.youtube.com/watch?v=ZuITVAegdl0",
+      "fuente": "Abhijay Arora",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T18:15:29+00:00",
+      "extracto": "Claude can turn a photo of any floor plan into a 3D house you can walk through Subscribe and comment “X” and I'll send you ...",
+      "vistas": 224082,
+      "miniatura": "https://i.ytimg.com/vi/ZuITVAegdl0/hqdefault.jpg"
+    },
+    {
+      "titulo": "This Lego Won t Let Go",
+      "link": "https://www.youtube.com/watch?v=eFMfF_FRhSM",
+      "fuente": "Mostly Automated",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T08:02:47+00:00",
+      "extracto": "Claude drives the printhead on my Bambu Lab P2S to push finished prints off the plate, so the next print can start by itself.",
+      "vistas": 167807,
+      "miniatura": "https://i.ytimg.com/vi/eFMfF_FRhSM/hqdefault.jpg"
     }
   ]
 }
