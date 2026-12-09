@@ -1,17 +1,5 @@
 {
   "vistos": [
-    "25a6da6a441bb97e",
-    "4431d6ca1f416bdd",
-    "0009a5ca81cc49ac",
-    "f273258abcdc47af",
-    "4a38b7410f96cb43",
-    "9517e04e5016385e",
-    "6ef83d003aaf1de5",
-    "ad0d2b089f04ad01",
-    "28f261e5b23b593a",
-    "de36ab4f7d418f0b",
-    "fee5d968477da2d0",
-    "dcfcb7c2d9795e5a",
     "8c209a5ce99ad6e1",
     "e939f2624a9340f5",
     "98a8961283ce8953",
@@ -1999,105 +1987,21 @@
     "149023b52224f20c",
     "a9915fa00393db2d",
     "c752537e583b25a0",
-    "fd3c494f5cd3728a"
+    "fd3c494f5cd3728a",
+    "37d7c8fcce884822",
+    "abf14a0372128649",
+    "892a0daa47958e3e",
+    "e25fc4af0d5ca944",
+    "e1cc0fe0c358084b",
+    "02f3e43e2a2b464d",
+    "ef94c3a755b2ea5f",
+    "10a1f129c3041b2b",
+    "7f91841d69a7367c",
+    "2bbe502651186697",
+    "75c8fd9194ecd59c",
+    "db7142a895af205c"
   ],
   "archivo": [
-    {
-      "titulo": "More banks say customers using AI agents are on their own — even if they get hacked",
-      "link": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T17:32:10+00:00",
-      "extracto": "Citi is the latest major financial institution to put the breaks on personal finance AI agents."
-    },
-    {
-      "titulo": "Sam Altman warns against a future where AI, not humans, calls the shots",
-      "link": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T16:59:00+00:00",
-      "extracto": "Sam Altman and Greg Brockman pushed back against Silicon Valley's growing debate over an AI takeover, while acknowledging the challenges of keeping advanced models under human control."
-    },
-    {
-      "titulo": "OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’",
-      "link": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T16:14:09+00:00",
-      "extracto": "Nvidia founder and former CEO Jensen Huang stepped down last week amid several scandals, including an affair with an alleged Chinese spy."
-    },
-    {
-      "titulo": "Nvidia clarifies when it will — and won’t — keep financing neoclouds",
-      "link": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T13:00:00+00:00",
-      "extracto": "If Nvidia is backstopping a data center loan, it won't be on the hook unless the neocould has independent financing and gets the facility built, with Nvidia gear installed, interim CEO Colette Kress explained."
-    },
-    {
-      "titulo": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
-      "link": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T12:00:00+00:00",
-      "extracto": "With a team of just seven, Unsiloed AI plans to compete with tech giants and specialized startups in the crowded AI document-processing market."
-    },
-    {
-      "titulo": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-      "link": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T11:30:00+00:00",
-      "extracto": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S."
-    },
-    {
-      "titulo": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
-      "link": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T01:44:21+00:00",
-      "extracto": "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by Jensen Huang’s aggressive dealmaking and rising valuations of its existing portfolio companies."
-    },
-    {
-      "titulo": "Nvidia promises that revenue will keep soaring — for now",
-      "link": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T00:16:50+00:00",
-      "extracto": "Despite the turmoil Nvidia is in after the departure of its disgraced founder and CEO Jensen Huang, the company projected that its streak of record-breaking revenue isn't about to stop."
-    },
-    {
-      "titulo": "Nvidia is abandoning China after Jensen Huang’s ouster",
-      "link": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-17T23:37:48+00:00",
-      "extracto": "Nvidia's interim CEO says the company is done selling chips to China. How much will that cost?"
-    },
-    {
-      "titulo": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-      "link": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-17T23:04:35+00:00",
-      "extracto": "Nvidia's interim CEO reaffirmed its open source AI strategy and plans to acquire Hugging Face, despite Jensen Huang's sudden departure."
-    },
-    {
-      "titulo": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
-      "link": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-17T22:42:27+00:00",
-      "extracto": "The former CEO offered to return to his top role at the company after his resignation last week."
-    },
-    {
-      "titulo": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "link": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-17T22:29:05+00:00",
-      "extracto": "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher. Google is a close second with holdings of nearly 14%."
-    },
     {
       "titulo": "SEC reportedly investigating Nvidia amid Huang exit",
       "link": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
@@ -14379,6 +14283,126 @@
       "categoria": "dxw",
       "fecha": "2026-12-08T09:16:18+00:00",
       "extracto": "How Small Service Businesses Are Using Technology to Automate Online Review Management Technology Org"
+    },
+    {
+      "titulo": "Claude just threatened his own engineer #humanvsai",
+      "link": "https://www.youtube.com/watch?v=MVTecRZAvyA",
+      "fuente": "The_Sudhir_Effect",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T14:00:03+00:00",
+      "extracto": "",
+      "vistas": 454846,
+      "miniatura": "https://i.ytimg.com/vi/MVTecRZAvyA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
+      "link": "https://www.youtube.com/watch?v=frtu4yMZYyk",
+      "fuente": "Silas AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T13:00:09+00:00",
+      "extracto": "In this video Claude makes GTA 6 in a minute, an hour, and a day! Try Fish Audio: https://fish.audio/?fpr=erq8yc Join my Discord: ...",
+      "vistas": 382535,
+      "miniatura": "https://i.ytimg.com/vi/frtu4yMZYyk/hqdefault.jpg"
+    },
+    {
+      "titulo": "They Gave AI Its Own Civilization, Then Chaos Ensued",
+      "link": "https://www.youtube.com/watch?v=-aOwWFkwLRo",
+      "fuente": "The AI Race",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T15:45:54+00:00",
+      "extracto": "What happens when AI agents run a simulated society? This video breaks down an experiment with wildly different outcomes: ...",
+      "vistas": 315473,
+      "miniatura": "https://i.ytimg.com/vi/-aOwWFkwLRo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Google Antigravity Just Became a Whole New App (20 New Features You Need to See)",
+      "link": "https://www.youtube.com/watch?v=lOIiZD4iuto",
+      "fuente": "Vaibhav Sisinty",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T16:03:23+00:00",
+      "extracto": "The full Antigravity playbook (54 pages): all 20 features, every command and the exact prompts I used: ...",
+      "vistas": 559212,
+      "miniatura": "https://i.ytimg.com/vi/lOIiZD4iuto/hqdefault.jpg"
+    },
+    {
+      "titulo": "Esqueça CLAUDE… Essa IA Cria Qualquer ESTILO de VÍDEO (GRÁTIS)",
+      "link": "https://www.youtube.com/watch?v=tmgwfcIcD0w",
+      "fuente": "LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T17:05:24+00:00",
+      "extracto": "Domine a IA com o Ultimato: https://ultimatoai.com/ Neste vídeo, mostro como criar vídeos utilizando o Google Antigravity, sem ...",
+      "vistas": 351691,
+      "miniatura": "https://i.ytimg.com/vi/tmgwfcIcD0w/hqdefault.jpg"
+    },
+    {
+      "titulo": "The Secret Workflow That Makes Claude a 3D Genius",
+      "link": "https://www.youtube.com/watch?v=H5YzNSF2j0U",
+      "fuente": "Chase AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T18:27:38+00:00",
+      "extracto": "70% OFF Higgsfield: https://higgsfield.ai/ab/rlxmts ⚡Master Claude Code: https://chaseai.io/plus FREE community: ...",
+      "vistas": 120262,
+      "miniatura": "https://i.ytimg.com/vi/H5YzNSF2j0U/hqdefault.jpg"
+    },
+    {
+      "titulo": "Mobbin gives Claude Code 600K+ design references #AI #WebDesign #ClaudeCode",
+      "link": "https://www.youtube.com/watch?v=bOhq0O7JCzk",
+      "fuente": "Nate Calloway",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T02:44:10+00:00",
+      "extracto": "Mobbin gives Claude Code access to 600000+ real design references. Through its MCP integration, Claude can research real ...",
+      "vistas": 4821,
+      "miniatura": "https://i.ytimg.com/vi/bOhq0O7JCzk/hqdefault.jpg"
+    },
+    {
+      "titulo": "Cómo conectar Claude con FreeCAD y diseñar piezas 3D con IA",
+      "link": "https://www.youtube.com/watch?v=Sqrpy8PvbO4",
+      "fuente": "Fernandez IT",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T02:00:07+00:00",
+      "extracto": "Claude AI puede conectarse con FreeCAD! En este tutorial te enseño cómo configurar la integración FreeCAD MCP paso a paso ...",
+      "vistas": 568,
+      "miniatura": "https://i.ytimg.com/vi/Sqrpy8PvbO4/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make AI Ads From One Product Photo (Runway + Claude MCP Tutorial)",
+      "link": "https://www.youtube.com/watch?v=uzLa0HN_zyc",
+      "fuente": "Jon Law ",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T06:54:49+00:00",
+      "extracto": "Try it out at https://runway.com/ I made a full ad campaign from one product photo, and I did it from an airport call booth.",
+      "vistas": 194313,
+      "miniatura": "https://i.ytimg.com/vi/uzLa0HN_zyc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code Just Became 100% FREE! (Opus 5.5, Fable 5.2 GPT-6 Astra)",
+      "link": "https://www.youtube.com/watch?v=NNnL6pmS3us",
+      "fuente": "RANAsVFX",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T14:21:44+00:00",
+      "extracto": "Copy, click Connect, and just like that — you unlock Claude Opus 5.5, Fable 5.2, Sonnet 5.5, and even OpenAI's GPT-6 Astra ...",
+      "vistas": 126911,
+      "miniatura": "https://i.ytimg.com/vi/NNnL6pmS3us/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye",
+      "link": "https://www.youtube.com/watch?v=23J174s8Kyo",
+      "fuente": "Arvind zone",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T07:02:48+00:00",
+      "extracto": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye Prompt ...",
+      "vistas": 118527,
+      "miniatura": "https://i.ytimg.com/vi/23J174s8Kyo/hqdefault.jpg"
+    },
+    {
+      "titulo": "3D Printing car parts using Claude AI - NO CAD NEEDED",
+      "link": "https://www.youtube.com/watch?v=KPdi0zscJ1A",
+      "fuente": "Overland Travellers",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T04:22:46+00:00",
+      "extracto": "Hello & Welcome back to another video, In this video I show you how I made an engine bay bracket for a 12v fuse box using only ...",
+      "vistas": 122722,
+      "miniatura": "https://i.ytimg.com/vi/KPdi0zscJ1A/hqdefault.jpg"
     }
   ]
 }
