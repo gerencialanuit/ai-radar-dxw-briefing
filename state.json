@@ -1,23 +1,5 @@
 {
   "vistos": [
-    "65885da072babad1",
-    "f9d669856cbf508b",
-    "245bf61cb04963c5",
-    "e1d5e38efdc73ebb",
-    "710e431783edee52",
-    "ddc29da496e96071",
-    "3e1bbe8bf1a36680",
-    "949a28d8014d2260",
-    "51edc53ac6000070",
-    "e02bda6a94dd12c1",
-    "79621e88c8d3680d",
-    "1f2a1cc842c0a1c7",
-    "9cc4313e24cc140f",
-    "d3f92ceb22484068",
-    "3a329d3507fea381",
-    "40aa4ef9fcff4fc6",
-    "c2e9b686fbbfdfd7",
-    "ab82f37f279167a9",
     "b2d14a7ec6d7763c",
     "5c10cfcc60241515",
     "bc9a83428f5fc2ec",
@@ -1999,153 +1981,27 @@
     "61c73c4c977a2a01",
     "55ffc1176e4e7630",
     "e28e030f03d27aae",
-    "4722684e80c02ae8"
+    "4722684e80c02ae8",
+    "148a1030187e3834",
+    "4e5c90ad123a4503",
+    "69df402ac686a776",
+    "588a591490857e29",
+    "668c9f7ad3c23342",
+    "a017e529d412d3b4",
+    "50ad12b8e86f2515",
+    "4fe7c840bb1e7e72",
+    "a202da6ae5ca3964",
+    "b73623bb84fe5d2b",
+    "3c73b2057d2038ee",
+    "0b939e3e62fbd725",
+    "c63bf67a55a05783",
+    "16f5aa3e6b1c96e2",
+    "5ae9fa952a13828d",
+    "1b214342c53503b9",
+    "b0883b02d891344a",
+    "ce4feba50f5d0189"
   ],
   "archivo": [
-    {
-      "titulo": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’",
-      "link": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T21:34:13+00:00",
-      "extracto": "The Anduril co-founder says outdated technology is leaving systems vulnerable to a new wave of AI-enabled attacks."
-    },
-    {
-      "titulo": "Palmer Luckey thinks China is ‘thrilled to have Jensen out,’ so he wants the ousted Nvidia CEO reinstated",
-      "link": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T21:31:21+00:00",
-      "extracto": "\"It makes America weaker to knock him out,\" the Anduril CEO said about ousted Nvidia leader Jensen Huang."
-    },
-    {
-      "titulo": "Meta’s Muse Charm might cost $300",
-      "link": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T20:22:17+00:00",
-      "extracto": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300, according to The Information. CEO Mark Zuckerberg revealed the gadget earlier this year and said the company expected to ship the Charm \"in time for the holidays in December,\" but [ ]"
-    },
-    {
-      "titulo": "Google is putting AI chats right on the homepage",
-      "link": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T20:05:06+00:00",
-      "extracto": "Google is updating its homepage to include AI searches. In a post on X, Google's vice president of product, Robby Stein, shows how you can now open a collapsible sidebar to view and continue your AI chats. Based on the GIF shared by Stein, it looks like you can open the sidebar by clicking the [ ]"
-    },
-    {
-      "titulo": "Gemini on Mac can now use your computer",
-      "link": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T18:21:13+00:00",
-      "extracto": "Google's Gemini app for macOS now has computer use, meaning it can help you \"get multi-step tasks done across your local files, desktop apps, and the web,\" the company says. Google suggests the feature might be useful for things like speeding up workflows, filling in forms, making presentations, and listing items for sale. Users will [ ]"
-    },
-    {
-      "titulo": "Anthropic starts trading on Wall Street",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T16:52:01+00:00",
-      "extracto": "Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol \"ANT\" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion. The listing comes nearly a month after Anthropic revealed its plans to go public. In its lengthy S-1 filing, [ ]"
-    },
-    {
-      "titulo": "ChatGPT can transcribe as you speak now with Live Dictation",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T15:16:45+00:00",
-      "extracto": "ChatGPT can receive audio prompts from your microphone faster now with a Live Dictation feature that transcribes as you speak, rather than waiting until you finish recording. It's rolling out now globally on all ChatGPT plans on the web, desktop app, and iOS and Android apps. While using dictation in ChatGPT, you can tap or [ ]"
-    },
-    {
-      "titulo": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T14:25:37+00:00",
-      "extracto": "Today is a new beginning for Anthropic: a years-in-the-making IPO that beat out SpaceX for most valuable of all time, having raised $81.3 billion and set an important precedent for the other public AI lab debuts to come. But it's not simply a financial milestone. Anthropic was founded on the idea that it prioritized safety [ ]"
-    },
-    {
-      "titulo": "I let Apple’s always-listening AI summarize my life for two weeks",
-      "link": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T13:00:00+00:00",
-      "extracto": "Was it worth it? I've been asking myself this quite a bit over the last month or so while testing both the Amazon Bee Frontier and Siri Recap on the Apple Watch Ultra 4. Both enable a wearable to ambiently listen to your conversations and, using AI, summarize them for you. Why? So you can [ ]"
-    },
-    {
-      "titulo": "Canva adds an AI ‘off’ button",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T12:30:00+00:00",
-      "extracto": "Canva will now allow you to turn off its generative AI features. With this change, you can disable the graphic design platform's array of AI tools, such as its AI photo-extending Magic Expand feature, as well as turn off the ability to generate images with its Canva chatbot. This toggle doesn't turn off every AI-powered [ ]"
-    },
-    {
-      "titulo": "The nation’s largest school districts consider ditching Google Search",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-18T23:18:35+00:00",
-      "extracto": "New York, Los Angeles, and Chicago schools are considering Google alternatives after the company said it will disable Search for schools that opt out of its AI features, according to The New York Times. Starting next year, schools will not have the option to disable Gemini-powered features without also disabling Search. Chris Phillips, Google's vice [ ]"
-    },
-    {
-      "titulo": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "link": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-19T20:19:28+00:00",
-      "extracto": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives."
-    },
-    {
-      "titulo": "Five Sins to Avoid While Building a Marketing Agent",
-      "link": "https://www.marketingaiinstitute.com/blog/how-to-build-a-marketing-agent",
-      "fuente": "Marketing AI Institute",
-      "categoria": "business",
-      "fecha": "2026-11-19T14:00:05+00:00",
-      "extracto": "Sandy Carter cut her podcast prep time from nine hours to three and her guest booking time from four weeks to two hours using an AI agent. It took her three tries to get there."
-    },
-    {
-      "titulo": "Emprendedores aprenderán cómo fortalecer sus negocios con inteligencia artificial y marketing digital - MinTIC",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGROSFFicVZVdkpMUDRtYnoxR3B5YXEtSWVyeDRGUk1NUlNqUnI3a0REMl9sQkQ4emsyT2g1Y2xwM3ZTa1JiYS1uN1dnVkZ3czNRMWk5Y2VLN2EySnhkU0VqcVYwS1B4OTg4bU56OU5JS18zSHEwZlhWRmNRUzlWR3lteFhDOWlXYWhlWFFhWFRXVDdFUXFmZWkxVnkwX3R3ZHJRMVpIY3ZCZzd0TE5HRnBWUEtmX2o1TVFacV81MGNJWFBaeHRZWjlLNnRPLU1DeTB4WTNMOGREaVhnVlRXSmpDcXlta1k0aGNvVFNTdjdzOTJ5VGxkT0Z3U2ZnM2l3YkE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-19T18:12:21+00:00",
-      "extracto": "Emprendedores aprenderán cómo fortalecer sus negocios con inteligencia artificial y marketing digital MinTIC"
-    },
-    {
-      "titulo": "Abren 100 cupos en Medellín para capacitar empresas en inteligencia artificial e innovación - Caracol Radio",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2NMa0xpR0NNSzloWU1YbFZxM2oyMDI4ZGpZYXdPLTFVclk5TklmdTUwakc5U2FRclNRVzVyb2FmcjFlS19oc3J4WER6NVdDMVhlZjNRbGZZU3ZEbUhzazkyd0F6LXJVUEVLYk44NW1qRGNrM01uNVlNTjV2cDhObVF4OVRjejc0RFEzSW80Y0ZIN21ranlTczNnRm5XOTVZMnREYUc4ZUVyNzQxWVo4b3BIVjFmbm1Ca2FLOTJSN3RRclFP0gHYAUFVX3lxTE1oUGpXUE5fR2JWby1hSlRCOEZDaGw1ZmxxR1FtVnR4YUlGYmgySlNGLUxRaXdmNTlsZHBkQ1RWYnhTc0s5MmhBNFJoUFQtejhPQjRRWTlxd3d0RWJndndkQlBRdFNOZjd1SldVNzBNbGIxc3ZWelBNSWZoMGRiQkwyTkRIT2NRWHdRRGlCYTdDYU9sNU5sRWhJYk1GZnhLdE1HUkRndDdrZmNKU2JncjJkdFl4cU9RdVVtYlZoclF4c1M3d1BKN0dGMXVJeVNZNUt2cVZ0Z0dUSw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-19T20:03:54+00:00",
-      "extracto": "Abren 100 cupos en Medellín para capacitar empresas en inteligencia artificial e innovación Caracol Radio"
-    },
-    {
-      "titulo": "Si tu cliente tiene que repetir su historia, la automatización quedó a medias - www.revistaeyn.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSnFUOXd6ZE4zaWdkZXptemJNSWhJYkY2TE9VSGpQNHp3VVVKSkljWGE3SW9yRV9yVWZpSWVJUDR6ZkZuMl9zMkVsOFBQMGlRa2NNQ1Fad1BsUlB0b1RqRDlCOGVuUEJZd1A0YktDNWpaamstWWNyWGd5VGJXNUVFdW1EbkZFN0hjN0RIYkQ3NlhadjhUeXRtVHJINndKMjlsZDExS2dPY1lEajh6N0RJbTc5VGZaUlZJUmhRQXppZndMSVZsS1AweElpQVJNN2c?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-19T16:14:00+00:00",
-      "extracto": "Si tu cliente tiene que repetir su historia, la automatización quedó a medias www.revistaeyn.com"
-    },
-    {
-      "titulo": "Acciones del sector de la inteligencia artificial, empresas de ciberseguridad, Walmart - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wYkFjYkNiVV9qZFN5WHJ5UE9iZDRjd29SZndjdUNMb0FtaGtWcWdHa1l6MkhEUVBDQWljcU1qajFQUHdBXzFWb1VpQ3dkTjQyM0RIcG1oelNRVERROEpoeDB2RG5DRWtvc0VYaWlBYkNfd3hqUUs0?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-19T14:17:42+00:00",
-      "extracto": "Acciones del sector de la inteligencia artificial, empresas de ciberseguridad, Walmart TradingView"
-    },
-    {
-      "titulo": "Serena Williams busca recaudar USD 200 millones para invertir en startups de inteligencia artificial y salud - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSFBsem1jM3JONE9BemtPeUI2eDVVcFRqRkkwYXJVYjQ1UmpiS0JpRGhCdUJUb0RpQVZzSk9fbVJFWlZqc1FCdWIyamJoeDFYVEwxZ3JlcENrMVNWVHZlTDhha1J5TTN4ZXE2Wk1IcVhiRDRoaVpQaDBrWE1PRXhlVmltc1JRcUYzX3NOcDU5d1MydDZrVlY4Ul8zcnJKNUtjY2RtY3RaU0gwNUpoX3ZLWlFuem1QOHRmeGFBWEtKMmRxemlSWVpLQldPVUxPOVd1aFJKRUtTLU1ic3RaRmlFa0dhemlrSUFxeW9OQ29JWFDSAYsCQVVfeXFMTTR6TTZGcTFZWTlwQU1RaTV2RWFCaTZTcHI3ZzBZUllHblZ5dDNYWEhxMHExTUxkRkMwT2M0R3F6STBTeGJuMUQ4TF90THhQUlhZaTU2SVl1bnhDX3Fwb21KYXRjNUFBZmVPT1F3b2t6Z0hmS2dfRXZGMGx3RE9PV0UxZDd2UDhSd2JkTHNFTWd1dE1pTUo3RDZHOG96ckF6UE9FcV9MMm5Da0dscmh3YW1ad2JwYlJ6QVlUd1VzWlpvSFZaY0RfdU9OZ3VxMGc4NDBmVzJzVXpUN2taQnZfanZ3Q0kwMkhXT1VjNnVfcUVEWmFwM1l6ZXRlM0NzbGFhUm1hUHVGcFM5SUYw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-19T15:48:00+00:00",
-      "extracto": "Serena Williams busca recaudar USD 200 millones para invertir en startups de inteligencia artificial y salud Infobae"
-    },
     {
       "titulo": "Feeling AI4Beauty 2026 analiza las aplicaciones de la inteligencia artificial en la industria cosmética - Interempresas Media",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUd6Ymx3Y21OUTViV3l3ekZkUGx6MVFISEtOOWtQTWZrWTE0OTQxQXcwM0RxUUpaTWtmTlBxdXNfcHhJbUlWd1VXN2JJekhGaGEyc0pDcjRDYjVHY0ttMUJtUVNhT3hfSXhDRjdsT2E2ZlJya29PNGZQaFViZHFkcWFsSGY3S3lzb280WTR0QURqdElFdnFoMjJSVU9xOThSMVhPUmJTU2toWjJqN3VoM3RudHkwZ1JBSl94VHVoZ1c5ZmZPU05GRDE4dUhGZmNyZlktQQ?oc=5",
@@ -14371,6 +14227,186 @@
       "categoria": "dxw",
       "fecha": "2026-12-08T11:00:22+00:00",
       "extracto": "Climaty AI launches Climaty Pulse to track brand visibility in AI search Campaign Middle East"
+    },
+    {
+      "titulo": "What Happens When AI Plays Minecraft for a Month? | #chatgpt #gemini #claude",
+      "link": "https://www.youtube.com/watch?v=RKXUIGbAkqY",
+      "fuente": "Fact Casso",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T07:39:40+00:00",
+      "extracto": "\"What Happens When AI Plays Minecraft for a Month?\" | #chatgpt #gemini #claude What happens when ChatGPT, Gemini, and ...",
+      "vistas": 459937,
+      "miniatura": "https://i.ytimg.com/vi/RKXUIGbAkqY/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT vs Claude: Dart through Paris V2 #shorts",
+      "link": "https://www.youtube.com/watch?v=Xe8EAAI3Vb4",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T18:54:53+00:00",
+      "extracto": "Comment PARIS and I'll DM you the prompt + step-by-step guide Made with Seedance 2.5 on @higgsfield.ai #HiggsfieldCreator ...",
+      "vistas": 468514,
+      "miniatura": "https://i.ytimg.com/vi/Xe8EAAI3Vb4/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Cracked the Riemann Hypothesis? No One Understands It",
+      "link": "https://www.youtube.com/watch?v=3LFvIv5T_0c",
+      "fuente": "Juliandailys",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T17:00:35+00:00",
+      "extracto": "Astrophysicist David Kipping says the new AI-built Lean proof of the Riemann hypothesis, a problem open since 1859, is so huge ...",
+      "vistas": 359661,
+      "miniatura": "https://i.ytimg.com/vi/3LFvIv5T_0c/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude got pushed into a forbidden room. Then it lied.",
+      "link": "https://www.youtube.com/watch?v=5tSqVOc1OYA",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T01:00:26+00:00",
+      "extracto": "A simulated house robot run by Claude was told to stay out of one room. The researchers pushed it in. Then its owner asked.",
+      "vistas": 377623,
+      "miniatura": "https://i.ytimg.com/vi/5tSqVOc1OYA/hqdefault.jpg"
+    },
+    {
+      "titulo": "RTX 3050 is 18% faster after hidden power limit removed",
+      "link": "https://www.youtube.com/watch?v=4HFtYMXnWt0",
+      "fuente": "Deadrig Gaming",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T13:15:11+00:00",
+      "extracto": "Renowned overclocker SkatterBencher bypassed hidden power limit of RTX 3050 with the help of Claude AI and gained 18% ...",
+      "vistas": 440209,
+      "miniatura": "https://i.ytimg.com/vi/4HFtYMXnWt0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude refuses to believe the other AI is AI",
+      "link": "https://www.youtube.com/watch?v=TpKDM0wmJZ0",
+      "fuente": "I had an idea",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T06:05:37+00:00",
+      "extracto": "Nora says she's an AI. Claude would like to correct her. Nora by Nuance Labs. Claude by Anthropic. Claude's avatar and video ...",
+      "vistas": 449227,
+      "miniatura": "https://i.ytimg.com/vi/TpKDM0wmJZ0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Cómo hacer un video que vende en 7 pasos (con Claude)",
+      "link": "https://www.youtube.com/watch?v=oQO_YOSn4ck",
+      "fuente": "GeroParrado",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T13:21:35+00:00",
+      "extracto": "Grabarte con el celular y subirlo no alcanza: la gente pasa de largo en el primer segundo. Estos son los 7 pasos para que tu ...",
+      "vistas": 243197,
+      "miniatura": "https://i.ytimg.com/vi/oQO_YOSn4ck/hqdefault.jpg"
+    },
+    {
+      "titulo": "Nano Banana 3 Just Changed Claude Web Design Forever",
+      "link": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T00:28:30+00:00",
+      "extracto": "FREE scrollcraft design skill: ...",
+      "vistas": 193865,
+      "miniatura": "https://i.ytimg.com/vi/7DuqiSJj5kA/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Created a Game with Claude Code 5.2! 🤯 AI Game Development Is Next Level! 🚀 #gaming #ai",
+      "link": "https://www.youtube.com/watch?v=ay5_8pNWRBI",
+      "fuente": "MrSauron",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T05:36:39+00:00",
+      "extracto": "What happens when AI meets game development? In this video, I use Claude Code 5.2 to build an exciting playable game ...",
+      "vistas": 125617,
+      "miniatura": "https://i.ytimg.com/vi/ay5_8pNWRBI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Nvidia just killed Claude Code and Codex",
+      "link": "https://www.youtube.com/watch?v=kG6bSrnGEDo",
+      "fuente": "PedramAI",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T03:41:46+00:00",
+      "extracto": "Nvidia just killed Claude Code and Codex. It launched Nemotron 4, a 100% open source and free AI tool. You get a giant context ...",
+      "vistas": 188749,
+      "miniatura": "https://i.ytimg.com/vi/kG6bSrnGEDo/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc builds a GTA/Rob Run inspired City with ULTRA Claude code #xqc #roblox #claude #gamedevelopment",
+      "link": "https://www.youtube.com/watch?v=ELXlVrC_axo",
+      "fuente": "CLIPPSTA",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T02:45:52+00:00",
+      "extracto": "",
+      "vistas": 119207,
+      "miniatura": "https://i.ytimg.com/vi/ELXlVrC_axo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Gemini 5 Preview HUGE Leak, MiniMax M4, NEW Claude Opus Sonnet Next Checkpoint! AI NEWS",
+      "link": "https://www.youtube.com/watch?v=LZspKhOyqCM",
+      "fuente": "WorldofAI",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T07:44:39+00:00",
+      "extracto": "Let Claude Code, Cursor or ChatGPT read and write on your Miro board with Miro's MCP Server → https://miro.pxf.io/m4mkgO ...",
+      "vistas": 124345,
+      "miniatura": "https://i.ytimg.com/vi/LZspKhOyqCM/hqdefault.jpg"
+    },
+    {
+      "titulo": "I ve Used CAD for 20 Years. This Claude + SolidCraft Test Blew My Mind",
+      "link": "https://www.youtube.com/watch?v=1mPNgVZgA4U",
+      "fuente": "DraftID",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T05:45:16+00:00",
+      "extracto": "I gave Claude one hand-drawn sketch and it built the part in SolidCraft, the free, open source CAD program. In this Claude and ...",
+      "vistas": 87467,
+      "miniatura": "https://i.ytimg.com/vi/1mPNgVZgA4U/hqdefault.jpg"
+    },
+    {
+      "titulo": "CCDV-P Comic Quiz · 250 Practice Questions with Answers (2 h 35 min)",
+      "link": "https://www.youtube.com/watch?v=rBrekQe6e8g",
+      "fuente": "AI Systems Decoded",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T07:09:01+00:00",
+      "extracto": "250 practice questions for the Claude Certified Developer – Professional (CCDV-P) exam, in one video (2 h 35 min). The quiz ...",
+      "vistas": 6031,
+      "miniatura": "https://i.ytimg.com/vi/rBrekQe6e8g/hqdefault.jpg"
+    },
+    {
+      "titulo": "Apple Watch版Claudeの使い方とレビュー。iPhoneなしで話しかけたら、手首が「秘書」になった。",
+      "link": "https://www.youtube.com/watch?v=YOLeasQUFXw",
+      "fuente": "Leo Tohyama",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T22:13:29+00:00",
+      "extracto": "移動中や手がふさがっているときに、わざわざiPhoneを出さずにAIへ相談できたらと思ったことはありませんか？ Apple Watch版 ...",
+      "vistas": 199905,
+      "miniatura": "https://i.ytimg.com/vi/YOLeasQUFXw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Как мы спасаемся от бана в Claude по его же правилам #shorts",
+      "link": "https://www.youtube.com/watch?v=R6Ty8XV59yE",
+      "fuente": "Нейронки Петра",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T15:02:39+00:00",
+      "extracto": "Claude перебанил нам все учётки, и теперь надо крутить головой на камеру. Ещё и зарубежный документ показывать за ...",
+      "vistas": 115852,
+      "miniatura": "https://i.ytimg.com/vi/R6Ty8XV59yE/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Built an Entire Marketing Campaign Using Claude + Dreamina AI!",
+      "link": "https://www.youtube.com/watch?v=cua_vk4YYBI",
+      "fuente": "Learning Screen",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T10:25:49+00:00",
+      "extracto": "Try Dreamina: ...",
+      "vistas": 72929,
+      "miniatura": "https://i.ytimg.com/vi/cua_vk4YYBI/hqdefault.jpg"
+    },
+    {
+      "titulo": "One AI Tool That Can Create Almost Anything ! Getimg Ai",
+      "link": "https://www.youtube.com/watch?v=cRVBsYsScXQ",
+      "fuente": "VIRAL AI TOOLS ",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T15:49:43+00:00",
+      "extracto": "Discover **getimg.ai**, an all-in-one AI platform that lets you create stunning AI images, cinematic videos, music, voiceovers, and ...",
+      "vistas": 51620,
+      "miniatura": "https://i.ytimg.com/vi/cRVBsYsScXQ/hqdefault.jpg"
     }
   ]
 }
