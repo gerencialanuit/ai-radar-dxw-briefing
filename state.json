@@ -1,19 +1,5 @@
 {
   "vistos": [
-    "cc3be8d1a3b87388",
-    "4f16b181797b3f31",
-    "915016ecac10365d",
-    "a76fdf50aa153f53",
-    "47c2aa5d66c989da",
-    "3e4d8f36962ecc91",
-    "75999aab354824ea",
-    "541114f2f81e7c84",
-    "15c0a34eab9e7b87",
-    "d1c0ffb578e9a0c5",
-    "82b5fe70c4875281",
-    "c96676fbcbaee9a4",
-    "dc18446ecbb35d3c",
-    "1f090a6631f3c4ff",
     "4bb4d1b14ebdfde6",
     "17be6a53eeab99dc",
     "a2da7792a18f1225",
@@ -1999,121 +1985,23 @@
     "7b476d6ef18c8dbc",
     "f383e76e3792a116",
     "f013e61fe6ad497b",
-    "c813785eff1d4e9b"
+    "c813785eff1d4e9b",
+    "c308b0177c6441f3",
+    "495457ccc33b48a5",
+    "0b7f8839bcd46833",
+    "49e1c9e4f475b66c",
+    "7da3ac2395460635",
+    "17fa8361846cfa15",
+    "e2d04f63e94f7746",
+    "16117b7816e348e8",
+    "bbcaa464f7b35d95",
+    "d30aba51d201ee8e",
+    "3e8b69f5a595dd1d",
+    "8b2e6f2bc9cc1372",
+    "7ab40520f271c277",
+    "6184149ec415a6d4"
   ],
   "archivo": [
-    {
-      "titulo": "Microsoft presentó en Ignite 2026 nuevas herramientas de inteligencia artificial para empresas y anunció GPT-6.2 en Foundry - ITSitio",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWk9ndkVvMUNsdzNpU1VFa2FhWmVHSGtMbzBLVmR6RTJxdzhHMG5rOTlRWDlscjUyd3ZkUVQ4ZWVQVDRocFdybzNNRGt5TTlCX2VudkpvQ2hsYXhESFJabU5fQmdaT212MDBVRUhrYWFOT0dwQkxvc0lIREh1TWZlN1N4dThZUTZYdTExeGpXZkx6dVpLang5TFVhUFJWZG9xTFhpR25hVnJrZ0JZckl0aGtpNmxpLV9oOHVULXFKNTA4Qnh4QUZMY29rbExsZzRGMy1tVm5xdHBOTjJQc010cmZwZ1l3djZBb1l6bUpMbHFSSlUxbjFOb0hDTXBReEZ2dEE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-20T12:45:30+00:00",
-      "extracto": "Microsoft presentó en Ignite 2026 nuevas herramientas de inteligencia artificial para empresas y anunció GPT-6.2 en Foundry ITSitio"
-    },
-    {
-      "titulo": "Donald Trump aseguró que Vladimir Putin “expresó su deseo de que la guerra entre Rusia y Ucrania termine por vías diplomáticas” - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMUtHV3ZvX2g5dlp1VWdSdlJWcURIeTFDeWpYaFZUOG5Hc09jc3pXOU80RjYxSVVkUzB4UGFQbldSZWFIUzVveHozYkZfWC11Y3NacmJBYlR0YUFWZXJBYjhnN0s0aEpzWl9ibjI4UkRPdDRkVmJnNVY5YTlsTFprSC1ucEZKblAwbGU0bDRpWEM1dHZFS09mU3JZVTRoRF82b213bjFvZmhsUFlKb0ZWUDJEX3FXX1ZGZVcyYTRlT2FjTVAtdl9XQ054Y1lCOVZrdi1uUWsya0tfWGRMd1FVYjh4ZU5tTU1NSEFxLUlPMVhNTTVCOWlmZnlETG5sSlRpZHVqT0NB0gGgAkFVX3lxTE0xY0pPa0dHT0hDTnN4VlVSWWpGYjhvZ0x5QnhDekNVT2MwWEJwdXJjT29ZZXRQQXFicE52MWFHZ2c0aTc2YmtmRDg3OEJLNy1Ucl96cGIyRGRXeDZZalNqU3MySDhTV3lnbHJVclMtYl9xOVZjNUVyTEpWYW1XX09sVHFnajBMMU8xNGViV3YyVWxMcFFFRURmMFFRWVF0aUloSmgwNWlLVDN0WTRweTRZUzJiLU80ajZ0YTdwSE9XZ3lQUkItWmZKYjc1d2JXQlkyNDV4Z2gwTmxCaHRscDVlR09ZVmV0MUFfLWxRUkhOY2h3TWpNUzNuLTZqMFEzRnBCbHZrVDhFdzN3Si1ZXzRWSWxxWHdJYk9kNjZCS3NPZw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-20T19:52:30+00:00",
-      "extracto": "Donald Trump aseguró que Vladimir Putin “expresó su deseo de que la guerra entre Rusia y Ucrania termine por vías diplomáticas” Infobae"
-    },
-    {
-      "titulo": "“Está gobernada de forma medieval”: la dura crítica de la ONU a las empresas que controlan la inteligencia artificial - TN",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYUZrUlJvVHlpQjFWVnl3RlBVbFZQV0JsaFJ5MUYtVVk1dXpScS04SnJtTjRBdlZFclBrWnVkY2pqQTVuWlU5ZXZyTXpMTWNFcEFFTUlKMHg2YUxaQi01blJzN3pSUnUwV2h3enB2SW1nd29wNE1aSFdUaHJTQzJOX2tyUEd3VXpNcE5qY2htM3gtUEotaTJySkxCRnh1THZWNG81aC02dE8xdzRQUE42emNuSDV6bUwwVVFxQ2dBM2EzYU5MYXg0QXZ6N2lnYlJSM1R2dHYtSDExUS1pOFdxV0V3RFhvNTJjWElfZUlfeGJvRVBzZS1wa0F30gGOAkFVX3lxTE16eXBjbDlGZ29DdHdNNlNobDRWS2RWTlJ6R29BNXR2RWhXSHBiaTN4SHB5SXRVbERJbnYzb2NrTjRGZ3IyeExaTHExcmY3bTRMbjlJblItOEJyeU04SGdWVFFiRjJacTNxYS1wSUtENm1PWWNHTUR1MEZWV2k5RG8yNzQ0czJXMldOSjNWTDVvbUQxa0ctNnZvSU5iOUk1UTlkLXBPWURuZlJCRVhTMDR1R3ZRcks4TjBoaldscXZwSHZEQkZ5WXk0cFpSSGVMVk5uQkUzUWFTY3dKOWJMamJ4SWthRmQ1eVpwYm1zUnFUOFU4V1NQcGpNQ0M0RTVvcG1maFJOcGMwUU9ncjBMQQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-20T20:06:29+00:00",
-      "extracto": "“Está gobernada de forma medieval”: la dura crítica de la ONU a las empresas que controlan la inteligencia artificial TN"
-    },
-    {
-      "titulo": "Inteligencia artificial: ¿quién capturará la próxima ‘ola’ de valor? - El Financiero",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdDlpODZ4S3c3aGxEU1JWRWRnenBkdkFHOTd5cmNKa3hZbGFLaFdFZjJIVUp0bEtfd0hCbld5NWFfWnF1SGlnWUR2VVVvV1JUWHhiQjdhZ3d3bHkwMGpjUnY4NFRZX0hreGJISWZLVjFrNTdxbU1zYWZ4dUdEalBuTTN6ZTRYVktFMlhVa0RiVnhrSHJzd2ZsWTA3WjJJdmN2STVodXkwaVctVzdtSXN3VVJyMk0tbnBLU1hsOWxrZDJtUnhFeGMwQkFqRHhtRVBnQnc?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-20T13:21:51+00:00",
-      "extracto": "Inteligencia artificial: ¿quién capturará la próxima ‘ola’ de valor? El Financiero"
-    },
-    {
-      "titulo": "Trump says he plans to penalize US tech companies that build AI data centers in other countries - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2RUaU1Ec3pkRTdvdjgtbS14eXdpaTdTa1Y5TlI1Tmg2OG9fODh5aHhnOWFlU0pwbWVoQUZaNkUwSnFxS0JVOXRIVXFBd3FfY1RROHVfdHN0UHY2dEFsWk5mOENDRUs4V3RyME9qUkRrZVNxV2tMaUhYUEYxMTAyc3F2YzZ1SHV6ZzJoMm8weWVsZjFReWZneHFkS1Q5VnQ2akJ6aWE4Snh1dXcycnh1bGdJSmZOR3lvY19ydk1n?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-20T18:55:21+00:00",
-      "extracto": "Trump says he plans to penalize US tech companies that build AI data centers in other countries ABC7 Bay Area"
-    },
-    {
-      "titulo": "Run your whole selling business in AWS Quick - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTRTa2pkZzYxVDIxRjJjSFJ3NFJfazB5ZjRMR29CWTI4Rm5NeXZ5S1FiaEdfMnM0QlpkTVB0TkR0RnlrNkJfSVN2VlF1OHNrRnhwQUVQdUI5WWlER09HWHl0LVJtRjVPQTA0Sm5KTmE2NE93YWN3dm5ETl9EUlNXRFlHRmVJaU80ZFcydWpoeGZJTnl3Tnc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-19T22:16:22+00:00",
-      "extracto": "Run your whole selling business in AWS Quick Amazon Web Services (AWS)"
-    },
-    {
-      "titulo": "Trump says he plans to penalize US tech companies that build AI data centers in other countries - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOXzZtTzFabmQ1dkJOQ1VfVi1xbzdHeDR5dnJ2TzVCc2NIc3JrQVRJTXBGWVY5NFl1YUltSWExM013b18wZWlZbHZ1ZXRTa1Vja1pscFNZNE9raHlqc3FhRDBKNWFSZm1EQUdxMDJhSjRhY1ZPNkQ1ZGVqbHczcU5qNktxaFlfQUlGYThBYUROSzkwYjNTQlFta1lBQ29hbkXSAaQBQVVfeXFMUDl1ajJqM05vYkFNbENfbnZxMy11MG95RUgyV1JkbXkyTWw5c0VqbmZFNmY0Nk9iWklMd182aDZiaEtraTMybUY1Q3JRTDl0bmNOdW1MeFhOQ0w3VkFBUVdWMzI2Uk40YmtSQkRKZ0dZYVNBTnFkYkN6b3hsblNvdGNIR0NISzg0TEtvYVZLQ3ktQ0VpMG8yRkNNYU9YajkxVE5TSGU?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-20T18:02:17+00:00",
-      "extracto": "Trump says he plans to penalize US tech companies that build AI data centers in other countries ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "titulo": "Google is disrupting itself with its embrace of artificial intelligence - The Seattle Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczFfTHdRRTgxQWVxSGJJaV9xMC1scmlkd3J5Mk5ta0gzVWVOcDFmWGhBNHRmeUZDQkNLQjhaQTVRVVJUOUNDMEdtcDJ6OGVvQlVVOFZHZk9CdjkyaW1ad3MzS3hUMFBLRmFDcTFLOS1IN0tfcndnX2NDTTE0UlZqMFpqUUpYNENzb1J5MGZuNUhUWXQ0YUhVOEdsaHJTMGN5WDNzZ1o4c2VJeTRrMHk4?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-19T20:06:28+00:00",
-      "extracto": "Google is disrupting itself with its embrace of artificial intelligence The Seattle Times"
-    },
-    {
-      "titulo": "John Whitehead | The End of Man: The real danger isn’t artificial intelligence - Augusta Free Press",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcHBrSjl3Zl9QQW8xRWRiTFdDTVA4Y2hYZkl1SkdwTVUxU0w5YUJWZzdVaFo3bnRIR3g4NlRuY0I1eFlOTU5hZVAxZzBlbGNSV0tCM0tfdGZfTkxQLVdlajVuLWpuSTd1V2YydHNwS2JwbmJGX19oWlBhNmp4U1FGNG1CQXhfMTFpNU5ibF9CNHZWQkdGdGlkd0U4NzQ0T3JRc3JTR3NidXk0T0VSU1E?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-20T15:29:43+00:00",
-      "extracto": "John Whitehead | The End of Man: The real danger isn’t artificial intelligence Augusta Free Press"
-    },
-    {
-      "titulo": "Anthropic becomes one of world's most valuable public companies in first-of-its kind IPO - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zckUxSEg1ZjlDTjU5cUN3cW5Sd1NqaktmSm84eU4ybDRrSHNKbU42SEI0dUZVZmEyVXlVOWVFSGJXMzhCTkRhTHZLME16UEhmbHNkWHVoUEF6U0E?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-19T23:33:51+00:00",
-      "extracto": "Anthropic becomes one of world's most valuable public companies in first-of-its kind IPO BBC"
-    },
-    {
-      "titulo": "Sen. Van Hollen calls for legislative action to deal with \"urgent matter\" of bioweapons and cyberattacks - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2JjTmFRVGVidDg3Mm5ZcVZHWW1rd1hzNnowZ3VEa2M0V0NDaEs2N1F1QmE5b2tMc0ctVkNpclJqd01rbmxWVWF5eDR1TjU5V3Rxc01QVlJULTg3MmI0MURqRTc1bUFHZmQ5UWRza2NRTkRWSWdpMEwyekNqN0FfQ05rVFU2b1ZCVThfV3BtQzVNb3Z0WXFTcUt3ZlNkY2QwSEJNeHJGdnVEUWhWTkow?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-19T21:35:45+00:00",
-      "extracto": "Sen. Van Hollen calls for legislative action to deal with \"urgent matter\" of bioweapons and cyberattacks CBS News"
-    },
-    {
-      "titulo": "AI and cyber security are a business continuity problem - ARNnet",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTIxLXBONUdOR0FoYXVZSWJIUzJQQVF6a1ZJQ21TeGFBYW1zcTVLSGxOV1FxNE9sSkV3enhNdm1WeEtXcmpkM0t4a3hzeFFqbUxhVng4anJJN0hacVM4bEptUVRxcHM2ZDFTWU4tWllzOU9CNEdJaVZPVU9vUFQ1UTNneXNjX05CRjRtNlJyTjlnMG1UVWpFbUkxV0tiSHN6V0lpWQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-20T04:48:55+00:00",
-      "extracto": "AI and cyber security are a business continuity problem ARNnet"
-    },
-    {
-      "titulo": "AI is giving hackers a head start. What's at risk for essential services? - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRmdTd1Jpbl9EZlVaQmJRcll1dnA0LUc5TTJjeW90YTlTbWo2UkJFVUs3Q1lRd21uUy1JcFlMaW5lLWV5SmdyU0ZLcHBmMWJ1alhINGhnX2h3SGNwNkxsUmtENUJON1pmcHdIV0lncFA3X1pjZlBEMVVWd2NuOHo2Slg1UW1RLVNfQWtqNTkyTEFfNVRSUDdFMHI2MEZaMkc1ZXFWVG1LbXZRU0xDOEdMY2tGUG5pZ0FKWVdlWThIUndJNlFwWG1STFlLdXVsdWs4SGlsdzlwNlk1Q3fSAeABQVVfeXFMT18zekZEd25SMW83LVNNVHF3d2pnRnVOdHlrVV9WR2NmQ1FCeHBfTEdFWHpnT1hBSVNhS0wyemdhMFkxQTU2b05Odk1YM0EyR3ZZbGpZOG00d21GNnlYMHJ6U2pMS0wwR1ZXeDVtTUx0UkZfRzBadXRLWkJfQkxmSHI0eFBHcDVFT2NUdjVMbnZXWVJVSzF4U3NwYXZMQWhWV2g1RlFHUEMtS05qOTg5MTdEM2xPUWdsQ3gzRy16UWNBdkJTSWRiN2dnVzdSNVR0dEpVRVhmRU9QS0ZEWmZxRU0?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-20T05:09:02+00:00",
-      "extracto": "AI is giving hackers a head start. What's at risk for essential services? Business Standard"
-    },
-    {
-      "titulo": "90% Indian employers expanding tech workforce for AI opportunities - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOODZYSnNXZWVuZVMzRUZuc0FSRk8zbXc2V3gyZnY2UWpKbThsNnZyTFhvSlc2Y2pzUExYQTFXRklQTTFMa1J4VlZnQnFlSlRKOWFFaUJrOTRlbEhOWkw3ZE05dG9zcm9xbm4yOWVKNU1aejVxZVR5cG9Bb0I4MGE2cnRUYWI0cUt5aUd0cDRKTk1mWTFneFdRYWREYlRadEpKTmJrQnBRY0xRQnRuZ1NUbE12TVUtUmgxdl9MSGFaZkVXUmRHRXhqX3BVMUpkeDJibHlCMG43Qy1ydjBtVUd0bGVtVmNQYUplYkHSAe8BQVVfeXFMTkZPaTZFc2o4M3U5TFZuTEt4MzdFSHJubmozTklZS0NWN1NSTzFIN1dpa1hTdE15ZUFXTGlNQzNhQzFfdmdwNThzVHNZOTBwbGlSTnI5ZVFxdzFoVjdtcjlxbTk4X2xFbERRcGE4ZUJvYVFKYlpyQkFhN0RibFNyZ3g1Z0wtUURiQ01xaDg1MGtqdVlyc2NQcXZtMmg3QzRnTTFHSjNBNE8yQng1djBVU0RFNzU1UWtDNHpIV1dldURZdWVid1gtb0FLOHUyZFZGdFJteUdXZVdNcFN6Q1FZa2NHWVg0T1VFMS1ZZ3YzNDg?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-20T17:05:11+00:00",
-      "extracto": "90% Indian employers expanding tech workforce for AI opportunities Business Standard"
-    },
     {
       "titulo": "Explained: Sarvam AI's Token Factory and debate over AI sovereignty goals - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXJROWRJVlpyTGVDYWR1T3gtaFZ1RlZ4Ry04c1NKNVJuWFFOejFLbml0OUc2RDJVdFNsZWRnOGozaDZPYkFQMTl2M1pXOUJ3dk44NmVhZFlkMHdoMm9MVlRLZTFYUENnNmIwLXZiRUJXSWRHTmpMc3R4VXdnLTAzT01uMkxJM2tHOFc0Q192LTNUQ3ZKSU0wdGstNmNfekxEbDBFRUtEekkwS2pNWjB0ZDJGUTVHQVpvQ3Rhcy1JR0k4ekEtOW1relZqUDJIcUh0MXhudUU5MFNRdDZibno3akZpOVFick1ieFpaVDd4WXJKNkHSAfgBQVVfeXFMT21wNzBYcElubml4WklyejJrMDFMMGdlbjNkcHdtOFBGczJCZm5RcW5fb25Ecmd0RHR2amVmMENyNW13U0o5a2lyXy1ReVF4Qy00U096Q3N5VVdrUm82Qm1ZQlZNaWJMZXdtUUV3bWNab3duVU11cnE3TlI4eVpyb2pTb19vMU05anJUaTJrYXV1ajROZ0FaSGZoZVhYTzR5MnRweFZDbzRpQzgzRlZCUmdpdnhIZjdpWkZ2Z3NwQXBGRE1zaTV5ZDduZm04eTYxeDJxWlF4UjIwdFJyMF85Y05yQkJLU3YtWGxtSElJc1RMYS1jSFY5ME0?oc=5",
@@ -14383,6 +14271,146 @@
       "categoria": "dxw",
       "fecha": "2026-12-09T13:40:19+00:00",
       "extracto": "PR Volt and OtterlyAI Partner to Connect Earned Media with AI Search Visibility StreetInsider"
+    },
+    {
+      "titulo": "AI Has A Secret Language We Can t Decipher #AI #claude #openai",
+      "link": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
+      "fuente": "Brennen Barney",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T00:04:20+00:00",
+      "extracto": "Microsoft's president, Brad Smith, warns that AI agents are beginning to seek out other agents and to talk to each other in a ...",
+      "vistas": 457968,
+      "miniatura": "https://i.ytimg.com/vi/GE-dmGEKe8g/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude",
+      "link": "https://www.youtube.com/watch?v=QazGqxEKauw",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T11:00:03+00:00",
+      "extracto": "What happens when you give AI an actual business and tell it to make money — without humans doing the work? Andon Labs put ...",
+      "vistas": 311810,
+      "miniatura": "https://i.ytimg.com/vi/QazGqxEKauw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code Review, explained",
+      "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T13:19:45+00:00",
+      "extracto": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review ...",
+      "vistas": 257176,
+      "miniatura": "https://i.ytimg.com/vi/ghg9q7ptPtg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Ты навайбкодил приложение? А что будет, если я введу /admin #вайбкодинг #claudecode",
+      "link": "https://www.youtube.com/watch?v=gc8AX0I7JVw",
+      "fuente": "Артём Максименко ",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T08:30:31+00:00",
+      "extracto": "Ты навайбкодил приложение — а что будет, если кто-то введёт /admin в строке логина? Вот что первым делом пробуют ...",
+      "vistas": 181205,
+      "miniatura": "https://i.ytimg.com/vi/gc8AX0I7JVw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Vidrush MCP Tutorial: Generate AI Videos Directly with ChatGPT, Claude Cursor!",
+      "link": "https://www.youtube.com/watch?v=Ho7fBVZAt6I",
+      "fuente": "Create With AI (Zero to AI Hero)",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T13:31:24+00:00",
+      "extracto": "What if you could generate AI videos directly through ChatGPT, Claude, and Cursor without constantly switching between different ...",
+      "vistas": 4908,
+      "miniatura": "https://i.ytimg.com/vi/Ho7fBVZAt6I/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to use AI Integration (MCP) in Vectric Software | New to V13",
+      "link": "https://www.youtube.com/watch?v=E_rtJYav0vU",
+      "fuente": "Vectric Ltd",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T17:00:53+00:00",
+      "extracto": "Version 13 of Cut2D Pro, VCarve Pro and Aspire can be driven by an AI agent, the kind of AI assistant you chat with, like Claude ...",
+      "vistas": 2342,
+      "miniatura": "https://i.ytimg.com/vi/E_rtJYav0vU/hqdefault.jpg"
+    },
+    {
+      "titulo": "ANTIGRAVITY agora cria MOTIONS melhores que CLAUDE (GRÁTIS)",
+      "link": "https://www.youtube.com/watch?v=XAy4qR8msG0",
+      "fuente": "LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T22:48:18+00:00",
+      "extracto": "Aprenda a criar e editar vídeos com IA: https://ultimatoai.com/ O Google Antigravity agora também consegue criar vídeos ...",
+      "vistas": 158997,
+      "miniatura": "https://i.ytimg.com/vi/XAy4qR8msG0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude + Blender Got Even Better for Making AI Videos (NEW Method)",
+      "link": "https://www.youtube.com/watch?v=p6ieQXvH-bw",
+      "fuente": "Dan Kieft",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T17:24:24+00:00",
+      "extracto": "Claude + Blender + iPhone gives your ai video complete Camera control Control Blender here ...",
+      "vistas": 117691,
+      "miniatura": "https://i.ytimg.com/vi/p6ieQXvH-bw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude s Creator: How the Top 0.1% Use AI (Steal Their System)",
+      "link": "https://www.youtube.com/watch?v=ieCjJKl5TOU",
+      "fuente": "AI Edge",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T18:12:47+00:00",
+      "extracto": "Join My NEW Free Skool Community and Claim the Full AI Guide: https://www.skool.com/milesdeutscher All assets can be ...",
+      "vistas": 117599,
+      "miniatura": "https://i.ytimg.com/vi/ieCjJKl5TOU/hqdefault.jpg"
+    },
+    {
+      "titulo": "28 Life-Changing Ways to Use in Claude in 2027",
+      "link": "https://www.youtube.com/watch?v=_QZPcKw8eRo",
+      "fuente": "Simon Scrapes",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T17:00:03+00:00",
+      "extracto": "This video is sponsored by Anthropic, get started on a Max or Ultra plan: http://clau.de/SimonScrapes Doc with all 28 prompts ...",
+      "vistas": 99485,
+      "miniatura": "https://i.ytimg.com/vi/_QZPcKw8eRo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Top 1% Cinematic 3D Animations (50+ Claude Prompts)",
+      "link": "https://www.youtube.com/watch?v=2cIeQKsMo6Q",
+      "fuente": "Zane Hoyer",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T12:00:40+00:00",
+      "extracto": "Link to Higgsfield (70% off): https://higgsfield.ai/ab/nduhop Link to Skill: https://zane-hoyer.kit.com/e733485468 Link to Prompts (if ...",
+      "vistas": 303391,
+      "miniatura": "https://i.ytimg.com/vi/2cIeQKsMo6Q/hqdefault.jpg"
+    },
+    {
+      "titulo": "An AI was never allowed to change this ticket. It changed it without breaking a rule.",
+      "link": "https://www.youtube.com/watch?v=q5ZB4reUa-k",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T01:00:04+00:00",
+      "extracto": "In its Claude Opus 4.5 system card (November 2025), Anthropic describes a test where Claude played an airline customer service ...",
+      "vistas": 201996,
+      "miniatura": "https://i.ytimg.com/vi/q5ZB4reUa-k/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)",
+      "link": "https://www.youtube.com/watch?v=s5QNBNHzFEw",
+      "fuente": "Ben AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T16:19:02+00:00",
+      "extracto": "Get the free Claude Apps and Themes Pack (3 apps, the weather theme and every prompt) → https://c.benai.co/cjg6m-free ...",
+      "vistas": 215724,
+      "miniatura": "https://i.ytimg.com/vi/s5QNBNHzFEw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Master Higgsfield AI in 30 Minutes (Full Tutorial)",
+      "link": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T14:46:03+00:00",
+      "extracto": "Higgsfield AI tutorial for beginners: make your first AI video ad from scratch, step by step. All Prompts & Skills: ...",
+      "vistas": 146942,
+      "miniatura": "https://i.ytimg.com/vi/9OCjtX42iVs/hqdefault.jpg"
     }
   ]
 }
