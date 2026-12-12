@@ -1,18 +1,5 @@
 {
   "vistos": [
-    "6cd17784c675367f",
-    "f8b4ef0ad19118ac",
-    "62e232420c4aadc1",
-    "97fa77f075be85ec",
-    "5caeb7e90218a7c1",
-    "fbc6a521598f0de9",
-    "7f3d3a906d411513",
-    "b759c31cff77f59a",
-    "765bb7d7d4b0bc55",
-    "a5df97455277bb15",
-    "34a4d9d479c0a472",
-    "c95f2371128a9314",
-    "fcd2e3bbf2bb981a",
     "3923717668d97ebd",
     "99b93f3e10984935",
     "796a7f7ee338b70f",
@@ -1999,113 +1986,22 @@
     "853aa9f530844274",
     "7a25f2e630ade533",
     "046d2844f37fc14e",
-    "33b41b4af72a75ba"
+    "33b41b4af72a75ba",
+    "e249ed72a630d67f",
+    "3f750c59ec2bf24d",
+    "9529f5e25953d2e2",
+    "30de39a3557692cd",
+    "14c3842d86cab0e7",
+    "504385c2fd73eb16",
+    "fef16540a56454b8",
+    "accb8448efaf7320",
+    "8ac7f2075a107101",
+    "c0efea1530803fa5",
+    "4e700873869a960d",
+    "c8b67b5080efa212",
+    "a72e5a7e8bdf1dc1"
   ],
   "archivo": [
-    {
-      "titulo": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-24T11:00:00+00:00",
-      "extracto": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
-    },
-    {
-      "titulo": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-24T00:00:00+00:00",
-      "extracto": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-    },
-    {
-      "titulo": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-24T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "OpenAI and Cisco introduce Shirudo",
-      "link": "https://openai.com/index/introducing-shirudo",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-23T21:20:00+00:00",
-      "extracto": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
-    },
-    {
-      "titulo": "Connected intelligence for in-house legal",
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-23T08:00:00+00:00",
-      "extracto": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel."
-    },
-    {
-      "titulo": "Richpanel helps companies automate 50% of support in 30 days",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-23T08:00:00+00:00",
-      "extracto": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-    },
-    {
-      "titulo": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "link": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-24T00:00:00+00:00",
-      "extracto": "MCP servers can now ship skills, run tasks, and more with Claude"
-    },
-    {
-      "titulo": "Turn artifacts into Mac and Windows apps",
-      "link": "https://claude.com/resources/articles/install-as-app",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-24T00:00:00+00:00",
-      "extracto": "Open the artifacts you use every day like any other app, and let them do more on your computer"
-    },
-    {
-      "titulo": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "link": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-23T00:00:00+00:00",
-      "extracto": "Zero data retention with Enterprise Frontier Safeguards is now in beta"
-    },
-    {
-      "titulo": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "link": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-23T00:00:00+00:00",
-      "extracto": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data."
-    },
-    {
-      "titulo": "Introducing Claude Ship",
-      "link": "https://claude.com/resources/articles/introducing-claude-ship",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-23T00:00:00+00:00",
-      "extracto": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows."
-    },
-    {
-      "titulo": "The enterprise guide to securing coding agents",
-      "link": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-23T00:00:00+00:00",
-      "extracto": "How security and technical leaders can understand and bound risk as they scale Claude Code"
-    },
-    {
-      "titulo": "v2.1.331",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-      "fuente": "Claude Code — Releases",
-      "categoria": "releases",
-      "fecha": "2026-11-23T21:34:41+00:00",
-      "extracto": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) Added an API connectivity section to claude doctor that reports whether the API can be reached, with the HTTP status or the error, or s..."
-    },
     {
       "titulo": "How Gemini is changing the game for Golden State's organization and fans.",
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -14339,6 +14235,136 @@
       "categoria": "dxw",
       "fecha": "2026-12-11T21:28:20+00:00",
       "extracto": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds The Columbus Dispatch"
+    },
+    {
+      "titulo": "Claude can’t be touched 😭🙅‍♂️😬",
+      "link": "https://www.youtube.com/watch?v=a5gIotVy1AM",
+      "fuente": "HecticSherlock Gaming",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T20:43:32+00:00",
+      "extracto": "Drop a LIKE and SUBSCRIBE if you enjoyed the video! Remember To Click The Bell so you don't miss an upload ...",
+      "vistas": 2298223,
+      "miniatura": "https://i.ytimg.com/vi/a5gIotVy1AM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Introducing Explore",
+      "link": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T18:51:59+00:00",
+      "extracto": "Introducing Explore, a new page in Claude for finding artifacts people have made and making your own version. Now in beta.",
+      "vistas": 723510,
+      "miniatura": "https://i.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg"
+    },
+    {
+      "titulo": "WILD Things People are Using Claude For",
+      "link": "https://www.youtube.com/watch?v=66Bye5iy9_c",
+      "fuente": "NextWork",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T18:15:17+00:00",
+      "extracto": "Start building things people built with AI: free 7-day challenge ...",
+      "vistas": 340129,
+      "miniatura": "https://i.ytimg.com/vi/66Bye5iy9_c/hqdefault.jpg"
+    },
+    {
+      "titulo": "【無料】Xで大バズり！本物の知識がガンガン手に入る最強の調べ事スキル『imozuru』が凄すぎた！【Claude code・Codex・Antigravity対応】",
+      "link": "https://www.youtube.com/watch?v=m9zP7CT0jgs",
+      "fuente": "ウェブマニア",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T09:00:32+00:00",
+      "extracto": "imozuru：https://github.com/MaryCache/imozuru Qiita記事：https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299 AIで ...",
+      "vistas": 796931,
+      "miniatura": "https://i.ytimg.com/vi/m9zP7CT0jgs/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just Released the New Rules of How to Prompt it",
+      "link": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T17:03:00+00:00",
+      "extracto": "FREE First Client SOP: ...",
+      "vistas": 174721,
+      "miniatura": "https://i.ytimg.com/vi/QvQciQvf9Zo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Use Gemini 4 Neon inside Claude Code",
+      "link": "https://www.youtube.com/watch?v=58-OOZBOwCM",
+      "fuente": "Charlie Hills",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T23:41:12+00:00",
+      "extracto": "Google just overtook Claude in the AI race. Gemini 4 Neon does the building, Claude checks the work, and you keep your whole ...",
+      "vistas": 23448,
+      "miniatura": "https://i.ytimg.com/vi/58-OOZBOwCM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)",
+      "link": "https://www.youtube.com/watch?v=eBTRwECvjQY",
+      "fuente": "Lazy Tech Geek",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T07:38:29+00:00",
+      "extracto": "http://www.pcbway.com/ Thanks to PCBway for sponsoring this video. Check them out for PCB, CNC, and 3D printing services and ...",
+      "vistas": 19699,
+      "miniatura": "https://i.ytimg.com/vi/eBTRwECvjQY/hqdefault.jpg"
+    },
+    {
+      "titulo": "J’ai testé l’intégration MCP de @PolloAI directement dans Claude #PolloAi #MCP #Claude",
+      "link": "https://www.youtube.com/watch?v=mND7UpZTAgQ",
+      "fuente": "IATOMIQ",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T18:15:23+00:00",
+      "extracto": "",
+      "vistas": 1098,
+      "miniatura": "https://i.ytimg.com/vi/mND7UpZTAgQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "🤯 Claude-க்கு ஆப்பு வைத்த Amazon⚠️AI War END? 🔥 #shorts #amazon",
+      "link": "https://www.youtube.com/watch?v=aGAJQ1AUy0E",
+      "fuente": "Tamil Tech - MrTT",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T04:52:28+00:00",
+      "extracto": "Amazon has entered the open-weight AI race with Amazon Ergo! A powerful AI model designed for coding, automation and AI ...",
+      "vistas": 276639,
+      "miniatura": "https://i.ytimg.com/vi/aGAJQ1AUy0E/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude AI CRASHED xQc s $10K PC Vibe Coding a Roblox Game (not clickbait)",
+      "link": "https://www.youtube.com/watch?v=hchAxhGURCY",
+      "fuente": "xQc",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T13:30:37+00:00",
+      "extracto": "Streaming every day on Twitch and Kick! https://twitch.tv/xqc https://kick.com/xqc Stay Connected with xQc: ▻Twitter: ...",
+      "vistas": 263186,
+      "miniatura": "https://i.ytimg.com/vi/hchAxhGURCY/hqdefault.jpg"
+    },
+    {
+      "titulo": "People are Doing Crazy Things with Claude (12 Examples)",
+      "link": "https://www.youtube.com/watch?v=XGyc4Q7wAVE",
+      "fuente": "Jay E | RoboNuggets",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T09:57:56+00:00",
+      "extracto": "Get the Claude PDF guide for free ...",
+      "vistas": 268221,
+      "miniatura": "https://i.ytimg.com/vi/XGyc4Q7wAVE/hqdefault.jpg"
+    },
+    {
+      "titulo": "jjs devs caught using claude? #roblox #jujutsushenanigans",
+      "link": "https://www.youtube.com/watch?v=P-652lLos94",
+      "fuente": "ExoMan",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T23:31:21+00:00",
+      "extracto": "",
+      "vistas": 137901,
+      "miniatura": "https://i.ytimg.com/vi/P-652lLos94/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude ha ucciso gli architetti: dalla foto di una planimetria a una casa 3D in cui cammini",
+      "link": "https://www.youtube.com/watch?v=rJf5J2Qh5h0",
+      "fuente": "Michele Cotti",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T11:31:00+00:00",
+      "extracto": "Claude ha ucciso gli architetti: dalla foto di una planimetria a una casa 3D in cui cammini La guida completa con i prompt è gratis ...",
+      "vistas": 151629,
+      "miniatura": "https://i.ytimg.com/vi/rJf5J2Qh5h0/hqdefault.jpg"
     }
   ]
 }
