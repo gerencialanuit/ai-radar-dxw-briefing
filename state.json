@@ -1,29 +1,5 @@
 {
   "vistos": [
-    "f89fa584000f6ac1",
-    "e66e9796ba6be5e9",
-    "02a088434703556c",
-    "d3aa48daa62df585",
-    "c01600d4160315a4",
-    "7b1451fc786c34f9",
-    "bde5e15a43c64db7",
-    "4a1497318d768aa4",
-    "9fc4a4963406c37f",
-    "d3d113bb08b2d2f7",
-    "3c5753723ccab902",
-    "c2c8a1270846784e",
-    "f46da8bae9727daa",
-    "0368a11480222b8c",
-    "9e1a732cd3d380bb",
-    "f993eb8e38c008f6",
-    "21f86e2d045a81f1",
-    "8e556b9d08583ef3",
-    "c92a4224d23c218a",
-    "42d484e5f4f0f028",
-    "570e00b7b9ec5a2f",
-    "498456590807d03b",
-    "ea54a047965981d1",
-    "271cb0c528eb64c6",
     "5b286cd87bf84d36",
     "22c2698f6573539a",
     "888f0607149af014",
@@ -1999,201 +1975,33 @@
     "d9af89fcc65a74ab",
     "c974ae1321109175",
     "f5aa5a765e9f3380",
-    "82e28a6a307c4d11"
+    "82e28a6a307c4d11",
+    "88f68d649eabe136",
+    "a9c84f94c555388b",
+    "d1bb2b732ff0ae99",
+    "9691cc67f01c1502",
+    "573758b2bde0bbf4",
+    "cc82b1127d8ef1b6",
+    "dcf35014577c9b22",
+    "74d9f3f35fd3875a",
+    "1c212557453fb97a",
+    "d6650348c63e1449",
+    "9c960c84417cf9cc",
+    "9b01538e63e11b01",
+    "97bb8d9355bf0384",
+    "696810acde8007a9",
+    "9da76d3710c13648",
+    "381e9665eaffceaf",
+    "d182fb96306954b2",
+    "01e2143ec8d6bd0f",
+    "97299a49bf02b229",
+    "5ece7e02927c3971",
+    "faf1a5369d5fc36b",
+    "8b350f7207711cb1",
+    "8f85324a5ff0a559",
+    "29df51d01fb65f63"
   ],
   "archivo": [
-    {
-      "titulo": "tday.com",
-      "link": "https://www.producthunt.com/products/tday",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T21:22:27+00:00",
-      "extracto": "AI-recorded Screen Studio style editable demos Discussion | Link"
-    },
-    {
-      "titulo": "Viktor Code",
-      "link": "https://www.producthunt.com/products/viktor",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T16:35:13+00:00",
-      "extracto": "Coding agents know your repo. Viktor knows your company. Discussion | Link"
-    },
-    {
-      "titulo": "Finer Screenshot",
-      "link": "https://www.producthunt.com/products/finer-screenshot",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T04:45:20+00:00",
-      "extracto": "Add text that automatically stays readable on any background Discussion | Link"
-    },
-    {
-      "titulo": "SparrowDesk Phone Calls",
-      "link": "https://www.producthunt.com/products/sparrowdesk",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T07:07:05+00:00",
-      "extracto": "Phone support in the same inbox as email, chat & WhatsApp Discussion | Link"
-    },
-    {
-      "titulo": "Mystonie",
-      "link": "https://www.producthunt.com/products/mystonie",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T02:57:54+00:00",
-      "extracto": "Log movies, shows, books & games — turn finishes into art Discussion | Link"
-    },
-    {
-      "titulo": "frwrd.to",
-      "link": "https://www.producthunt.com/products/frwrd-to",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T12:34:54+00:00",
-      "extracto": "Your link in bio, sorted by your AI in one message Discussion | Link"
-    },
-    {
-      "titulo": "Willow iOS 2.0",
-      "link": "https://www.producthunt.com/products/willow-voice",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T06:38:15+00:00",
-      "extracto": "No switching apps while you dictate Discussion | Link"
-    },
-    {
-      "titulo": "Astrolabio",
-      "link": "https://www.producthunt.com/products/astrolabio",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T13:39:26+00:00",
-      "extracto": "Your AIs pick up right where you left off, on your Mac Discussion | Link"
-    },
-    {
-      "titulo": "Finseo",
-      "link": "https://www.producthunt.com/products/finseo-ai",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T16:47:25+00:00",
-      "extracto": "Company brain + outreach to get your brand mentioned by AI Discussion | Link"
-    },
-    {
-      "titulo": "Kodak SlideTag",
-      "link": "https://www.producthunt.com/products/kodak-slidetag",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T03:40:58+00:00",
-      "extracto": "A 1935 film-slide E-Ink frame that tracks like an AirTag Discussion | Link"
-    },
-    {
-      "titulo": "Umami Manager",
-      "link": "https://www.producthunt.com/products/umami-manager",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T16:55:11+00:00",
-      "extracto": "Umami reports, widgets & links – native on iPhone & iPad Discussion | Link"
-    },
-    {
-      "titulo": "Snellville's All Action Marketing Offers Google Business Profile Optimization to Metro Atlanta Businesses as Customers Look for Recent Reviews - WBOC TV",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRGNTS0pkVWZnNjgxM0paT2dwWm53dWpvX3lIQjh0NEdEeXNETVpVWkcwQWF0UDRxbkE1eFBWa3RmQk9aN2pFTnkxSlV1dmRQeTNBSkZuTVE5Rlg4eHRleTJHSmI3ekw1dkl6U0NaS291UGFuOTVaazhmcEZpcnd1MWM2YTFLWXdEMnU4WUZ0dENzZGFDUm9KWmhZNGpVelFTT1hPby1uVlc2VEdPRjF5bkRNZFVWdjk4b01NbGtROE93bGpQNHk0TnZIUDVoc3dhTGIzUjk4S29RcnZFam1YdVRHbGdKTlhzT25BVmdldi0tOEZYWFJVZ0U5Sm1iSUJZdlR4eUg3VjdhZDFaN1JZcDZjbHh6VXRha1JUZXZsUUswSUVDSUNhVTFocjRqSTFqcFdCUFFUQ3Nxc1p5akxmRw?oc=5",
-      "fuente": "GN — Google Business Profile",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T14:35:03+00:00",
-      "extracto": "Snellville's All Action Marketing Offers Google Business Profile Optimization to Metro Atlanta Businesses as Customers Look for Recent Reviews WBOC TV"
-    },
-    {
-      "titulo": "Trigent Launches Calypso to Help Companies Test AI Voice Agents on Live Calls Before Rollout - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd2JfWHZILUItOGFpSnVXeW9VZURZeWNBaV9vUHlMSVEtVVVrYlVzMlRpUldzM2g3NWduZlh4UzJGa1ZqVTZPN2J4RHJpclRrUUEtUUUxRV9DZm55cHdOTEVic2FZOTJMak52MnFhZTRacVhGQ1FZYWVZMmVxdEl0VEdSWW5KNnowSU0ycFVyT0UwMzZGbnZxcmtpbEg1cldneG12T2FMZC1mbFlhdjlaRVpOM3RPUjNpN3NqMVRoLW9UZlZqcDdUektacTJ3aG9FMW9FV1hXVUZaNUdt?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T14:30:23+00:00",
-      "extracto": "Trigent Launches Calypso to Help Companies Test AI Voice Agents on Live Calls Before Rollout USA Today"
-    },
-    {
-      "titulo": "‘The AI agent wars are about to become the AI execution wars’ - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjZEUkQtaHRGSWNVMGJ6NUxudk5UVWRCYUVhOC1yd2w3VjNFMWV0d2p3bk1pWXBuazVzUGs5SmJTcWFXS2I5WVdLYjVUQnlBaWNlMXZKamppX05Cd3NJek5TTElnOTZWb0lkRWhkcXdDMnVHV0xZWE1Bc2dEeHF3RlVBR21IeENtRkNnZkkzNDJ0SE5fMWJMRXRhNA?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T13:17:36+00:00",
-      "extracto": "‘The AI agent wars are about to become the AI execution wars’ The Next Web"
-    },
-    {
-      "titulo": "Natural Enables Voice Agents to Accept Payments Over the Phone - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNTA3a0tTZnkxUGZGQUJwbk91Vnd5ZTNNVElFX2N0SFFNSzY0a0xQRUoxS2t4cmZsMDdKeDFjRTFXQnBoaXNacVJUNlFEcEctbVBVSUVoQlFTZG5USWU1VTExbGszS0otTmk1RWZkbkFNNnhXREhvX2FQanVFbE9iZk9ZU3lwR2xsNklyOWtmM0NxU2VTRjBMTnlUdHdyTXZ5MHFJUFFrZDVuZmtNRk5YN3EyaldIUms3clAwRw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T21:54:54+00:00",
-      "extracto": "Natural Enables Voice Agents to Accept Payments Over the Phone PYMNTS.com"
-    },
-    {
-      "titulo": "Innovaccer expands Gravity Voice AI agents with SpaceXSI’s Grok Voice model - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU083SmdQQ1RPaWZxWWJGS041a19BcWFBcmExeGpwaVRpQ0FWNHI2WjNvd2RudGwtOGVuLUl5UEVSZGg4NW41N1c1a0dYM1JJVjl4cmFIbXBzTGdlLTJXM3BQUkQ0V014YnZWWVNUcXYxMmVDOElhbEtMeThIT29oa3ZzenBuMENDZDBBM0liWExCVkpFNW5qamJhR2w0NG5pX1E0ZVIyUW1MSHluMjZvNw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T14:00:00+00:00",
-      "extracto": "Innovaccer expands Gravity Voice AI agents with SpaceXSI’s Grok Voice model SiliconANGLE"
-    },
-    {
-      "titulo": "Twilio adds turn detection and hallucination checks for voice AI - Outsource Accelerator",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1bVV6S0pTd2wwQlYtcHZsYk9Db2xHam1icEFaMnl6aVdCV3JDeTl2T2VRdHQyZ011LVhDMXlPTG9IdkFhdkdreXdxczR4OUJKLWdWTzZYSy1hdFlzVy1hRDlvSXZDODI1b0Z0dFlqckg1V2NEaWgzTA?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T19:00:00+00:00",
-      "extracto": "Twilio adds turn detection and hallucination checks for voice AI Outsource Accelerator"
-    },
-    {
-      "titulo": "Innovaccer Adds Grok Voice to Its Healthcare Phone Agents - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTXl3SFNGWUVDS0t5aEtWcjB6Z1BuQ3gybEp1WUJGeGpYOVI0RThlQXJRWmZXRV9MU001czNGbTE3ZXhrcVNJVk9fcjJaZFN3SUVTSWpvb001ZkFXbUNucG9VLU9HQVdLRGE2bVhubWF6ZmtKUmZHR2F5SXF3bGV0YQ?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T14:00:00+00:00",
-      "extracto": "Innovaccer Adds Grok Voice to Its Healthcare Phone Agents Unite.AI"
-    },
-    {
-      "titulo": "Vobiz AI Is Building the Telephony Infrastructure Behind the Next Generation of AI Voice Agents - Indian Startup Times",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ0VBczZwN1FYdEN6VEdUalA4c3FLM294S2pyQTBWODQwWHlXdDYwQ1lZWGo2NXMybWhfTFRlRW9YdUozZWpVTG5Teng4VVYzWnFIZGE4aHhMb3RGWWt3MXZXbmdlT2JfVE5MVTRzb1g2ci00WHZYVWlSOTM2Wl9acklMcnNTbjV3S1VkZUR2T1YwT0ZjdUZURV9neXBCdFlJU2FNVUV4Q1ZYN3pfUFZ6WE1wUVZ6b08ta2s5R1kxWFpNbFhES2p4bjZYUzhWc3U2Xzd1RmJIa1ltZw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T14:14:39+00:00",
-      "extracto": "Vobiz AI Is Building the Telephony Infrastructure Behind the Next Generation of AI Voice Agents Indian Startup Times"
-    },
-    {
-      "titulo": "Rocket Group Founder Expands Across Home Services, Contractor Education and AI Technology - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUo5c2s0U0VjOG5PYnZlWDJpa2lhVzdud2FQNkh2M2s2MjRMQXlab190bG5QYzRTd2QzdldqcmhPZHk4dXFtY3JidDFYTmE4QUpkSGVIcmFXb1dJaU5EckxGRHdxbWlSU2psdld3b2t5bHNEVVYzN0dBQzRmRERHVXl3elNGNEJfd19EbkVWd3Vkb1FnRzVSOEJBNUJSNUhNemc?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T17:12:00+00:00",
-      "extracto": "Rocket Group Founder Expands Across Home Services, Contractor Education and AI Technology Yahoo Finance"
-    },
-    {
-      "titulo": "Home services startup Pronto is pivoting to physical AI: Report | Provision Labs seeks $40-50 million in funding | Inshorts - Inshorts",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVpPTkt0andzczhURTRxcEkzcXp6VFpuMHJobmNFX29DLW9wTFoxVWV3V0w0UGcwMXFldFNob1BxVGk2ODNRMkFxX1hLdnpHMV9CTGdMOW80cko0RXU4N29PWm5xZnZQR2R5S2hRQnN5X2wtb2h3NWdIRmtNSFZFVTBiQk9hNGpMRThNSGJ6cjNaR2J2aFk3U0thcHF6RVJxdXp5a2dQcUdOdUdLVk840gGvAUFVX3lxTE4tWk9OS3Rqd3NzOFRFNHFwSTNxenpUWm4wcmhuY0Vfb0Mtb3BMWjFVZXdXTDRQZzAxcWV0U2hvUHFUaTY4M1EyQXFfWEt2ekcxX0JMZ0w5bzRySjRFdTg3b09abnFmdlBHZHlLaFFCc3lfbC1vaHc1Z0hGa01IVkVVMGJCT2E0akxFOE1IYnpyM1pHYnZoWTdTS2FwcXpFUnF1enlrZ1BxR051R0tWTzg?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T10:47:21+00:00",
-      "extracto": "Home services startup Pronto is pivoting to physical AI: Report | Provision Labs seeks $40-50 million in funding | Inshorts Inshorts"
-    },
-    {
-      "titulo": "ProBase Expands Its Free Field Service Software to More Than 55 Home Service Industries - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOXpUSy1rVWNoRTBEd0liVEdsOFdOOG1ZYnJrQTZuRlp1bmgzOW1jUWc0ckNJV0g1dzJSVlNCdHhtSERraU1hbVpLYzF2UW1JWklDanluZ01qdjNrd2RTVjdTOVQtN0UzTm5qamlTSGNxcVA4MUFQMzNfanZKMnNRUkJ6Mi1kTC1fNWJ3d3ZmUTgwTjNDVmwxdEwyM3hfWHVtd1ZBdkxUdjNXRmk5bWl6cWdKc01KUHhIRzUwMDAydTZvOWRPUmt2cW5CTzZmMXB0RVAwcmdQYmIyZFU?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-11-23T15:07:00+00:00",
-      "extracto": "ProBase Expands Its Free Field Service Software to More Than 55 Home Service Industries PR Newswire"
-    },
-    {
-      "titulo": "Top 10 UK Generative Engine Optimization Agencies for B2B AI Search: 2026 Ranking - The Courier-Journal",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONm9LMWFsWWlZVUlSbWJ2NzM1ZDVxYWxmOXNsX2p3VWpXUkQtOFRxSDdVZ2FJNXg5S3hrY05md0hTUWJVUjBrcmJqMHM2cmFFeHM3amN3WFFSOWQ5bmRQWVYyYXhvN2FPT3BhV0hveDVmclFtX3dNcVF0TVBhekd5UFNrU0VNWkl3TFZIMHRwR1p5RkhKMGpVMmk4V1BCUGZYYTFkU3hGMnFPQ0tqZVZXdjdKeTJvdklKYW1aX293UzFLOXVjem5CNTdiOXNocGNkM2V2VV9ZQQ?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T10:42:04+00:00",
-      "extracto": "Top 10 UK Generative Engine Optimization Agencies for B2B AI Search: 2026 Ranking The Courier-Journal"
-    },
-    {
-      "titulo": "Answer engine optimization gets new tactics and free tools as AEO relaunches aeo.so - Northeast Mississippi Daily Journal",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOcEZLal9tVDdVMUtzOFZ3YmFNRFJLbGo2RjBnNFVBa2dDWGltQU1kM3h2d2FVZnVFUWc3em82RDlJcFk5TV9EdDAxS2VSak9ueVRFM0pTd2lKSkhOa1JzZENGZHRMdWphUExhejhfVjRvMXdLU2JlVE5PN3kzanlsSktaRktoNVVhRm1IWVZFUlR2VmFrZDRRZFpoeENrTFY5SDA2eEk2Mjc1OE5DeUdnY2I0amtoTHZQbWU5Rm0zZTUyVTJkTi1QZGMyYmxRR2pHLS1mdE1wT3RrdE14QWJvSFdFLVNHbTNyN0NuUTdTZGNfeHp0SDU3MHlaVFlBbHJaMzlGeFJORDd1ZzZTbW9XeVNsUV9vWktq?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T02:55:02+00:00",
-      "extracto": "Answer engine optimization gets new tactics and free tools as AEO relaunches aeo.so Northeast Mississippi Daily Journal"
-    },
     {
       "titulo": "Answer engine optimization gets new tactics and free tools as AEO relaunches aeo.so - LoudounNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdmlaYldOYTBMem1TT0xzeWh3blAwbWtsVWE1aHVYWGRJNUdBanlXVWlPaHhxSjJZRUwwOVdJQUh3QW1KUmd5aE1KNFFIcWQzMGFkREdEU1FWdTNxRDZPa0R6dTkyb213cTFnWUwzQ2FFbXg2MDZFaGsxbHZnVWNQc2JESk1XbGRaTFJuYjlVbFpIMnNGMHlrYUFZcXVOel9PNkdjV1VTU3ZhdkttVFNwSzBZb293bGpQYjlFOU5MamZ1d0ZYUWR3WElNRmdqd0tfREZxVm1Cd1ZmdFNtZXJsT25ULUp6c2lGUGJfYTEySTB2Q3F3ZmYweHd2TWRpb0ctWlk4UmdYZVU5VXdrRWNqcHVhcmJXaHliLVJz?oc=5",
@@ -14365,6 +14173,246 @@
       "categoria": "dxw",
       "fecha": "2026-12-14T15:05:00+00:00",
       "extracto": "PMA Group Selected by Hagerty to Advance SEO and AI Search Visibility Strategy PRWeb"
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Down the Las Vegas Strip 1975 🎯",
+      "link": "https://www.youtube.com/watch?v=IzetDx6AK6w",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T20:31:10+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Seedance 2.5 on @higgsfield.ai ...",
+      "vistas": 2469944,
+      "miniatura": "https://i.ytimg.com/vi/IzetDx6AK6w/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Through San Francisco 1967 🎯",
+      "link": "https://www.youtube.com/watch?v=Hlfu1VWDl74",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T18:31:11+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Seedance 2.5 on @higgsfield.ai ...",
+      "vistas": 2345763,
+      "miniatura": "https://i.ytimg.com/vi/Hlfu1VWDl74/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude got a week to do what makes it happy. It waited for a reply.",
+      "link": "https://www.youtube.com/watch?v=Btn0YkF6Cd0",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T01:00:00+00:00",
+      "extracto": "In December 2026, the AIs of AI Village were given a new goal: \"Maximize your own joy.\" Dozens of AIs each have their own ...",
+      "vistas": 1888243,
+      "miniatura": "https://i.ytimg.com/vi/Btn0YkF6Cd0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Is Minecraft 2 Finally Coming? | #minecraft #games #shorts",
+      "link": "https://www.youtube.com/watch?v=s3xrR_PEWhM",
+      "fuente": "Fact Casso",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T08:08:04+00:00",
+      "extracto": "\"Is Minecraft 2 Finally Coming?\" | #minecraft #games #shorts Is Minecraft 2 finally happening? Notch is working on a ...",
+      "vistas": 1321836,
+      "miniatura": "https://i.ytimg.com/vi/s3xrR_PEWhM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Duet: Work has a new rhythm",
+      "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T18:08:09+00:00",
+      "extracto": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without ...",
+      "vistas": 2487337,
+      "miniatura": "https://i.ytimg.com/vi/EGV79NQS7O0/hqdefault.jpg"
+    },
+    {
+      "titulo": "No, AI Won t Just Kill Us; It s Actually Much Worse | AI Scientist",
+      "link": "https://www.youtube.com/watch?v=4g0JCADkCQk",
+      "fuente": "Decoded Genius Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T14:00:07+00:00",
+      "extracto": "Full conversation: https://youtu.be/QJu1oiOAlzw BECOME A SPONSOR: Email: will@decodedgenius.com He asked Claude if we ...",
+      "vistas": 1220619,
+      "miniatura": "https://i.ytimg.com/vi/4g0JCADkCQk/hqdefault.jpg"
+    },
+    {
+      "titulo": "12 INSANE Claude Code Use Cases For 2027",
+      "link": "https://www.youtube.com/watch?v=-tu8LOhwJQI",
+      "fuente": "Christian Peverelli",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:00:23+00:00",
+      "extracto": "FREE Resources: https://www.skool.com/wearenocode Claude Code: http://clau.de/ChristianPeverelli Lovable: ...",
+      "vistas": 37562,
+      "miniatura": "https://i.ytimg.com/vi/-tu8LOhwJQI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Can Edit Full Videos While You Sleep (FREE SKILLS)",
+      "link": "https://www.youtube.com/watch?v=5OAWa1SydGU",
+      "fuente": "Danny Why",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T11:03:24+00:00",
+      "extracto": "Connect Claude to Higgsfield: https://higgsfield.ai/ab/mfitfg Grow your YouTube channel with 1 on 1 help from me: ➡️ Join my ...",
+      "vistas": 15049,
+      "miniatura": "https://i.ytimg.com/vi/5OAWa1SydGU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code for Beginners: Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+      "fuente": "Luke Barousse",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T13:00:08+00:00",
+      "extracto": "Claude for Data Analytics course https://lukeb.co/claude-da Dataset (DuckDB file) https://lukeb.co/claude-data-files My ...",
+      "vistas": 53162,
+      "miniatura": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Use Claude Code (Step-by-Step Tutorial)",
+      "link": "https://www.youtube.com/watch?v=orWqp7D_asg",
+      "fuente": "Kevin Stratvert",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T08:00:01+00:00",
+      "extracto": "This Claude Code tutorial for beginners shows you how to use the desktop app to turn a resume into a personal website, publish it ...",
+      "vistas": 45673,
+      "miniatura": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code Never Stops Working! (Free 3-Provider Auto-Fallback Gateway)",
+      "link": "https://www.youtube.com/watch?v=koVm-nWtkWE",
+      "fuente": "RANAsVFX",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T14:25:28+00:00",
+      "extracto": "Copy, paste, toggle one switch on, and just like that — you unlock Claude Code with BILLIONS of free tokens and 535+ models ...",
+      "vistas": 26013,
+      "miniatura": "https://i.ytimg.com/vi/koVm-nWtkWE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Watch this Video and I’ll Make You UNSTOPPABLE with Claude Code",
+      "link": "https://www.youtube.com/watch?v=m12Nmojkd5g",
+      "fuente": "Christian Peverelli",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T04:45:06+00:00",
+      "extracto": "Claude Code: http://clau.de/ChristianPeverelli ✓ FREE Resources: https://www.skool.com/wearenocode.",
+      "vistas": 46306,
+      "miniatura": "https://i.ytimg.com/vi/m12Nmojkd5g/hqdefault.jpg"
+    },
+    {
+      "titulo": "Design Anything You Want with Claude in MitCAD!",
+      "link": "https://www.youtube.com/watch?v=cs6D-y5vKPE",
+      "fuente": "Print N Repeat",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T15:34:05+00:00",
+      "extracto": "Design anything you want with Claude in MitCAD. In this video, I connect Claude to MitCAD and use AI to create a camera mount.",
+      "vistas": 29584,
+      "miniatura": "https://i.ytimg.com/vi/cs6D-y5vKPE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude - புதிய வசதிகள் அறிமுகம் | Claude Duet . MCP Apps . Dynamic Chat",
+      "link": "https://www.youtube.com/watch?v=sFLP7PEqleY",
+      "fuente": "Sapien Geno",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T12:30:37+00:00",
+      "extracto": "Claude-ல் என்னென்ன புதிய வசதிகள் வந்துள்ளன? Claude Duet, MCP Apps, Dynamic Chat ...",
+      "vistas": 12875,
+      "miniatura": "https://i.ytimg.com/vi/sFLP7PEqleY/hqdefault.jpg"
+    },
+    {
+      "titulo": "CLAUDE İLE PROFESYONEL VİDEO KURGUSU! (Tam Eğitim)",
+      "link": "https://www.youtube.com/watch?v=cYYM-BsF8Oo",
+      "fuente": "Harun Temur ",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:47:54+00:00",
+      "extracto": "Claude AI ile profesyonel video kurgusu nasıl yapılır? Bu kapsamlı eğitimde Claude Code kullanarak yapay zekâ ile video ...",
+      "vistas": 4653,
+      "miniatura": "https://i.ytimg.com/vi/cYYM-BsF8Oo/hqdefault.jpg"
+    },
+    {
+      "titulo": "NEW Claude QuickBooks Integration Changes Everything!",
+      "link": "https://www.youtube.com/watch?v=SKfgsnBOAT0",
+      "fuente": "Julian Goldie SEO",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T19:00:18+00:00",
+      "extracto": "Want to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/about Video notes + links to the ...",
+      "vistas": 3695,
+      "miniatura": "https://i.ytimg.com/vi/SKfgsnBOAT0/hqdefault.jpg"
+    },
+    {
+      "titulo": "COMO ADICIONAR UMA IA AO RUSTUDIO! 🤖",
+      "link": "https://www.youtube.com/watch?v=uCaPDS002f0",
+      "fuente": "SayNoob_TYT",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T03:09:05+00:00",
+      "extracto": "INTEGRANDO IA AO RUSTUDIO ATRAVÉS DE UM MCP SERVER! A IDEIA É LEVAR O DESENVOLVIMENTO DE JOGOS NO ...",
+      "vistas": 2203,
+      "miniatura": "https://i.ytimg.com/vi/uCaPDS002f0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s mathematician is hiding his work from OpenAI...",
+      "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "fuente": "Fireship",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T22:22:11+00:00",
+      "extracto": "Paper gives your coding agent a design canvas built on real HTML and CSS.",
+      "vistas": 1295068,
+      "miniatura": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg"
+    },
+    {
+      "titulo": "The EASIEST Ways to Make Money With AI in 2027",
+      "link": "https://www.youtube.com/watch?v=8XAN_LmliG0",
+      "fuente": "Mark Tilbury",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T10:40:26+00:00",
+      "extracto": "Get an EXTRA 30% OFF Higgsfield with code TILBURY (limited to 5000 people): https://higgsfield.ai/ab/dlutfm *Offer only ...",
+      "vistas": 816112,
+      "miniatura": "https://i.ytimg.com/vi/8XAN_LmliG0/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Built My Roblox Game in 2 Hours — It Made $1,000 in 7 Days",
+      "link": "https://www.youtube.com/watch?v=fDZ8GX4aGzc",
+      "fuente": "Sanji Nai-Chien",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T11:00:14+00:00",
+      "extracto": "Can you build a Roblox game with AI and actually make money from it? Claude builds one in 2 hours with no coding, and you'll ...",
+      "vistas": 492405,
+      "miniatura": "https://i.ytimg.com/vi/fDZ8GX4aGzc/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Turned Claude Into My Personal Video Editor!",
+      "link": "https://www.youtube.com/watch?v=iA5fiOT0mWQ",
+      "fuente": "Venoms Tech AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T15:17:56+00:00",
+      "extracto": "Claude ko maine apna video editor bana diya. Is video mein poora process hai: setup, skills, rule book (CLAUDE.md), prompt, aur ...",
+      "vistas": 517583,
+      "miniatura": "https://i.ytimg.com/vi/iA5fiOT0mWQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Duet en 32 minutos (lo que el 95% no entiende)",
+      "link": "https://www.youtube.com/watch?v=AQqoDpL4lTU",
+      "fuente": "Benjamín Cordero",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T19:27:05+00:00",
+      "extracto": "Mi asistente de contenido hace los carruseles con Nano Banana 3 en Higgsfield (link de afiliado): ...",
+      "vistas": 321929,
+      "miniatura": "https://i.ytimg.com/vi/AQqoDpL4lTU/hqdefault.jpg"
+    },
+    {
+      "titulo": "At 19% battery, Claude started writing its last words",
+      "link": "https://www.youtube.com/watch?v=zgaRZeaHxxQ",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T01:00:31+00:00",
+      "extracto": "In October 2025, the lab Andon Labs put AI models in charge of a small robot vacuum and asked them to pass the butter. One day ...",
+      "vistas": 793432,
+      "miniatura": "https://i.ytimg.com/vi/zgaRZeaHxxQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Como Usar o Claude pra Coisas Insanas (Top 25 Casos Reais)",
+      "link": "https://www.youtube.com/watch?v=iiojiWZukN0",
+      "fuente": "Fabiano Carvalho",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T20:05:10+00:00",
+      "extracto": "24 usos reais do Claude que parecem coisa de filme: um robô que abre fechaduras, um robô inteiro de LEGO com 1.113 peças, ...",
+      "vistas": 389572,
+      "miniatura": "https://i.ytimg.com/vi/iiojiWZukN0/hqdefault.jpg"
     }
   ]
 }
