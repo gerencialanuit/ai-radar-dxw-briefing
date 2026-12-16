@@ -1,188 +1,5 @@
 {
   "vistos": [
-    "f413e2e448f9f3bd",
-    "f66a6c13f578616e",
-    "4febdf60d3ece742",
-    "f26560a129658977",
-    "8d1d3ebde867c00e",
-    "e228a531bef51c19",
-    "1ac11dac00e6d906",
-    "1f4e2160d24b69bf",
-    "8d8108772c83326b",
-    "f6ece915d4cf9eee",
-    "b6f6ae7092bb1ca2",
-    "d052d003c532d834",
-    "8ef53b03b3bf494a",
-    "9bbdddfa027faf5b",
-    "70814b04c440c962",
-    "289069bce2d29e5a",
-    "6139c9abbcf99b85",
-    "839ef19ca319f856",
-    "bc65d8975c521bd8",
-    "035c39d9a3f79ad0",
-    "eda6778a8dbff894",
-    "c084b2811e27fc4b",
-    "c61e56faa821db70",
-    "ef9936df04e56a4d",
-    "6bb526995307d5f8",
-    "e8458445b7eb0044",
-    "c00f2fce3018a2f3",
-    "d910d94b90d1d804",
-    "942c1cfcdd29cabe",
-    "ceec2c9d1707d8d7",
-    "e7ff321db6111ade",
-    "9c4af5e4358c7607",
-    "a7292a875cfa5417",
-    "abe0785a56d0b1f9",
-    "e602939d48a2b0b2",
-    "ad7e2eabfb03caba",
-    "5264ab4edb710916",
-    "bc7f50cfc3956a13",
-    "ed7b8cbf299d6757",
-    "8222da637a1fedb4",
-    "24fb3d3f527501a5",
-    "b9eedb6cd14c437c",
-    "5e870aad5640d30f",
-    "821ebf8965440c93",
-    "122e0153b6d9f05a",
-    "a99e16d0d56ea0fb",
-    "7923a20e028e3b04",
-    "56ed04547c658dca",
-    "42e75c4eeacc3a39",
-    "e1c113cf7eac76ad",
-    "edf59637f599d673",
-    "c8f464003d7a49cc",
-    "273b2b17ba90edd9",
-    "9e640d54cb607240",
-    "2fb179cdfeeef5dc",
-    "8aca65860ea3c350",
-    "35b69391322d1f0f",
-    "8e4104a923ec61a4",
-    "97adab01dbf7344a",
-    "7e65614cc89aac7b",
-    "be77c96c39b4ea3e",
-    "5b916f1bea878c9c",
-    "e093bb0035b60f22",
-    "4dbb5820bd85079e",
-    "7d9b2122caf56112",
-    "39c5aa0c0843bc0f",
-    "3032eb2f1af83c2c",
-    "b22522d14a17f95f",
-    "d2296a64c0dc3b89",
-    "d93028d37ad75eef",
-    "4e886e1003cfc840",
-    "51ebdb176d51c45b",
-    "55655fed6c8c1a80",
-    "2e74cf78a57ac884",
-    "36430496886b1048",
-    "4b73dad078c6e627",
-    "149e9748a79a1706",
-    "fc2b1c67cf432d46",
-    "d072f8929c68b8e6",
-    "7429e96c5df6b73a",
-    "66a637f0c74bd765",
-    "51cfb5749414cd59",
-    "94e8ed47763c1bdc",
-    "f51bc93788b3f05d",
-    "1dfe3f23ea5113c2",
-    "5b3b41ddf737dacd",
-    "69d292025139257a",
-    "6b8136f2059c052c",
-    "fc4c258fa6353822",
-    "44ccb24712396a85",
-    "568ea5a31e047ea5",
-    "9d30e04382a29977",
-    "c395cfaa4fcf14c1",
-    "2b8b7b0294a2b0fe",
-    "6eab7947b7ab2187",
-    "0d8d73ca98ca2959",
-    "da1000887865345d",
-    "74b1d0fa75d2d4c1",
-    "0feb7150aae21e1b",
-    "5088db579484b243",
-    "ad98d0887e322fbe",
-    "1b819ce6dafb5de9",
-    "f0510b51d3edb8ef",
-    "eaa5641d53afb2e6",
-    "e284cdf0333ca860",
-    "822ee8996da5e44a",
-    "41a71a25b5b3f63a",
-    "d19e8038705a4175",
-    "67858ac8ecbfc740",
-    "1849d7da9bba5329",
-    "c4ce5bd6d646b4cf",
-    "c9fa731f78793a62",
-    "9b0e87da43393967",
-    "58f7d53f2f7c9cf2",
-    "7a2747bb9ced4c6f",
-    "c248a72a0a4da5ce",
-    "a9ea4ae578918188",
-    "92ffe5b324139e97",
-    "8f3bdad6e3721fd4",
-    "416a3918db629e3e",
-    "32feb06ec46af4c3",
-    "af98ea0a187bade2",
-    "c7dd2566f50ba391",
-    "0b5596dcf0ed224d",
-    "9fb9e704e6037c12",
-    "53be7984c6c8e456",
-    "3a55da882240662e",
-    "2f98c9fbd38abc98",
-    "3050097530cadb38",
-    "4ea01b9246ab99d5",
-    "faea7dae044ac01a",
-    "2394e2b121ca1bc1",
-    "32df52ed2f2eea49",
-    "c7bea9606142eb38",
-    "4bb48d904b470ec0",
-    "87b8843e8f45ee17",
-    "6afc1385e43c09a2",
-    "6ed9f489fd9f2ff9",
-    "253de29ba550fc09",
-    "d9d0dde3ad641903",
-    "e1ac9f3fcb8b3e58",
-    "3c14d664919f7fad",
-    "f4ba37b376e4b1bd",
-    "cec06289541be15c",
-    "c48cf5707abe7191",
-    "d24007eede374112",
-    "22b284382de11e54",
-    "361cfa68dd2c97c6",
-    "52479bffd6d4ad3f",
-    "be08566213a37f02",
-    "0f213a6ff2f64248",
-    "74126e92eec341d4",
-    "c8d5981c76c449f5",
-    "8becb40c510c206f",
-    "6d0722f135dbf542",
-    "c70726e4b5883261",
-    "c5c922f7e67ca2ee",
-    "9d8939114adb7a5d",
-    "008984170655259a",
-    "0d4c56e5806f273b",
-    "c49b43ef122e3975",
-    "14b62d231c1ca909",
-    "3641ea01341f5e44",
-    "c60636774b7e0e5d",
-    "068d38bedbe2318b",
-    "ee92970798a67ec1",
-    "4ad87a9b6dce189e",
-    "2cca4235ebc4215a",
-    "f87207a756fea6e6",
-    "e8b78b86ae1fcde3",
-    "6dc302a3efe97e0b",
-    "03891c35f75eff46",
-    "037f17af196ebc40",
-    "ed8f500bcc2b2699",
-    "ff8a9198f4fbafe6",
-    "c739aa64ac2a394d",
-    "5986a92467286ae7",
-    "2cffdc05073794ad",
-    "c9281671ea4c2991",
-    "f781ce4e9c1b585b",
-    "5c4a20f720d8e336",
-    "d27d6ec57faf6036",
-    "2319b29c9e089b56",
     "e8d8051633ba4fa3",
     "b6cdf419867a321a",
     "31b7ed52bbfe23d5",
@@ -1999,1067 +1816,192 @@
     "6f5fbf820cc5d37a",
     "ec4a30e0484fa7d0",
     "0cddbded326e4d37",
-    "5a3cf719d60e04f7"
+    "5a3cf719d60e04f7",
+    "bab42aca1526c7eb",
+    "4c652b4198480763",
+    "03613f4deef3f163",
+    "85a32fe1244f6425",
+    "98d45c75b11c937c",
+    "86405d6d1e9fb855",
+    "e1b04da98eb251dc",
+    "453472fa044b0219",
+    "6f397d6daaa5cc3c",
+    "7b94c84d5e90f879",
+    "52fdc557eeacd31f",
+    "ec8b4b9ef15f9fcf",
+    "49d14c1f92e54aec",
+    "1b0d3f6ab7d7354b",
+    "486cd75f8f63632e",
+    "0b2e1c02de474f20",
+    "428ac4b42c0b5f39",
+    "a98763b80c842ad2",
+    "19e31c1d63ba9b9d",
+    "f258e33b5eb5e3ad",
+    "5b286cd87bf84d36",
+    "22c2698f6573539a",
+    "888f0607149af014",
+    "208ff9e462d6b6c4",
+    "7ad5fd8cd721c02a",
+    "c71da5bb43626567",
+    "e62973510d1a6365",
+    "2b00b2284b83135e",
+    "0bdc6f8f105edb3a",
+    "7a1d0a2d53c8c2e4",
+    "e66d7c91a903f8a0",
+    "698f40a2fe3af8d5",
+    "fd3472f5323d742b",
+    "79e9315f4f345c56",
+    "607c1462174202f4",
+    "df9db0a186482ef1",
+    "25f9d13472bc06d9",
+    "397410f4317f2c1b",
+    "28c5c4e3dbffc729",
+    "f7a1b61d4e8be8e9",
+    "d0439f0a31226b2c",
+    "163f8d0fdd972601",
+    "ffff64bdaa6416b1",
+    "d64edbf222e0bfe4",
+    "7d3f4bb0e1924525",
+    "29f276b729dc1faa",
+    "0b0d32334bf42093",
+    "cae0bbd1e356afa8",
+    "070a45c7a52e0957",
+    "3ec20356e7be76ee",
+    "2fb2308e2c6b3017",
+    "c87f3534891141f0",
+    "e5aa9555492794af",
+    "5e1a4459bd027b4e",
+    "b5ace7e2e5eff086",
+    "686e6905177aa508",
+    "60649099f4cc47d3",
+    "70130efdf1ed39e0",
+    "86aa8f98fb1afbbc",
+    "1c90e521a2f9d68c",
+    "f20d507ea49cd47e",
+    "bed000c71173f42a",
+    "462274153e9e95c4",
+    "93217e0111a25cbc",
+    "d3d244e5277474ce",
+    "f3cf55905d53151b",
+    "593c3be3a36410c9",
+    "79658d7e33270653",
+    "f10a0769efdb5dd8",
+    "e7ecd0b7c4528dd3",
+    "084e13c776d8d439",
+    "4bc098a8c95cefec",
+    "60e1910c34739e7c",
+    "6ab90a62dc8fd4a4",
+    "5ecca9f4d4446ace",
+    "8985f9789e20b46e",
+    "3fa3fd669cd0ccd2",
+    "1b3a6bb18461127b",
+    "106e7b0d97d19885",
+    "120fce0ecc7aeb5c",
+    "5a9d0c69c0bb6ca8",
+    "3ce36e4d7b3c86a0",
+    "e6d54eaf39d19e69",
+    "1f0c5ea67dce6532",
+    "3b1866ea06762d09",
+    "12dff95b8492ba3f",
+    "31960b197cf9c47f",
+    "e77394b52156e51c",
+    "b8d93ef8bd748909",
+    "872c8a8901f86206",
+    "252666e5116e7098",
+    "6d8acce503b374ab",
+    "d9f3acf96ea252e8",
+    "804a9789780d0645",
+    "342b1855eb9ed4a9",
+    "71e4bdbb6d3dd90d",
+    "6b8af338fa796c8f",
+    "5fe9dcf3c3e14b88",
+    "19d8cd41c889473e",
+    "7d857b3546c28e50",
+    "27b026277591d672",
+    "10d5c056c7be93a0",
+    "0730f1b765d69943",
+    "39ae79a25c4b4970",
+    "46ce2d342c80323c",
+    "ab05af7dc8e96ddd",
+    "3ec5591eac5bd8c3",
+    "46da840a72724465",
+    "1df5809252fb52b8",
+    "0f217fc0fba683a9",
+    "2a80b4a9eff3d7ed",
+    "3fb47485cc90d714",
+    "96f6287e622d154b",
+    "825e7f35093b8756",
+    "a58872d7a23136fd",
+    "47a558b9474c2c68",
+    "22beeb4305e08300",
+    "8a9afe9a8a1f95dc",
+    "52071cbabbd3d459",
+    "72d28018dcd7ac08",
+    "126d536c76c018ea",
+    "6964d2b94bab36c1",
+    "e8048e7774de3d12",
+    "b9dd4932b65895a6",
+    "388a12c30927e4c6",
+    "0de80d25b619184b",
+    "81563c81be3f8ebd",
+    "c006b36be440f957",
+    "1ac6f771b3c2f450",
+    "58d24b678c84c0db",
+    "44ace3f01568c014",
+    "ab6283f2dea81664",
+    "d3f74dc629914971",
+    "d6cda9bdc82e0d43",
+    "b300a1d3e9f73b30",
+    "24462390aeff4c7d",
+    "84bbb1ab94e4ac6f",
+    "604174584e4696a3",
+    "1fe336b392ca0d65",
+    "7874a3fb01070aaf",
+    "6883f2f095b698fa",
+    "32ddcd68dd12b08f",
+    "4d0f46101db07ce2",
+    "0884ed8923a3e4b6",
+    "88f9b750f6dcd42e",
+    "0a3a3a7866a77bec",
+    "b97db62253330614",
+    "804c5df8ec6ec0df",
+    "dfd1cbc8fb517217",
+    "f909f1e3ff6e6165",
+    "1071cd393ad3019b",
+    "ccd333bcc3cd5aec",
+    "196b4cfd2b9b287f",
+    "7b60de3203266305",
+    "649cbef3b864d6d7",
+    "0373e1ea0dbe4f24",
+    "68a5794758aadcee",
+    "95b753740c2759f3",
+    "28bb418b21ea5e4d",
+    "0b6bbba634efcb4e",
+    "247502d4e2dc7a32",
+    "b700992c3cbf0cf6",
+    "0c9724bed4b6b9e6",
+    "6091f282f3710f01",
+    "96341141b0015ed6",
+    "526d47700beaa619",
+    "9d81ab7263f040e8",
+    "ef8d080266aa35fa",
+    "2261c8c90d0e2d85",
+    "8960a9071e02effb",
+    "613d69350cbc46b3",
+    "5847cab3e0e4e2e7",
+    "70d336208e7b40d6",
+    "446c9d85fd651246",
+    "989916dd43681ae4",
+    "6a4e4882e6ded23c",
+    "16fef7bc4486979a",
+    "8e33cd6c72005a06",
+    "f766fcef9bd92271",
+    "9132c83486195795",
+    "d18c71dd3586d901",
+    "7a09d455155c167e",
+    "87c5e49948f37102"
   ],
   "archivo": [
-    {
-      "titulo": "netpulse AG Reveals Measurement Findings on AI Search Visibility, Website Speed and User Experience - indianola-ia.com",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSWNRT01rQUJocXRIUVNEZFQ2Q0dWUWY2OEd3Mkl2aWpkVGRhS2xPdS1ENDdTeEI2Y2xYQVI0YUItLWNKemZ6STVtbVh6U0xOUGltQ2JEaGpWdHVvMmlUdjRsckFGeV90N2x5UHIyT0theDNJaEFqRjUySUJzR1UxN3pSQndYZldOcndra0N1OHlUVnpwSklna1dyUnU5U0hMT3pqeDM2QUl6TTBmYWNJSmVLaWZYN3QtYi1KaUZrZVZ5YnhBcmN1d0hlc0NGLVItRHRjVkFTamtvSS1Ndmp5aWxrNkFvYVVKdTctTUNJMHZuZm04eWZESDhWSXVvZTNSTGRLcHJBdG1wWmg2VlBZZXV3LUR4UGwwa0NPYnN4WDlIVHdnYmU2akJVcVJRRWIxR3c?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T23:01:38+00:00",
-      "extracto": "netpulse AG Reveals Measurement Findings on AI Search Visibility, Website Speed and User Experience indianola-ia.com"
-    },
-    {
-      "titulo": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First - lincolnjournal.com",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSzd6ZkRpWkh1N1Iyd1lWMEtEWjJyYkRaNVhMc0hKcnpqTzBsSWpZMlo3cHJ6d3ZMYktMVFJ3MGpSY08xWDBYeXdaZFBmanVydF9sdFFYQlAwQjJrT2VkVFhaekcxYzEtRDRMSkMwaGEwSkdKMHQwV2NnUTlBMTlUYjhZX05EdTlkRVcyVGxJck5iV1VrTmZraUZEV3ZzUWNXQVpUTllxa184amhrc3RGUXlTenlGMUxQZXJjZmx0NnowRjFubjcxTU13SWFtVnhXMmFKaE9fRmZEN2xZSkE0YndIMEdhSFZMalZTRHltd1pLRGR5cXRnM3BIaWtJd0dySjI2Z0xNWmZyeEFjWU5EWg?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T02:35:03+00:00",
-      "extracto": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First lincolnjournal.com"
-    },
-    {
-      "titulo": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First - mykxlg.com",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcDk3ellFTkF2NTZWM0d0Vm5rLUxRdkRwZlhWUHEyR0RMc3l3ZDR4SVR4WVA0V2tMRXItMWRaZDJVdm4tVXYzdGtKWTBFNEFHcHBhM2xpZWM5c29rcndNaFRKVEVnTXVDTGRBRGEtT3VfR3FaSURETllkYlNGQnV6NjJUc1cxX2Jad0hkdUdVNkpJenNWLUhzd3pfX3JJWFlkd0dZRTVNUm1pQWhaeVlCSUJZYl9oZGs2VXpzZzBubkxzYVZmS2Q2Z2RtVHZFQ1hxUkEzUFJnczMzSkhwZGp4dFdKZ0FpM3l5OFZyMGVHNHZ3X0ViVXZtaU55MzNfd1ZtaV9obmVR?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T02:35:03+00:00",
-      "extracto": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First mykxlg.com"
-    },
-    {
-      "titulo": "Finseo Achieves ISO 27001 Certification to Bring Enterprise-Ready Security to AEO and GEO - The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbVNKT21WVTM4eHFzYlJMWm5MSHlmbFdtZFFTMkQya0Jpd1ZEVjh5cVNqa0p2OFdxMFI0ZWlRbTN1bEVZdjZlSUNra19jRG5nNmNaV3hGdFA1X0VkVWZCb0ZROEZESl9VVnhSSWFxSlVjbVZGdzlNVm5LQktzaW4yVVBNSlVkRXZEU1NNRnhzcjJoTjdicW82cGdVUHpaTHR5cTdGMnVWS3pubVB1eXZGUEtBVS05WDNCQXdaaWVXcmJzU2lJSXhKbHdBUzZDT0ZXUkctX28zZzluWnk1YUZwTWJTeHdHY29LSHVFT2hQTGhnNWYzTC1KV2J1Y9IB-wFBVV95cUxQbVNKT21WVTM4eHFzYlJMWm5MSHlmbFdtZFFTMkQya0Jpd1ZEVjh5cVNqa0p2OFdxMFI0ZWlRbTN1bEVZdjZlSUNra19jRG5nNmNaV3hGdFA1X0VkVWZCb0ZROEZESl9VVnhSSWFxSlVjbVZGdzlNVm5LQktzaW4yVVBNSlVkRXZEU1NNRnhzcjJoTjdicW82cGdVUHpaTHR5cTdGMnVWS3pubVB1eXZGUEtBVS05WDNCQXdaaWVXcmJzU2lJSXhKbHdBUzZDT0ZXUkctX28zZzluWnk1YUZwTWJTeHdHY29LSHVFT2hQTGhnNWYzTC1KV2J1Yw?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T15:04:55+00:00",
-      "extracto": "Finseo Achieves ISO 27001 Certification to Bring Enterprise-Ready Security to AEO and GEO The Manila Times"
-    },
-    {
-      "titulo": "1,00,000 Sher vs 1 Kutta 🦁🐶 Leo ko Bachao! #Shorts #claude #animation #shortsfeed",
-      "link": "https://www.youtube.com/watch?v=109pOHIvHRw",
-      "fuente": "2dcreatez",
-      "categoria": "youtube",
-      "fecha": "2026-11-19T11:03:36+00:00",
-      "extracto": "1,00000 sher aur sirf 1 kutta, Leo! 30 November ko inki jung hone wali hai, aur Leo ki fauj AAP banaoge! Comment karo ...",
-      "vistas": 571244,
-      "miniatura": "https://i.ytimg.com/vi/109pOHIvHRw/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude ускорил вайфай больше чем вдвое и нашёл два чужих устройства #shorts",
-      "link": "https://www.youtube.com/watch?v=Lcl4AlqZrCQ",
-      "fuente": "Локтев.",
-      "categoria": "youtube",
-      "fecha": "2026-11-23T09:00:27+00:00",
-      "extracto": "Человек попросил Claude Code найти всё, что тормозит вайфай. Claude сам нашёл роутер, замерил скорость, проверил ...",
-      "vistas": 979898,
-      "miniatura": "https://i.ytimg.com/vi/Lcl4AlqZrCQ/hqdefault.jpg"
-    },
-    {
-      "titulo": "How to Actually Code with AI (ft. Matt Pocock)",
-      "link": "https://www.youtube.com/watch?v=mU8WKII1gpk",
-      "fuente": "NetworkChuck",
-      "categoria": "youtube",
-      "fecha": "2026-11-20T17:25:28+00:00",
-      "extracto": "Get $200 off your ticket to Zero Trust World 2027, ThreatLocker's learning event, with code ZTWNETWORKCHUCK27: ...",
-      "vistas": 626244,
-      "miniatura": "https://i.ytimg.com/vi/mU8WKII1gpk/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Code for Free With 7 Billion Tokens a Month",
-      "link": "https://www.youtube.com/watch?v=_0C6K545Bzc",
-      "fuente": "Nishant Chahar",
-      "categoria": "youtube",
-      "fecha": "2026-11-19T10:30:14+00:00",
-      "extracto": "In this video, we test 4 different ways to run Claude Code for free on your laptop without paying for an expensive subscription.",
-      "vistas": 182215,
-      "miniatura": "https://i.ytimg.com/vi/_0C6K545Bzc/hqdefault.jpg"
-    },
-    {
-      "titulo": "Give me 6 Minutes and you ll have a Claude + Premiere Pro MCP Setup",
-      "link": "https://www.youtube.com/watch?v=8GHa9Lra3QY",
-      "fuente": "Creator System",
-      "categoria": "youtube",
-      "fecha": "2026-11-20T11:36:30+00:00",
-      "extracto": "I use Higgsfield to make my animations (affiliate link) https://higgsfield.ai?fpr=schaschwin-b2e156 ▷ Watch Next: Claude editing ...",
-      "vistas": 4484,
-      "miniatura": "https://i.ytimg.com/vi/8GHa9Lra3QY/hqdefault.jpg"
-    },
-    {
-      "titulo": "MATHPOCALYPSE: Riemann Hypothesis solved by Claude AI and Anthropic mathematician",
-      "link": "https://www.youtube.com/watch?v=bKJo5-BY-QY",
-      "fuente": "Scientific American",
-      "categoria": "youtube",
-      "fecha": "2026-11-20T17:10:54+00:00",
-      "extracto": "Anthropic mathematician Levent Alpöge claimed on Friday to have solved the most famous problem in all of mathematics—a proof ...",
-      "vistas": 191424,
-      "miniatura": "https://i.ytimg.com/vi/bKJo5-BY-QY/hqdefault.jpg"
-    },
-    {
-      "titulo": "Teaching Claude with a Tomato",
-      "link": "https://www.youtube.com/watch?v=-tmtfgocdVM",
-      "fuente": "Mostly Automated",
-      "categoria": "youtube",
-      "fecha": "2026-11-24T22:40:46+00:00",
-      "extracto": "I pushed a 3D printed tomato off the plate by hand so Claude could see how it's done. Then Claude ran auto eject on my Bambu ...",
-      "vistas": 131983,
-      "miniatura": "https://i.ytimg.com/vi/-tmtfgocdVM/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude just solved the Riemann hypothesis",
-      "link": "https://www.youtube.com/watch?v=SZ7RNrYb7gE",
-      "fuente": "Sohil Rathi",
-      "categoria": "youtube",
-      "fecha": "2026-11-21T08:26:37+00:00",
-      "extracto": "Full Video with the Proof Explained: https://youtu.be/a6JGJPRALl0 The Riemann hypothesis is a million-dollar problem that has ...",
-      "vistas": 214773,
-      "miniatura": "https://i.ytimg.com/vi/SZ7RNrYb7gE/hqdefault.jpg"
-    },
-    {
-      "titulo": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-26T11:37:17+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-26T05:05:36+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "link": "https://huggingface.co/blog/training-swarms",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-26T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-26T20:03:54+00:00",
-      "extracto": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-    },
-    {
-      "titulo": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-26T16:00:00+00:00",
-      "extracto": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-    },
-    {
-      "titulo": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-25T22:44:32+00:00",
-      "extracto": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-    },
-    {
-      "titulo": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-26T09:54:40+00:00",
-      "extracto": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - [ ]"
-    },
-    {
-      "titulo": "216 personas se graduaron de los bootcamps de programación, marketing digital e inteligencia artificial en Manizales - Centro de Información – Alcaldía de Manizales",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRjhGRzBmcXdBcTBwRXdWNDhYRTlTYnBLNUhBalV3RXF2MDk5andtSHROR2w1YmVXLVFIZkhtRWp0WEpNQnlJenFTU05FWHRNXzNhYXNsRTQ2bjFYVkdDV2I5ZVZYMW1nZ1pGV0dLZ2l2RDJoUGt6MmxJZ0VUNDYxcXpmdjhvNGJjLWlCM1NBdGp6anRwV0Y3enpMa0lYcXJWczZNLVJrU0N2V3ROY3RQNzlfU3JJZ205R2dtaW51dC1MZDhJbzJ0YU9YajBIckxUZVhYLWdxclE4ZkVaaXE0VU9NRFpHRGZLRTQ2WFpCQTdvVXM?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T16:15:45+00:00",
-      "extracto": "216 personas se graduaron de los bootcamps de programación, marketing digital e inteligencia artificial en Manizales Centro de Información – Alcaldía de Manizales"
-    },
-    {
-      "titulo": "Nvidia vendió chips de inteligencia artificial a dos empresas de California controladas por firmas chinas - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdTF3azlfZzJWWEJVY1ZKRERTaFJoNzBuOUttaURJLW9zVGRKcEJ4c2hJdW5MblhBZi1IbGtqUDVqdnV1cXQwMzVTV2VGdjRZYzNDVFFJVzhTY2pTMFdGV2RuS3pnWTUwandDdE1mcFJxYVpCUWlWRnVHWHlXMUFzc3c0SFpJQVdTUks1WnNFb203b0J3b0tiWENjWmFpNmNmMVpnY2Z2ckNKaXNhd2Nya2pjQ3Z4VEJJaXBwMWdLcUlyUmJoSmtvUDhkVmdoUlBRN0FaTFVCX1I1NkdQNzd3ZUx1VFQ1OGpZa0ZIM9IBhwJBVV95cUxOb19vbEVWRUc0eFpfa1JONnZrS2V6dUZpTUxZMG5PWE1HNkM0bXAwVDRCR1JoN1BaWE4wdkNWRUlhY3FwWWxDclFIaDRpV0U4N3AzN0tleGtzOXR0V3pwU2kwMmNjMmhGWUNmWFVpOWY5QW1sT1d0Ri10eGNZWVFpZm81cm5veVFGZldBV1p4YzJNQjIxT2c4RDdZcUQwZXFtOWcxcDk5TjAyVkpDLUFYRkgtVWVrcmViVExGdmU4X29mb1dMZXgxQ21DRHF2RU9jbU5meGx2SVBKckJUeWZfYlVmcGpkbGFtblppV21FRzByOTJFeEc3d0pBU3NldDU5WlRsQjdEZw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T11:04:00+00:00",
-      "extracto": "Nvidia vendió chips de inteligencia artificial a dos empresas de California controladas por firmas chinas Infobae"
-    },
-    {
-      "titulo": "Estudio de Anthropic revela que la IA acelera tareas pero sobrecarga la revisión - abceconomia.co",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTMwZGx2UXZ6dDhMZnpVc0pWNnczNlBvYUtVVWtXNVFGa01HTjhBbGtidmtucjZmbGlhUEhsNTB0bFdZc2gtOEdZTHlvR3ltSlQtcERnTjBSRTJFWG8ta05YbFhjLWtUU3IzTXdnZThOQl9DeDZXUndtSHU1VFQwVU9BTFRPTGRFRE5IeTZR?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T19:28:12+00:00",
-      "extracto": "Estudio de Anthropic revela que la IA acelera tareas pero sobrecarga la revisión abceconomia.co"
-    },
-    {
-      "titulo": "Cuando el cliente es una inteligencia artificial: NeuronUs prepara a las empresas para una nueva realidad - Investing.com España",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQWJYQzluSE5PX01LOXBhb3kya200OTEybWZUX3o3bUppN2ptQ2ZuVHpmZTR6NUZsdEw3OUhMS21iaDljT0VhUVZ6dGxUUmpFVXM0M2wxWkdhZlp0SFdFVGVfUzZ6a3lBQ0FnME16UTUtWXc5cUN4bE0wNE9pcjBXUWltMVVNXzhONVNDZk95VktPQkZYcnFXeXNGeGVKQXV2UkticWpWaGVkSzZJbl9HSU1LTjRzTTQ2dGJKODBfcVRtRjdvakc2bEU5NHB3MzF1SDhDR3doa0FFN1lkRjYzdEhHU014d0RxZGVQU01JeEF3dw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T17:49:00+00:00",
-      "extracto": "Cuando el cliente es una inteligencia artificial: NeuronUs prepara a las empresas para una nueva realidad Investing.com España"
-    },
-    {
-      "titulo": "NVIDIA vendería chips de inteligencia artificial a empresas de California controladas por firmas chinas, según investigación - Univision",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1B5ZTl1b194R1g2b1ZmaFYwc3BFMWIxZTI3d2lFbTFfNWZhTEV1T25nU2RjOFhsc0VNa1FwT3BFVXU1ajNPMURxV1lRUmhsUXBFVGVEQmZHRTBhQkgxdTFJZ1NOeEk3MEk3TGtsdzQtUmVwcThDMDZvOWg4LTVuN1ZZRS1VYXBnR3BDdkFyWFRPRkZwVngtNjI5cEF6UDVJQWhCMHRqdzZHN1NfZXY1OFJFYlVldGFQSXhRTDloc2hkNnZoNXRHVmtTUnowcXFGbVpRUTBKZVp4bElvUy1XWHRjVXdHeTd6bVBXemtCeVN0endURGVNdA?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T20:36:12+00:00",
-      "extracto": "NVIDIA vendería chips de inteligencia artificial a empresas de California controladas por firmas chinas, según investigación Univision"
-    },
-    {
-      "titulo": "La inteligencia artificial avanza más rápido que su control: ¿están preparadas las direcciones de las empresas? - Prevención Integral",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON1RNZ0d1bFhRWldla28yUWlzVnI0T0R2Z192cG1ENTlQaGpYVUZwcEVUNjJnemZ6eHh0dkgxUlR2OXBtUjdtNUpxSnBvdHJHeXdESVlGU2NxRnNzOUhfdEhpYXdmSDhyU2RFclkyM1Rqd0hNb1hUeUFrWjM5UnlmbC1rdG4xQm01WlU0OXNON2dMemhpVVl3NW54cHoxZEpQak5rTUZ4bXVlWHhlZW1KUXJncjlpdU9zX3JzS2NSbDc5Z1pCUjZDTFNXQmlHMXU4U1AxX21YeTlHT0JScjF1bGJhblpnRUNFM2ttUTU0ZEJRdw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-25T23:43:28+00:00",
-      "extracto": "La inteligencia artificial avanza más rápido que su control: ¿están preparadas las direcciones de las empresas? Prevención Integral"
-    },
-    {
-      "titulo": "El precio de la inteligencia artificial va mucho más allá de la factura - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUNZc0tjNW9Uc2ZLTTEzWVFzdFdMbjVsN3AzM3VPZ3dMUWVIaXV6WG5HTjB6dWJHeUluY1BGTXRNcy1OUXdvX01ZcV9LbEpsVlZZeEprbHZid3pWZ0dpR1VUTW5zX3E5eEJGbDVOa2o4Nk1veHRUaGxwQzVBQWZxQ195UUFnZzhTdFNNZFZKdjRqOFhnQmJCQ1d5anpRWGFPMm5KNkU4N1h4cC1fbVZDX1ZaT2I1dVlhUTFldWhpWjJ1eVdqa3dXRHNRb3ZDRTItYmfSAeYBQVVfeXFMT3pkMWkwR09UWWpWY1llUi1WeVVfWUVRZ080ZkdETkdqOFJEX3B0Rk1XYjQ3LTVNLXZCQk1QajFELTdjZldYRUJJRV9HZWtFNmVvTDFKN3Zzcnk5UXljMlltakFXWVNnTmRNM2U1UV9aYkFvS1dGV2ZubWVmQThMV2NJMV9TUE5Qbl9CeHB4TkJ5eU5ISkt2aXNEUHJXbnpFc1BqeVpJcXNNcHNuSGJPSnpoUzZZQW9lMGs3ejN5V2luaDBlY0tBSlRqZnVQRkdhT1RxTWpXZEpobm9jeGFJQWY0T3pNbEE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T09:21:40+00:00",
-      "extracto": "El precio de la inteligencia artificial va mucho más allá de la factura EL PAÍS"
-    },
-    {
-      "titulo": "La inteligencia artificial obliga a universidades y empresas audiovisuales a replantear la formación de los futuros profesionales - La Vanguardia",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPa29wUmhjbVZjSXoxcThVcGJTOXlSTkdKc182bmpXTjA0TXp0NTVQNnI1SUp2TEFod2NqTC1ZeE84VnRmVUF1eHVXa0t0SXpWV3BKRHZHc2IyS3lKbncwLVAxQ0ptLUdaSGNhVzZwS3EtdWdPOEx5bHRQSUJ2UEVUbkdlR1NkSjE2OFpabnZRR0YzSkNCVkVWVkpvbzlPd2h4ZldBRXQ4ZFQ0cF9RLUJNTUxvdUtKZWJjUFpmWXlQSzRIVUhaZWFlTnlhYkU3VzJ2TDFjNFFpd0ZxSWZwcEtaMGhZY3o5Qzh1SFZvMHJpbWw4bGE4TC1nR3JNZDNWVHNLOGdZ0gGIAkFVX3lxTFBFanRPaE5xRW5rcnNieUZsMDFDTzVta0VmaDc0Ulk2VElweW9NZlNMay1sWGJfcHB3X0xkZlpvSjRGZkJ5WEdHWFBlaVBtdnlyLWRCUnp4SkoxVVJZWUw3MUE3TWhHOHpkWnpqdVhZLTdLVzlWLVhPMVREMHoyRlRWRUxUVW0xZTl0SkJqOU1YQ2Z1eldOLVBYUlhINHliQ0ZSTHcyNkxYYTJHX2JpRmN2dG50XzVfX182LXJ5amFIRHFiZEE2SkMtLTE0ZkdvSlgzem54MXlLeVczYTNpdl9oNDEyajdfWklhZXAzLVItYWliY2RGbkdjMmVyZTdVOWFOU3dhZXU5Ug?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T15:29:58+00:00",
-      "extracto": "La inteligencia artificial obliga a universidades y empresas audiovisuales a replantear la formación de los futuros profesionales La Vanguardia"
-    },
-    {
-      "titulo": "La inteligencia artificial evoluciona las habilidades para el trabajo: EY GDS México - Edomex Al Día - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Tand0bmZEc0RPbHd0R0EzdEx2eGY2OWRFMnNFeHF4V1BYcVp5bHZJeFdwS0Q3RTVzN2Mw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T19:17:10+00:00",
-      "extracto": "La inteligencia artificial evoluciona las habilidades para el trabajo: EY GDS México - Edomex Al Día Howl.Link"
-    },
-    {
-      "titulo": "IAB Perú: 9 de cada 10 citas de la IA no son de tu marca - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTctUzM4N3BOVkR0ZGVoXzdNMXduV0c4d0JvMldnR29jT3FsdnVyOU9Ec1FMNjFVclduVzZEM09TazY5dXRMMkUyaXlYQjJyNWFfaXBfRURUS3dVT1pUZUN0MVhhczM3WDBmWDlXTnN4RVBMT3hPdF9pa1gxTnBCeFZ1aHdlUTZFQW9iU3Q0dw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T15:21:38+00:00",
-      "extracto": "IAB Perú: 9 de cada 10 citas de la IA no son de tu marca El Ecosistema Startup"
-    },
-    {
-      "titulo": "Parks Industrial analiza cómo la inteligencia artificial puede elevar la productividad de las empresas - MexicoIndustry",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYnQtZ1dBV1lCMzR2Z3oxZ2kxSTE0a09xcVBGWkYxZmdaQWhBSjhBbUlGeGl2ZGREWjZxaUcyczZvc0FiMjZ1d3VoYnRuZzlEM2VROHVyQ0c0emE2cXZBcUZwVE0tLWp4dTl2OHIwVENzOUNGX21yTXBSS0RPV05GaldTa0V3RkdLOFFKVzV6U2ROVnZSaDAxanc4Z0J3N0p4dVBxdERXYXZaSjlMU2M1OG5QTF9MSnJka3hYbW5kNEpfMVZNa2xfck1QVVRwZGc5Q0RZ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T16:30:00+00:00",
-      "extracto": "Parks Industrial analiza cómo la inteligencia artificial puede elevar la productividad de las empresas MexicoIndustry"
-    },
-    {
-      "titulo": "La inteligencia artificial (IA) no hará desaparecer los centros de contacto dominicanos, pero transformará su modelo de negocio.⁣ ⁣ Las máquinas asumirán la mayor parte de las consultas rutinarias y los agentes humanos se concentrarán en los casos di...",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oVFBzQ1RPWDRBbHFoQWMyOGwteDRPNDlYbjJkOGYtSXhCM1lkRGNvSHNITmR3V01Kc1d1SGJoZHpXOXFkbGVIRF9VWHdpTl9XNFhnX05B?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T16:01:05+00:00",
-      "extracto": "La inteligencia artificial (IA) no hará desaparecer los centros de contacto dominicanos, pero transformará su modelo de negocio.⁣ ⁣ Las máquinas asumirán la mayor parte de las consultas rutinarias y los agentes humanos se concentrarán en los casos difícil Instagram"
-    },
-    {
-      "titulo": "Forbes CMO Summit 2026: el criterio humano frente a la IA - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2hoOWFfX2lENU9tMGdsU1V2bExpNzNVX2R5bmZCYzRfTWNKeHZlUGxvVFh6ZktvNHU2bG9BZ2pRTEFNaUhRWkZWbVdPRUVrcmUtLWhlRVhjNTF6SlRlV29wMzZwRjkwVVpUaXdZWlUxNG5SQk9CbFVrMkJXZXotVVpHOWJiN2ZHWWEwVEd0ek0?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T14:27:33+00:00",
-      "extracto": "Forbes CMO Summit 2026: el criterio humano frente a la IA El Ecosistema Startup"
-    },
-    {
-      "titulo": "Un juez fijó para marzo el juicio de las empresas de Musk contra OpenAI por monopolio en chatbots - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON1J0X1hkOUprNGFnQjVlYVFZLS1ZTWEza3NPb1lLemZnUG9RbHRDbVpjdDRGbnVueHBxUVlUYzlITnk4U1NidDVFQjc2dnhGNlVZelFMVHRVbktZU0QxbWs2TEhrUEQ5Y3BpRUNheFNWZjhjSEo1NHlWajZMbmhaMk9BYlJxUzlzMlYyd0Y2MWVMZVhuQ01ISXJRV3UwZE9KMTZheEJTQzdTd0MxR05XRHp1ZzB6MTUySTM1am9GbWVtZGZ2T2dIS0VtQU5GX3pQNVFNWWItQ3NWaFdsMDhpMU1n0gH8AUFVX3lxTFBYX2g1X2NxeEMzUGJ4NFJmQ3pzazF0ai1DR1lKTmZVUi1Pazk1dEFMdFBaNXB3WmhGM180Zl9JZFR2TURyMDBfVFFLbzRXLTR4LTQzMklJYVp1clBuMzB6TjA1UG12bHhSazNIcHktOWdNSFc1Q2tfS19iNF9PM3lYZmVuQTc3ZGRFSWQtdHFRNnQ5YXh4LWJ4anZxZXo5RlRrTmgwYzJDUkpzMnJUSWN4SFRuXzA5NnRWMFUzQnJQcUstNXd4YmdYNjZUZlpjdzRFdFM2cWFaZkJfTkQ0Ni1DZ3hoaUF0Y2UwQS1VWG1FTTNyV1hIUFBUcFZ1cw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T16:22:00+00:00",
-      "extracto": "Un juez fijó para marzo el juicio de las empresas de Musk contra OpenAI por monopolio en chatbots Infobae"
-    },
-    {
-      "titulo": "Stephan Pottel (Zebra Technologies) “La IA está convirtiendo las fábricas en entornos inteligentes y conectados” - COMPUTERWORLD ESPAÑA",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTkhjT0N2VVdYOUhxUFRVMWtUSmZrM1hwSkhfN1JUT3Nia2hjS0NaU3JlbGY2NFdUX05JMF9yLUNDOXZ3a1kxQ3FPZTROTVZHVnlhMkd4cENVRmtRcmRrUGhqeFBWRlhpZjVQdWtFSWk1UnNpNEY3bXRvVTg2WkVIMGtwQm9VZWpHMlc3NVdNYmJwdkhnTFNEVDh3NXFCZUNlcWZVbVZSMHhWTG9EbkE2STc0VkhKYVV1RzdFaEFWemROSGtUak9Wd2xQRXNwUDVNelk4TnRqc2JyRmtOWUQ5VnlvdXVtZFFyRHJyY0E0WQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-26T12:30:57+00:00",
-      "extracto": "Stephan Pottel (Zebra Technologies) “La IA está convirtiendo las fábricas en entornos inteligentes y conectados” COMPUTERWORLD ESPAÑA"
-    },
-    {
-      "titulo": "650 listings — AI jobs are growing in Connecticut. What you need to know - CT Insider",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSURBUlRndk9SdU9jdUdjTGlHcE41aWhWVnByOUxHNzcwdXEzUFdBRmFfdG0tc0Z4ZUc2a3k5MW80d3RjTlhBNXBpd3BwcHNpTWQ3eUtuVGpnN3FOU3UzQjZlM0pSX09kUXg0cWJBOWFjRV9HWHJ4MFhiNFNwb3BBVkZ0eFNfN3BDU1B4eQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T18:37:39+00:00",
-      "extracto": "650 listings — AI jobs are growing in Connecticut. What you need to know CT Insider"
-    },
-    {
-      "titulo": "AI firms with poor safeguards face inspections under Japan draft law - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFdjR3VNbXhPU1VXRW01VXpYYXBNTG85SmtzZmd4a2l1akw5UkJjQnRJa0lnN0hKa19PQzRuS2czWnl1NGhrc29XN0s5blNSZUxiUVBTZFRPMkw0bmNMcU8yTEtGSWJrQXlOVjBsblVlMEtkSXgxcDVkQ211bkd2Mm5KalBDazVCTXFCN1hCekR4ZnRYN3VVYmxRd1lKbUZZd0xuQWMxS1FjNms3TlpMdVFBZmgyRm12eFlWZ2ZmV1puR19zWnZyeTh1YVJuRXBRY2c?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T16:12:00+00:00",
-      "extracto": "AI firms with poor safeguards face inspections under Japan draft law Nikkei Asia"
-    },
-    {
-      "titulo": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU9tZmh6STA3Ui1FY1FQaE9LMDgzQjJjV2xoZ3Q1Znlvbk5wdll2OXoyOUdxUHp2WEYteFpvTFBhVDZYbFozTXp5T0RpaE4zUUhBaDhiVDAxUkY2RURGQWFFaE1BRTVmdmdXTDh3UEdReDM5N0pjSjBzUXB3UEpPa05ma2ZoWDZhTzhJbTNFeDBfQllEWS02eHhST1FPRWI0VlRMOEhHanpvUjZpWkNPWEJLS1BlSllaZ25XeTRGUXF3bUZEcE5n?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T05:13:00+00:00",
-      "extracto": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns Reuters"
-    },
-    {
-      "titulo": "FILE PHOTO: World Artificial Intelligence Conference in Shanghai - The Daily News | Texas' Oldest Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSDFSMWhlR3VIZEhXaGZDNDROUjRkOVFWQ0lFd2RfRTE2aUNEVzREcGhIWjVvZ2tpRmI0TWp3VEd4OEhMWGFoMTNBWlBkaW5XdDRBSkpacmxJclAyRjZxQlhOV3M0d1VPYUNHM204OEVmYXRJLXMyM1lJRU44b2ZWVHlTNjh1bWdMMTI1MjFndkM3WHRLYzZDUGFVaC1JRjRuQ2plVEMtRFQ4YUNQUV9zTzZueURhY3BXTVlMdml4bTFLUWtYbGpGWEIwckl4SEhXdDU5M0pmMXNuSXliZ1YxRFcxRENFTkNaM1g2NENjRQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T06:23:11+00:00",
-      "extracto": "FILE PHOTO: World Artificial Intelligence Conference in Shanghai The Daily News | Texas' Oldest Newspaper"
-    },
-    {
-      "titulo": "Artificial Intelligence: the challenge lies in the quality of organizational decisions - ISI Markets",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEZISzZhWVdoYlVRbjBULU5RVG9vT0dvdnFPeUF6WDdPby1rTzlUZ1p2bXhNdlpFeVFLaE5HVEJWTndGWVhOSG9uSV9uRGJDQWMtNUFEa3dRem1QTm5KMFRvSnF2ZEl3aUpkY25XSmRkT0RaanBOMTlmdEZjNG9MQWI0QzhXeEU?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-25T19:33:20+00:00",
-      "extracto": "Artificial Intelligence: the challenge lies in the quality of organizational decisions ISI Markets"
-    },
-    {
-      "titulo": "Apple Stock vs. Nvidia Stock: Which Is More Exposed to an AI Bubble? - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTgteUk1bnZmVFllM3ZMTmFYbXlySXZrME0wRkk4UjBaUVQxQ2diMG9vQ05EejJ5QUxmTllwUWJvN21IU05TaXNWem03Y19zYk5MaWRkQk5mWWVaTXlpQWFySFJFLS1ad3VtWklNSENKZ3JKNjlxM1JWd1BXb0g4R3NFRVlnakNRZU9xZXYxcWp1U3pwQzRGXw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T17:40:20+00:00",
-      "extracto": "Apple Stock vs. Nvidia Stock: Which Is More Exposed to an AI Bubble? Coinpaper"
-    },
-    {
-      "titulo": "AI safety debate intensifies as researchers warn of risks, UN seeks rules - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdkxiVXoxN0tLaDd3MmRCbEJOUDg2Y3ByWExrSTREMjVFWWVmSW5faGtmVDJ1ZHZaZ3gwVHhRUHRiV1BKVU5CNGVCeEQ4Z01aVDdkampTbU92M2JlQlNHUHJ2NlhEaUhzMGZXb0E1MVdNR2xyQjJxVWl3VFUtY0thUjVuR0gtVzRRYjg2NFZSOWRSVHd6ajdJaTg4WDIxXzhyTktJdGNmNzNKZW44ekJPWTdmWnJOUW5RSXhCTE9kWENKZ18yMW9CZzkwRDRESlpqVHEyclJYU3R4blFXaklWakRtaHBTTjBERWMyY3c1QzBXOUHSAfgBQVVfeXFMT1FYYmQ5Q1l4LTYta1djTXBzcGdMM2R3V0diemxfZ2hNNHNVb0c2YWQ3S1JMR1VrMWlWV2JtaVF0LXhrRURTMmRLWXdlSHY3RW12X2swWEFiODhFU3R5bGdVSGtfLWFjLVQ0XzloMGhFbXpfRWxQM01JUTdyOTN0aUtMYl9tby14aFJsWUFiN0JscDk5QnBSVVcwY0RId1NVQ200Y2V2Nk8tWThJeHltVHZmX2VXT3BlR0ZVUExmQnkyb3dqN0xSamFNb1plYkpTOGFlOU9YSjdLelp3OHlaQzMyeGRxVjNNUUJHZW9TVDBrQXNrT2JMMU0?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T10:50:42+00:00",
-      "extracto": "AI safety debate intensifies as researchers warn of risks, UN seeks rules Business Standard"
-    },
-    {
-      "titulo": "A.I. fears sparking stock market volatilty - CityNews Halifax",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTJoVk5IWUpxMFYzWG9MQzJ1Y0RKc3o3VnpGbm5qMnZLQ2p1UEZyZHVFTUpYZXdQRy1jM0dWRDdnU2FXdXZlVk9IUFpMS1JjcWxNalR1UjNrQVpYeUlDUXZkUGQxZ3lkWEp4R0lXeFJqeGZTSkJBLUZDU2p6eXM0bXJMRkEyRlE1eG5wblNJVEE?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T10:17:48+00:00",
-      "extracto": "A.I. fears sparking stock market volatilty CityNews Halifax"
-    },
-    {
-      "titulo": "AI firms' $4 trillion exposure amplifies global market risks: BOE - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMEN6clBldlhOTFlWVnkzYjE0OEdyZjdFM2wxSVR2eDZxUkxLal9LTFVmX1NUbDJ3aFlxTi11WG1oNEFtY3AtMmQ3ZDJmbW0xb2dQRm5tZTdfQ0JpZDhBT2FuR0Jxa2NlNk5IYUQ4RDRzamhZYjlFWm9LZFo4cl9TdEZBanR5U0djdlVFLWRjaVltQnJUX2Zub25RY0F2X0o1aEQxSzVWU1lLX2xNRUpCX3ZmemJieEplc2NGS1hLejNUVjJfQTBPVU40Zk9NdWFjNUVWbWZHX0ZNNkdPUGI4QkNhblhUd9IB6wFBVV95cUxQLUpXc2RPS1YyRkR2LVFTNG1COVg2UHo1VmduMjBOZjE2N2R1SnNsRDJqLS14akpUdllTMUczUzI0NmdZa3d5RHY4eUhOWS1KUktqZ0FRX0I2bnkzWjdCRUVISWtlNWRKVzJWc19YellfRV9BSkowcklKSGJpSTZRdXktTVVCS09XNDFGeGRHZFF2OE1tazRLTlkxaXhYV1REX3puQ2JGMXFDWkVGMmpvaTQ1UXFCdC1BN2lQVlpEYlpVME1HYmc2SEYtZkVIbG9SVHVqSVlROGh5dWtkNEM0NGJxdGFRemcxcnZN?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T12:23:31+00:00",
-      "extracto": "AI firms' $4 trillion exposure amplifies global market risks: BOE Business Standard"
-    },
-    {
-      "titulo": "Using artificial intelligence to broaden financial opportunity - The Business Times",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd21Xa09MOUtoemxYN0dtTUo2eVZrX3JYblFmTWlrNVFOeHF0R3ZvY3BsN1BJVmlrZWtfVmdTd2FYX05EdVN5NWo1UnNmNFlOcTV4R3NhRXVyMTBIY00ydEo1bDNYX1RhbThDaXNHUjB3Q01XNjJiT1dCRDRWUEZfUmU3M3lRTldvRFdMY2NyWkMyQXB5WE1nS3FoNFhlTlJXMHpfTHpON2xoQ2RfeTNwVHh6ajBuNWMycFhtWHlIOHpMaHk3M05hNTN0X1l5b0FYRm5DOTZn?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-25T23:00:00+00:00",
-      "extracto": "Using artificial intelligence to broaden financial opportunity The Business Times"
-    },
-    {
-      "titulo": "India ranks 40th in AI-Human Skills Synergy Index: Coursera report - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQkxmd3Y1bEo4V3NrTEJWb050TTBaUVBJSGNOOUZCVVVQTTdaWEVEZDFzWGJqVlZtdm4wTkswLUxULVFZWlZ0a3B2LVJfVlhieHk3MUY0cXhJUEhXbUs2cWd2WFB4em5xWU1mSUpHd25NZDgxZmRsbmN5blZsNjF4b3pSWWQxQndTV1NOd2QyWHI1QmtjV0w1bURPa1dlbXEyQXJzNGlva3c5aXVEMWxqQ0RaVU8yOG51VGduQ2ptRUUxRUZMOUNSUnI0cmNOdHU0VS1HY1ZHVktiRVlaQ1BIVnZSdWNJZ1NkaTNVZmRqT0tISTU4N1HSAfsBQVVfeXFMTkdsMmZUNTFtNm82cGU1WnFDWFdwS0xuNERvM2pkZUU5WjBsSmFOZU1lM2V0NkFsX0phWDBCVWRRdkN2dDNsaXNaYWQwNHk0ZHdkQnpFeENvRmJzSVp0OG1PLVVCOUtwTDhQcDJpWm1paXVtbmF4ZnFsM0ZWN1dDU1pSS2VxUXRTNUxFWkNYbTFUV1piM29GVWYwNzJySnEzTlZjTFo4amZtVFlyU1JVY3htZTlXWWQ2eWNSYURCWDFsMFNVWEdsQzQ5dlYtN2hqNVF1clNIQjV2cXFYTzBRcXZDRDlWUC1kd0ROazRvNVpSOEJLN3ZGNjlQcTQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T13:42:00+00:00",
-      "extracto": "India ranks 40th in AI-Human Skills Synergy Index: Coursera report Business Standard"
-    },
-    {
-      "titulo": "Ask Jeeves At Macy's Thanksgiving Day Parade (Old Photos)",
-      "link": "https://www.seroundtable.com/ask-jeeves-macys-thanksgiving-day-parade-42628.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T19:10:00+00:00",
-      "extracto": "On Thanksgiving day we normally have the Macy's Thanksgiving Day Parade in New York City but today, for the first time, it was postponed due to weather. And Danny Sullivan reminded me that Ask Jeeves, which was an early search engine and lasted nearly 30 years, that Ask Jeeves was at the parade three times."
-    },
-    {
-      "titulo": "Google Local Pack No Reviews Bug",
-      "link": "https://www.seroundtable.com/google-local-pack-no-reviews-bug-42624.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T12:12:00+00:00",
-      "extracto": "Google is not showing reviews in the local pack for some business listings that do indeed have reviews. Google shows \"No reviews\" with no stars in the local pack for these businesses, but when you click on the listing, Google does show that these businesses have reviews."
-    },
-    {
-      "titulo": "ChatGPT Ads New Call-To-Actions, Business Agents Beyond US, More Audience Metrics & More",
-      "link": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T22:40:00+00:00",
-      "extracto": "OpenAI just sent out a product update on ChatGPT Ads announcing that Business Agents expand outside the U.S., new learn more call-to-action added to single image ads, more audience metrics in Ads Manager and the Ads API, ability to hide product feed sale prices when a promotion ends and new policy center details in Ads Manager."
-    },
-    {
-      "titulo": "Build a Low-latency Voice AI Agent with Guardrails on Twilio and AWS",
-      "link": "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/blueprint-voice-ai-agent-guardrails-twilio-aws",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T00:00:00+00:00",
-      "extracto": "Deploy an inbound voice AI agent on Twilio and AWS that verifies callers, keeps identity out of the model, and hands off to a person with full context."
-    },
-    {
-      "titulo": "How to Build a Production Voice AI agent: A Reference Architecture",
-      "link": "https://www.twilio.com/en-us/blog/developers/best-practices/voice-ai-agent-reference-architecture",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T00:00:00+00:00",
-      "extracto": "A reference architecture for production voice AI agents built with: everything from what you’ll build to the 12 decisions you’ll need to make."
-    },
-    {
-      "titulo": "How to Enable MMS on an iPhone",
-      "link": "https://www.twilio.com/en-us/blog/how-to-enable-mms-on-iphone",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T00:00:00+00:00",
-      "extracto": "Enabling MMS on an iPhone allows you to send multimedia text messages without iMessage. Learn how to enable MMS messages on your iPhone here."
-    },
-    {
-      "titulo": "How to Enable MMS Messaging & Fix Download Issues on Android",
-      "link": "https://www.twilio.com/en-us/blog/mms-messages-not-sending",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T00:00:00+00:00",
-      "extracto": "MMS not working on Android? Learn how to enable MMS messaging, fix download issues, and troubleshoot common problems with our step-by-step guide."
-    },
-    {
-      "titulo": "Opt-in and opt-out text messages: definition, examples, and guidelines",
-      "link": "https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messages",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T00:00:00+00:00",
-      "extracto": "Opt-in and opt-out text messages ensure you only send SMS customers want. Learn what they are, the guidelines, and examples of opt-in messages."
-    },
-    {
-      "titulo": "Using Conversation Relay for Graceful AI to Human Handoff",
-      "link": "https://www.twilio.com/en-us/blog/developers/tutorials/product/conversation-relay-graceful-ai-to-human-handoff",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T00:00:00+00:00",
-      "extracto": "Using Conversation Relay for Graceful AI to Human Handoff"
-    },
-    {
-      "titulo": "AI Test Case Generation for Production QA Pipelines",
-      "link": "https://blog.n8n.io/ai-test-case-generation/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T14:40:39+00:00",
-      "extracto": "Learn how AI test case generation improves test coverage and speeds testing across systems. Discover how orchestration enhances QA processes."
-    },
-    {
-      "titulo": "Ottante",
-      "link": "https://www.producthunt.com/products/ottante",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T15:15:16+00:00",
-      "extracto": "Checks the work your AI agents did, right on your Mac Discussion | Link"
-    },
-    {
-      "titulo": "SuperLoupe",
-      "link": "https://www.producthunt.com/products/superloupe",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T23:54:50+00:00",
-      "extracto": "search inside anything on your Mac Discussion | Link"
-    },
-    {
-      "titulo": "InfraThrone DevOps Park",
-      "link": "https://www.producthunt.com/products/infrathrone-devops-park",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T12:07:17+00:00",
-      "extracto": "Fix 300+ real production outages in live DevOps labs Discussion | Link"
-    },
-    {
-      "titulo": "Doodle",
-      "link": "https://www.producthunt.com/products/doodle-5",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T23:52:43+00:00",
-      "extracto": "The stick figure on your taskbar that answers questions Discussion | Link"
-    },
-    {
-      "titulo": "OpenChat",
-      "link": "https://www.producthunt.com/products/openchat-5",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T17:54:19+00:00",
-      "extracto": "Open-source live chat in your own Cloudflare account Discussion | Link"
-    },
-    {
-      "titulo": "Kagi Mail",
-      "link": "https://www.producthunt.com/products/kagi",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T07:24:38+00:00",
-      "extracto": "Private email that puts people who need you first Discussion | Link"
-    },
-    {
-      "titulo": "Upsolve Harness 2.0",
-      "link": "https://www.producthunt.com/products/upsolve-ai",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T22:03:32+00:00",
-      "extracto": "A data agent that's 2x faster and learns every user Discussion | Link"
-    },
-    {
-      "titulo": "WhipDesk",
-      "link": "https://www.producthunt.com/products/whipdesk",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T21:44:16+00:00",
-      "extracto": "Control AI coding agents from your phone Discussion | Link"
-    },
-    {
-      "titulo": "Superframes",
-      "link": "https://www.producthunt.com/products/superframes-ai-video-editor",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T05:09:09+00:00",
-      "extracto": "Brief an AI Director to edit the whole video Discussion | Link"
-    },
-    {
-      "titulo": "Pax by Pydantic",
-      "link": "https://www.producthunt.com/products/pydantic",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T04:04:50+00:00",
-      "extracto": "A coding agent where even coding is a plugin Discussion | Link"
-    },
-    {
-      "titulo": "Hello Transcribe 5",
-      "link": "https://www.producthunt.com/products/hello-transcribe",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T12:43:11+00:00",
-      "extracto": "Private transcription with speaker labels, all on device Discussion | Link"
-    },
-    {
-      "titulo": "Postmaster of Puppets",
-      "link": "https://www.producthunt.com/products/postmaster-of-puppets",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T10:54:52+00:00",
-      "extracto": "See if anyone can send email as your domain Discussion | Link"
-    },
-    {
-      "titulo": "DeskFleet",
-      "link": "https://www.producthunt.com/products/deskfleet",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T17:17:28+00:00",
-      "extracto": "Run coding agents together across your team’s machines Discussion | Link"
-    },
-    {
-      "titulo": "Claude-Mem Cloud Sync",
-      "link": "https://www.producthunt.com/products/claude-mem",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T07:58:18+00:00",
-      "extracto": "Switch devices. Keep your AI agents' memory. Discussion | Link"
-    },
-    {
-      "titulo": "Nookdeck",
-      "link": "https://www.producthunt.com/products/nookdeck",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T08:17:17+00:00",
-      "extracto": "Turn your old phone into a Stream Deck for your computer Discussion | Link"
-    },
-    {
-      "titulo": "Flurra",
-      "link": "https://www.producthunt.com/products/flurra",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T16:34:30+00:00",
-      "extracto": "Ask Claude or ChatGPT to edit your videos Discussion | Link"
-    },
-    {
-      "titulo": "Transept AI",
-      "link": "https://www.producthunt.com/products/transept-ai",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T16:34:15+00:00",
-      "extracto": "Translate your book in your own voice and prove authorship Discussion | Link"
-    },
-    {
-      "titulo": "iwantmy.app",
-      "link": "https://www.producthunt.com/products/iwantmy-app",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T17:00:47+00:00",
-      "extracto": "Describe a mobile app in chat and open it on your phone Discussion | Link"
-    },
-    {
-      "titulo": "Remora",
-      "link": "https://www.producthunt.com/products/remora-6",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T18:28:50+00:00",
-      "extracto": "The long-term memory layer for AI agents Discussion | Link"
-    },
-    {
-      "titulo": "NEXUS",
-      "link": "https://www.producthunt.com/products/nexus-42",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T12:41:13+00:00",
-      "extracto": "Map codebase locally and AI changes only what you approved Discussion | Link"
-    },
-    {
-      "titulo": "FocusHaze",
-      "link": "https://www.producthunt.com/products/focushaze",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T10:52:17+00:00",
-      "extracto": "Dim every window except the one you're working in Discussion | Link"
-    },
-    {
-      "titulo": "Actual SEO Media, Inc. Expands Google Business Profile Management With AI-Assisted, Staff-Approved Posting - Lohud",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEo2ZXVNdk9lRUdCMlQxekRPSktHU2g3c3lVOVJGV0w2ck1NQ3QtQ0lrNkRFR25lNTZlbkpscFJuQWtTQVlfSUdPcnRxVzd4cHRoNVM0eUotVE5ySXJoU0lDSVI5bzRyYTNqbENkRXRfSTJzU0xIc3dNaHZZYzdackloajktanctNlR6S1pRRmZjbFUtNjR5SWRoWlNYQzYxY2ZlZkx1dlpPQXBCUURlY3lrRFpoZlU4SnhQWjNFNFZLbVhMREoxMVp5MVF2WWs3dlVBV2pfMHRwemNEajFILUNIREl3cXEy?oc=5",
-      "fuente": "GN — Google Business Profile",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T11:40:13+00:00",
-      "extracto": "Actual SEO Media, Inc. Expands Google Business Profile Management With AI-Assisted, Staff-Approved Posting Lohud"
-    },
-    {
-      "titulo": "Al Masraf Launches 'Omar' Bilingual Voice AI Agent Powered by Ringg AI - FF News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTdRa3M1SkpfS281YVpOM3RPOUFIYUNMQ2F4VEJQM0doOXBDWXBTRDYxQXlvSldMSkJ5WjhzZHc2dld2dVBRMVZ4eUZVR2h5SzBqZWgzREREdU0yWGEyWDdKWlVUZFlsdTdHUXBfYnRVd1Y4b0pxdEVBNUg5T3BxdXJQa2pRQVc4elM1NVRJR0hpZ2lVUmNaOFkwT19telRMYVA1Uks4NEx1WUdQNjBiZHd0UQ?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T12:08:02+00:00",
-      "extracto": "Al Masraf Launches 'Omar' Bilingual Voice AI Agent Powered by Ringg AI FF News"
-    },
-    {
-      "titulo": "Are we sure people don't want to talk to AI? - IT Brief UK",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oRkNYbEJaaFFKWHFLaVBRaVRhVnRjYzk0SUZTTm4ySkRXbjNXblY5N0Q0MTFjbmZtZGFrOHJYMnhiX21qLWhvRDlVRXlYdTA2b1JtcmZ5SHdMQnJDZGZTeEJ6OGZuNUJSWnZpRzBTSW5ybUpKNVpWTkNSSQ?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T08:00:00+00:00",
-      "extracto": "Are we sure people don't want to talk to AI? IT Brief UK"
-    },
-    {
-      "titulo": "MyWorkbelt Founder Sreedhar Kaluva Says Full HVAC Summer Schedules Can Hide Job Losses; Field Service Management Software Shows Which Jobs Made Money - The Daily Tribune News",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPX0lzOFlMUWk2eUoycnRaRm5aVUpqSHZfWXgzZm5fMmYzN1VvZHlBYzVsVWgweFMzdUhzbXZDMks2VWczVXEzNGphMk5mZUZFSzhOcGxwcHhXMlNuZXFsYnZsZURub09xQnBwZ2xnSmxZaGNKSkRYZjlPd3ZPUWZINVhuMmlWUzViMFpGR0dvbHQwUEZZa3dUSEQxQXJqaUVRSmx3a1M5SHZPR210dzZ1ZUFCMEI2cWZ2ZjM3YUFsRjZPd0IzcHd4TGJXVU9jMWI1SG5CQzJqWThNN05MZlZWQWdveGVjQ0syZGRGaVhabGs0SGVfOEpUOFlCZmpRdmd3Z0JNTFB0bzBQc1Fzd1NOa3g4U1dVb0djWTdvNVpMNnJBZTZvVnNKbXVKdUdIUnBkb3U4dXN3?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T04:40:01+00:00",
-      "extracto": "MyWorkbelt Founder Sreedhar Kaluva Says Full HVAC Summer Schedules Can Hide Job Losses; Field Service Management Software Shows Which Jobs Made Money The Daily Tribune News"
-    },
-    {
-      "titulo": "GreenBanana SEO Examines AI SEO Services: LLM Optimization & AI Search Visibility - ocolly.com",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPb2RrVTQzbW1OdC1GbGR0QlQ4UVYxMTBXMVl4a2NXVkpwVU9sUXd6UlFjU0NSRF9ZYjlGZ2RoamEwTTM1XzFfbTdDdmNVVlhoNDhOYUtUY3ZpeHBOTklad1pIWkF1NVdmNmJNQmRJaU5XeWtFLWxPSUUtbEkzOVFBZm5PVlFOdEtvdDJlYzNiaTdnZWplVzR1SFc0VXF1UnlUeXlGY0JyazB3aHJRM2NHRzdwR1hZZlU4UXUtaTROQjRPV1BNbnVkemN1d0RmNGVMMnJROTVKUzRYMFRjeDZ5d1NQRDFPQTBoclpaTUtXTGp2c2xLNXE3QWM0c2xBTVVVTFdFNy05VUhEcDJSblBn?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-25T21:17:37+00:00",
-      "extracto": "GreenBanana SEO Examines AI SEO Services: LLM Optimization & AI Search Visibility ocolly.com"
-    },
-    {
-      "titulo": "netpulse AG Reveals Measurement Findings on AI Search Visibility, Website Speed and User Experience - The Courier-Journal",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNajJnVnZmcWNMY19oaXZRcklpZEpSSFRJbmhTcTk4RDA2OGpzZ21tYTdRU3EtSzVxeVQ2b1ZpaEJ4MVNtRWN2ZWdCRlRwdm94cU1ScmNraVJyTUdXQ2lrRUJETWltVUdDMmVsNEdDNkVqcnBqS3dFQ2RicExtN05xQTctS0FpSDFaRjdDYVpZYnA2NThmYlo4YzdnU1lnVDFpa1RpRF9wbEcxaU5sUDRmT1FrNEJ1VXIzOGpRTU03Y3F2eG5kMWdFRklYZHl5ekFIdmlWRkdrZm1aNWxkYWQ2VTNQUG1DWC1oTWtOMmJRTQ?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-11-24T23:17:08+00:00",
-      "extracto": "netpulse AG Reveals Measurement Findings on AI Search Visibility, Website Speed and User Experience The Courier-Journal"
-    },
-    {
-      "titulo": "AI Ne Di 1 Billion Se Ulti Ginti Ginwane Ki Dhamki! 😱 Kya AI Insaano Ke Control Se Bahar h?",
-      "link": "https://www.youtube.com/watch?v=rmUdjWoD5Yc",
-      "fuente": "Fast info 4U",
-      "categoria": "youtube",
-      "fecha": "2026-11-21T18:02:26+00:00",
-      "extracto": "Kya AI insaano ke control se bahar jaane ki dhamki de raha hai? Ek Indian researcher ne AI ko 1 lakh tak counting karne ka ...",
-      "vistas": 2899861,
-      "miniatura": "https://i.ytimg.com/vi/rmUdjWoD5Yc/hqdefault.jpg"
-    },
-    {
-      "titulo": "AI Ne Insaano Ko Khule Aam Dhamki Di! 💀",
-      "link": "https://www.youtube.com/watch?v=69tacDrYplQ",
-      "fuente": "Facts With Ishan",
-      "categoria": "youtube",
-      "fecha": "2026-11-23T07:02:35+00:00",
-      "extracto": "Kya Claude AI ne sach mein insaano ko dhamki de di? Ek user ne Claude AI se 1 se 1 lakh tak counting karne ko kaha, lekin AI ...",
-      "vistas": 1664356,
-      "miniatura": "https://i.ytimg.com/vi/69tacDrYplQ/hqdefault.jpg"
-    },
-    {
-      "titulo": "People are using Claude for WILD things",
-      "link": "https://www.youtube.com/watch?v=xrjZdNszMao",
-      "fuente": "NextWork",
-      "categoria": "youtube",
-      "fecha": "2026-11-22T05:00:20+00:00",
-      "extracto": "Free projects for all 15 things people built with AI ...",
-      "vistas": 453497,
-      "miniatura": "https://i.ytimg.com/vi/xrjZdNszMao/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Can Design ANYTHING in This FREE CAD Software!",
-      "link": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
-      "fuente": "Print N Repeat",
-      "categoria": "youtube",
-      "fecha": "2026-11-23T19:49:22+00:00",
-      "extracto": "SolidCraft is a brand-new, completely FREE CAD software that's changing the way we design 3D models! With built-in MCP ...",
-      "vistas": 126397,
-      "miniatura": "https://i.ytimg.com/vi/C7cZ_wLDjIs/hqdefault.jpg"
-    },
-    {
-      "titulo": "Ab Claude se Instagram posts create karne ke saath unhe schedule bhi kar sakte ho! 🤯",
-      "link": "https://www.youtube.com/watch?v=qqC9tkArwSw",
-      "fuente": "Aman Arya AI",
-      "categoria": "youtube",
-      "fecha": "2026-11-25T13:30:25+00:00",
-      "extracto": "Meet SuperProfile MCP — ek connector jo Claude ko aapke Instagram scheduling workflow se connect karta hai. Iska secret hai ...",
-      "vistas": 4286,
-      "miniatura": "https://i.ytimg.com/vi/qqC9tkArwSw/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Discovers Two New Planets",
-      "link": "https://www.youtube.com/watch?v=zieFKfWYvB8",
-      "fuente": "Into AI by Dr. Ashish Bamania",
-      "categoria": "youtube",
-      "fecha": "2026-11-22T13:06:54+00:00",
-      "extracto": "Ever wondered how a product manager with no telescope ended up with 2 planet candidates on the official TESS list? Here is ...",
-      "vistas": 246120,
-      "miniatura": "https://i.ytimg.com/vi/zieFKfWYvB8/hqdefault.jpg"
-    },
-    {
-      "titulo": "Master Video Editing on Claude in 30 Minutes",
-      "link": "https://www.youtube.com/watch?v=zKsWWpPuI8w",
-      "fuente": "The Cutting Edge School",
-      "categoria": "youtube",
-      "fecha": "2026-11-21T12:51:39+00:00",
-      "extracto": "Learn how to edit videos with Claude Code using AI video editing, motion graphics, 3D animations, captions, B-roll, and ...",
-      "vistas": 135268,
-      "miniatura": "https://i.ytimg.com/vi/zKsWWpPuI8w/hqdefault.jpg"
-    },
-    {
-      "titulo": "How To Build Self-Improving AI Agents with Claude (Stanford s Method)",
-      "link": "https://www.youtube.com/watch?v=UUg5oij7ptw",
-      "fuente": "Austin Marchese",
-      "categoria": "youtube",
-      "fecha": "2026-11-21T14:45:00+00:00",
-      "extracto": "Try Clay for free & get $250 worth of additional credits with my link (valid until 12/1) https://clay.link/pMD2rCl In this video I break ...",
-      "vistas": 131714,
-      "miniatura": "https://i.ytimg.com/vi/UUg5oij7ptw/hqdefault.jpg"
-    },
-    {
-      "titulo": "72 Hours to Make a Luxury Ad: Claude + Higgsfield AI Workflow",
-      "link": "https://www.youtube.com/watch?v=oqtXc0yI1S8",
-      "fuente": "Higgsfield AI",
-      "categoria": "youtube",
-      "fecha": "2026-11-21T14:54:53+00:00",
-      "extracto": "Up to 70% OFF: https://higgsfield.ai/s/hills-breakdown-higgsfieldai-tilKdu All Prompts, Skills & Assets: ...",
-      "vistas": 129307,
-      "miniatura": "https://i.ytimg.com/vi/oqtXc0yI1S8/hqdefault.jpg"
-    },
-    {
-      "titulo": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-27T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-27T14:00:00+00:00",
-      "extracto": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [ ]"
-    },
-    {
-      "titulo": "Inteligencia artificial en las empresas: productividad y retos - abceconomia.co",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVFpHLVZaMjAxTk84VmgxaG1aT05mWjFQYm9weFZsQXZvcVRCclB4R1JTcllGNzNicVh6NkxpTjdHazhlay1TSHZ5NHVwN0xzbEJ2azViLVU3YThKWUxYUTVKTk9YTjJSaUtTWWdFQzQzb0NFc2lBaERTc2NrcHBERm5FZ2cwR1FKRHZvanFSSldiSExmUklN?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T18:32:35+00:00",
-      "extracto": "Inteligencia artificial en las empresas: productividad y retos abceconomia.co"
-    },
-    {
-      "titulo": "Las nuevas herramientas de Zoom ofrecerán a las empresas un mayor control y visibilidad de la inteligencia artificial - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdUUtWDZia29tV29RVlZjNjJhTFNqVDJMcS1QM3piZlNnWHNYY2t5Yjg5SVlZY04tNTgtSmxzd2poMVZoYTVkZFRudUxIWmFYaWgwNTAwSVdaZmRVT3JMeFAyaU1oTHVpeUVkclY5MVVWRk9vclY5Mm1XOUJtRjhYYTNKclhGVzFGbUVzLWFxU1F2NllTVXBSeEZ1V2llNEdsZ3lqUVBKQlJIX3BKNXJCdTFaT3d4T21CcTlOLUt5cW1RWUpid0pMdWlNWWpSZFhUR1BaMnFRczYyNDlIb3plemtrWVNTR19rZEV2NTdfT0RHbXYtbS0wNXE3d3dGbnPSAZoCQVVfeXFMTlZFOE45bzF2NDdmQnJLTlJIRUd6ZXM3Ny04dzQ4MEp0Y0w0X2RpOUJPdThRNmJmVlhXUzY1Zk92dVF6d19uZHJCT3k2dGlkdlRvSDUxOHJFU3BGSkxsQlB3bmRCUm53YVhkQkxwVHczdU1MZ3NYWmQyamstZnZGS3hoc1l4SkdKX3hOVkNRQXN0X3IwZy1NRk5VVzFWeDVyZHd5TVhQMG95ZDQ3LTQ5V0xDaUNObUUwaHFoY29MQUpfaGx1WUNZZTVQbGJXRlhsbGtQNjN6cGpjYnFHa1BQZ0VWejN2RUo3NVlhb01vR3hJMGJaNFcxQnV1VUE5MVpKa3Z3MVdVYlB0X0hBalFnRk5WTDJ4T3BvNEJ3?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T11:16:00+00:00",
-      "extracto": "Las nuevas herramientas de Zoom ofrecerán a las empresas un mayor control y visibilidad de la inteligencia artificial Infobae"
-    },
-    {
-      "titulo": "Universidad Galileo y Coursera lanzan especialización en IA - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGtKeXpqWnlpallZemZTUklwaER0OWlVQktqQXVDeTZXSUVwTkJZZHVxT1N0WnpvVWVJTlV5Z0RZU0pWR2FRdXEzNGx5VXNtMmdjRWdaRlQyd0tVMU43RkYzdlg3WjhYN25nbk5aSTh6cnJTTmw1aDRBSlk5bXdWaHMwd29HMkNnUGotcmhGMnBWMXA2?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T18:51:45+00:00",
-      "extracto": "Universidad Galileo y Coursera lanzan especialización en IA El Ecosistema Startup"
-    },
-    {
-      "titulo": "Inteligencia artificial en las empresas: ¿Basta su implementación para mejorar la productividad? - El Comercio Perú",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSTV1Y1hlSTVvbFpmTndKaUgtNXFNX1BtcmNRYm0tQ2FxVkNRdGp5MUVBc2ItX1ZiWngzQ0F4QUx4N1R4WXd4QjhXUVhYZk5TcHljVndXbGRwVjVJNnIyZXlrR0NzVnhNdThzdTJ4S3lzZHByRkpoY0JiSV94MW1OSVRvUS1ZVFoyTGZ2ZlN4VUxVRXVsQ0VSRFFkU2d5NkRUVlIzX2loT2RMWVRJdWROVW1MX2hvWm03YmdQT2hBU1VUS0xfRnVMVk9pLWFSQzAtRUV0YkhRY0RJQdIB7gFBVV95cUxQZTBkendLcEZIUVFKQ2MwRHhGcWs2dndsQVlIc0xjdTJ0VlRxaGZCeFBzVkhlZVhlMWNkMVNYY2oyOFgzajFpZWNtTzBiTExlMHBPc0QxRGN4dVhVLTU3T0hXVi04eUNaMGFEak9YOXBQYW1tYUwxZWY2TXR1YTVicHFndGtyNENoZUNrN1FfaGtaRWppaEdLN2FXQ3BzLWE5QlBVam9WVUhZWmJPR2NEbkhKRXNMcHBpUTAyaEtrMEFzTzVhbWw1WmQ0ZGJ2VUM0S1dNMUZObEpFY0pKRWFXODZoV0w4MlVlUGtSclJn?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T16:41:15+00:00",
-      "extracto": "Inteligencia artificial en las empresas: ¿Basta su implementación para mejorar la productividad? El Comercio Perú"
-    },
-    {
-      "titulo": "Guatemala: Universidad Galileo se une a Coursera y lanza su primera Especialización: Inteligencia Artificial Aplicada a los Negocios - Revista SUMMA",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU1lJOWJUT1diZndFQm5qX2tDei1KYjRIQU8taGtOVHo2ckNNQThQakYxNWNOYWxmbjNoQkRNYUsweG5OSm5GZ3BDVVZrTGNRNVBWNlB5MWpfRk52YzFhS2Y5dy1NQmNpNGFvMXN3VEFsa1V6eTlSR1JNRllMS05QUUU1SFVQVFdKcE56UHpfNWxRS3NvdzRWSkNHRTNJQVk0dkdwNy1SNU81NzdPem1WMXJWNHhzT2M5V3I4bzVZUzZHRlNWdklQaF83VkNDSS03U2FxczRZbkk3Q2tpa2tqelY1WXpjZVJycXN4UA?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T17:01:05+00:00",
-      "extracto": "Guatemala: Universidad Galileo se une a Coursera y lanza su primera Especialización: Inteligencia Artificial Aplicada a los Negocios Revista SUMMA"
-    },
-    {
-      "titulo": "Suiza confirma cinco ciberataques con inteligencia artificial contra empresas e infraestructuras críticas - 20 Minutos",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc1dRcTB6TUtaaEpYTExGd2Fic3daaHNyR2FaR1dQQlI1d01FT0hlcFJBMFE4Q0Etbk5oQkZPRk5Ib3RvYU5EUGRqQU9DMFlJU0dJQ0V4SVBOZm9xYjVsYmhBT2E2cW1ZS2prYkp5VE5WUDhRWkcydG1CazFaOTdUblRtX0YyOGZaN3hiQU9aZHk5TFZPei1zTEEtQTVXY05WbjZFNlEySURSVm40OV9JRHJ3QU9sYnFoZ1I0TXROOFpDcVQyNUUtaXhUcVI0ZE54RVhreWh0VEx1LUZEcXhodUNZVnlzSUpBZW9MbVpnOGNwVHZVa3ExRXNMNzBvdw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T07:37:41+00:00",
-      "extracto": "Suiza confirma cinco ciberataques con inteligencia artificial contra empresas e infraestructuras críticas 20 Minutos"
-    },
-    {
-      "titulo": "UAA y SEDECyT capacitan a 21 empresas de Aguascalientes en inteligencia artificial - Líder Empresarial",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmh0bkZRN0d2eklxSDd6VlJ5UG43NmFpV08yU0xIOUJ4Vm5xeTVIWjZFVnRxTnFLN3lnc09saldmNTZ4OXpoYUdSS29MQkNFRnVCNzJJN0hJU1JubElFZzhFS2U4M1hlSFhKejcyemtWWUJBS3dYZ0NpQ3dUVmlONFlFWFZ4emtWeU9yNFJGZ2ZZaVFzb05mNXVCcVdOT3R0TjZFckVyU3BmcDVJRmQ0NVZFbFFhS0HSAbwBQVVfeXFMUDkzZmQ3VUs5MV9QZ29Gc3ZvSDUyNmkyMGhWeTlZX1BfdVdIbjRxTVJtTTdBMUFReldVOXRTSE1pMWF2U3ZpQ3hmc3ppVTUweG9FZFZKZDNueHU5Vl9YOXRySklzSm1fX0JEQkRJcVF3Zy0wWjN1Y182RmlwdlBWamVBVmlJU1FvSGs4V2J6dmRaRVIxME80M0N5eUxfVGtMUzc3eFNld3BTR0k5d2h6WUJ2UTBfSzlSeDdSRGQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T19:58:14+00:00",
-      "extracto": "UAA y SEDECyT capacitan a 21 empresas de Aguascalientes en inteligencia artificial Líder Empresarial"
-    },
-    {
-      "titulo": "IA en empresas: 3 pasos para evitar proyectos fallidos - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejdXQ3dnS29jN214enZGMlRvdHdRaDRUYWw2TFVtODYwSWlZb2paRzdDRWFWTVNWOXJhRDgycXFTV2Nqdy1Ga2MxZ3FSRHZ5RFR1cUxJY3VCd1dHM2pXM2hBa05PN2hFbXV0NTYzaHRMYTJLTTZMdmpMNi1lVWF2NlNqT0ZoTll6V1pJTg?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T04:24:26+00:00",
-      "extracto": "IA en empresas: 3 pasos para evitar proyectos fallidos El Ecosistema Startup"
-    },
-    {
-      "titulo": "¿Y si su competencia pudiera comprar lo que usted le contó a la inteligencia artificial? - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUtXcWJESmNVYTFhYmR2VVlZVGpVRWN6THEtZE5CaFl2eDZkU3V6YmZCZlZrbWZIV3NQcGZWNUFnU0RoWHpPVzF2WkgxWkNIdHZVRGV6cmpWY1pSczFNZzA2Tjk0NXFZWklOdjRsZWt6djYzc1hfaWM4V3pUMWw1eF9BbkM5bVRLMXhyZmc3TWRoQWUtV0p0c3BpU1RsZFRrb1BVWkUzWk5WWEV4RHRTZjdpTmNVMXk4NU9kTjBqSWU3V1NPTTdiVUZn0gHkAUFVX3lxTE8taHRNVUlld0NkWGE0ejFlVEpkczR5QXIwY0M2NW1MRTlmWXp1NXhKbkVabU1BTUhMeTY5dmV4QWpWVkh6VHItdXdJQ2IyeHI1aHZwU2hucFpZUndwdzVMM0E4Q1FwXzh1X3NIbTVUeVhBNzkzU2NxdzdYSDNiRVlyZjV4NWw1QUgtTUtQV3VXcGRuODZic2g3M2RoaW56WEpyUl9qT3RnYzZfOXFlVl9CMUZzaHp0UFhYOFpkODFpMTFpcmVEaWFnbk5WNjhGeVZQT0RpNllJUENvYnhRa193ZEtKVg?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T15:22:00+00:00",
-      "extracto": "¿Y si su competencia pudiera comprar lo que usted le contó a la inteligencia artificial? Infobae"
-    },
-    {
-      "titulo": "AEA: criterio humano, la ventaja del marketing ante la IA - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2ZCN3IyVHBEcmtJRjhrbkVheV9Da3ZlbUVOLUFsck0yd05BLXhjNDNyMF80UjBsTjJUYWNCZDJWaHVxaUlZNXlIakZPdmRHVTJsXzA5ZkYzXzVDSlNVTk9meGxlNXh2dE4yUTI0VXRjY3RuNjR4Mm9yOFhfMnJIT3UtaFlXeXVGRkswbjY4aw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T12:33:27+00:00",
-      "extracto": "AEA: criterio humano, la ventaja del marketing ante la IA El Ecosistema Startup"
-    },
-    {
-      "titulo": "El error que cuesta tiempo y dinero a las empresas al adoptar inteligencia artificial - El Nuevo Día",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSllsM0RVeGFDejQ2RnQ1bWNfdjNKWW1OUWNiZ3E3M3B2cFRIV1lRSHJoNk85NWFXelpSQjM5WnVJUWNRSENfTlZjSE95VlhRUHJBNTJ3cThFeUE3cTN0TDZJZmVsS2xfUWZXYmFxZ1RRSEhBUjVQcE5wbk85WTcxaDFqamRTM1FzS2tHbE9rTDNfUld6amdLWE1mZnZMbXViTEdWYlQ4V1Z5VEdZVmhITlJocmxnY1Z3dWl1QWtFRXV3NXhOMGNaU3BiUGZOdVhHZ0diT1ZKVTV2UzZ5WFpqUnNjc2o?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T15:45:00+00:00",
-      "extracto": "El error que cuesta tiempo y dinero a las empresas al adoptar inteligencia artificial El Nuevo Día"
-    },
-    {
-      "titulo": "Inteligencia artificial en las empresas: dónde invertir, qué medir y cómo evitar proyectos fallidos - Prensa Libre",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd290dHR2X0ExbHo3QnlwX1dZN210clJBaFktVGd4NXVwMGQtR1VCa2dJOWg4c0FmSWRBMXpZaHlLYUdtS285MGxpdXk2Vzl2YUNpeFA0Tlp5cVVWd2ZWQjJFdnc5RGhja2tYUDA5QW5FTjVQZktnejA4QWdiX3BTb3ZKdVBDZTdfV0JvNEF5ZnRlUXBCYUxuS2lqRTdjOHVCVk5zaW5TNURKVmlfa2F6MnBZbURqRnBWSWJJQ250cy0xSnh3LVp1MGVwS09tX1Mz?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T01:56:12+00:00",
-      "extracto": "Inteligencia artificial en las empresas: dónde invertir, qué medir y cómo evitar proyectos fallidos Prensa Libre"
-    },
-    {
-      "titulo": "SAP planea recortar 10.000 empleos y la inteligencia artificial está detrás - Negocios.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUFBFT2JNOVRTd0JTVElpYXg2RE4xWWlZX1BhSG5WOEhGbzdKb0xVUm82OHJDeE9ZaGN2R2VpMnRjamoyUWxNN0RoZ1RGYVRBaGI1T2M3LTRvYUhGeWgwN3U0dEF2ZUo2SXZjMXF4eHVNek00NzV2Q29VQzZINm1tdzVObTNQdm1URlVqaTRfeG9iRllsYkNSOENyamZnQm12eUNwUkllRHhjNjBueTJMeVlQZkc0Zk11X21nbzNZYXMtd9IBxwFBVV95cUxNYk9iZUNaU0gzS2U1UV9McFhuVEloY0JKVVp6cm9aajg2Mjh3NXVFMGtvQTkxMGlTZTRTRk5wZHEyWUFYdS15NFE1T0hkelNDd09CYmlRRThrNEEtWnF3SXUxTXJteGN6V2NfRmhTNWMwRk5KU1NobkZDeWVnWTJCb3dDMS1YQmhtSWxqUXg5cXpXdW5GY2Z5UGJEWE5wRXhNd0NaV3BrWm9sejU5a3FBUGlrc1ByT1F5ZGZDYzMwM2oySUc4Zjdz?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T07:16:16+00:00",
-      "extracto": "SAP planea recortar 10.000 empleos y la inteligencia artificial está detrás Negocios.com"
-    },
-    {
-      "titulo": "Cómo la inteligencia artificial está cambiando las necesidades tecnológicas de las empresas en México - El Imparcial",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNclZzV3NjMXdCOGhjbnlCU0E4enVqeng5Mm1ienRKN1FlYmxGSVJYWVB1WEE2WlFNZlFONUhDSWF2RThwTkU1a2w5T3lSLUp4eE0xTjJuYlJ5RW9yQkwzcWJCdm9ONWFNdVhWSmk0SmhCcnJGcDc4VkRDQ1o0d3JCWGtGMUpVajZ2dU9ydWZ2NkI0WXRCemFCY3daTW1uWlk4YjFfN1dKWnUtZy10V1J4RktfUUgxSWN6dG5MZVRaTlo4eGRrOGFMNWI3cnNLd3RKR2ppemRPNTh2NVJlMkxhWHFydmdRZmPSAYICQVVfeXFMUGUyNS1FTkJDM0lZc2xIejZaWVJWM1hjWkJ6SVlHaWMzeWhTeFhsRkdHSVpIZ2RqWEJSREZKZ0hfQ0xvUjVEOF9aRTYwVzI5M3AtdEhVY0FrRnRxM0VOTjIyZTFtUlV4bGFoQWJlenhjaHhIZ3U2MEtoQmdHRFllOUNwSVVjYjBSX2hGT1lGMmdLcTZBWlZDenBZaGY5bW1NWFNDOFJsZVJVREZ4S1V2STFDZ0t0d3V3eTEzRnktbzZaX2J2QWY4Z2R0VE1uZkhhQlczcWk5c2xKVGFFVTE3LVN6ZkNOYllTdlVGNFlHNmVGLW5BUXZ6Zll5TkM4MWFCWVZ3?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-27T19:38:30+00:00",
-      "extracto": "Cómo la inteligencia artificial está cambiando las necesidades tecnológicas de las empresas en México El Imparcial"
-    },
-    {
-      "titulo": "How America’s Tax Code Subsidizes Artificial Intelligence - Pasadena Now",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2R3RF9SRFRfYk9yN2J0TVRSMTZQMzhFem1POWJlbEJydlRXd0dWX0ZPem1UVjRaaUtNX1Y2Wjl4dzRIeXByd1prU1RYS1dMa2F5YjJzSVdrY3M0alFiTlAxdVZEanJEMVozcUxIVVQ4SzhiZ0VzS2lhMlkyQU91ajhoX3gzSWg1TnRyZjAxT2FPaHE4bTU2bENB?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T13:53:21+00:00",
-      "extracto": "How America’s Tax Code Subsidizes Artificial Intelligence Pasadena Now"
-    },
-    {
-      "titulo": "How Artificial Intelligence Is Transforming Modern Video Creation and Editing - The Hype Magazine",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1RlbWNacmxCUUVic3ZyUnhucTNfLWVSWXlST0twbnFKNGJCdkdKblhUaldjREcwZ01VYkYzbzFBTXJtQ3JUZFg2M0FwYVRRQzlFY2prR3B6OVVuMWEzdHA5THVrWDRkVXFQVFdFSy1jaXdWVExiYXBFUTFNaHZ0MFBBZTlVdl9ONzhfdF9abVZLY0VHZFlQQ0VJR3BKLTQxTV91VkJJbzZOLUJmZFpPb3dQTGVyTTljVWZ5X2hR?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T11:48:44+00:00",
-      "extracto": "How Artificial Intelligence Is Transforming Modern Video Creation and Editing The Hype Magazine"
-    },
-    {
-      "titulo": "Whilly Bermudez Of Ai Course 360 On How Artificial Intelligence Can Solve Business Problems - Medium",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDQ0T1pzT0RuRGlyUlVrMlRLdHlBOUhxaFdmbUVmZW9UaUNWYVlsSkpmek9yODRWOHNBSlhzVFV2ZWY3akFKMUdWNFY2eWRiQ3NEanJZNVhHTFZzVENqWFZ5WEkxWGZvMFdWQ0JMZ09SbjVpSlZ3MUJuTVBDckZnb2JXNkloSzEzbm9OVGNGSFhJMGRRSW96LTZJZnU0cHNNU0Z3Q3hZTFNZTWlveTFiWEJfa2t2aVhHWFBwNkU3YmM2dGE3anloV0NMT29qNC1PSHNDbzFTNVZ3UQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T14:46:02+00:00",
-      "extracto": "Whilly Bermudez Of Ai Course 360 On How Artificial Intelligence Can Solve Business Problems Medium"
-    },
-    {
-      "titulo": "Warnings issued regarding potential repercussions of an artificial intelligence bubble - WJournalpr",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOVVVM1hZbm5fRGZoWjNxRUc0d2VLRzNHbVhoZnFrTXA2SUllMFhtLVpYUGN2QkNsVVprYnhzVkF6TjlHSFhzcVI1ZnJuR3ZwaFhHLU55WlVoSml2NHBDNERRMGR3U0luejREZm5KQVVaMmIwd1R2a005SkJVdWRfNWpLbnMyUjdXQVVRRlV0emZFTWVRb0UyeVlndEJ1MS1hQnhmXzhmeU0yOVl4RTNtSElac1lHbF9SNFBWXzhob3lBNXJoN0Z4cFE1YXp0TlY1R0R4STNKdHlGUVBzTUJETUprcks4Z0dvTS01MzVXX1Z1Q0YyWG95Yk02S2YxU1JTeXc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T10:00:00+00:00",
-      "extracto": "Warnings issued regarding potential repercussions of an artificial intelligence bubble WJournalpr"
-    },
-    {
-      "titulo": "Reversa Closes €750,000 in Funding to Tackle Regulatory Work for Companies and Institutions Through AI Agents - Financial IT",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdG92a0xoU2lFd2hWVmhiWi1LZkptUzRfLTltUW1Ka1JJMmsyMzktWUtjcnhlMjJZMnNjV2JXR1NYdVEzMmZ2M0RNSWh2TF9Kei1mNFlZQ1lKYkdFTUxtMF9oWVNJZlVHVnhWN3BMNWFSbDVWRklMZHhTNjJqclNGZFhTeURZekctaXZPdU9KeFBfNUFNckJSLUtSamlJNXl1bGJ2M0JkUjBiSHVhc2Q5S0FGR3I?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T14:45:56+00:00",
-      "extracto": "Reversa Closes €750,000 in Funding to Tackle Regulatory Work for Companies and Institutions Through AI Agents Financial IT"
-    },
-    {
-      "titulo": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TDBpUzhfN1drWDJYSTJWWE02Z0REZmJ0emFrUE1ldXU5X0JQVTlqOVNHUTdZV2g2RS10SmliRnJWNnNZeTcyYnlFQ0cwbnNkVVNvR0Jqdk9jQTQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T23:08:12+00:00",
-      "extracto": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet BBC"
-    },
-    {
-      "titulo": "AI adoption could put 24 million knowledge-worker jobs at risk: JP Morgan - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObFRzb3NMenYtejh6aS16Z0VCRUZYT182NXZIeW14Nlp3TkF5azhjTjZybFBEMkFSaE9MbnBqZWg1X18xa3M4MHN5WU93dDliZmhMTXpxRXF2NXczdXdDb1IxaVdDbzNMZkJGbWN5cmRNTk1IT0g0dUVUd1pXR0htajBZekN0TEp2TEZ6RlU1bUpaZ3d1SzEtS3hEQ1hVS1YxVE4wOWNQQUtheXpOWG1tYXoyeV93SVgtSkoza0VrMFpTTGllOFdfNzRPaDMzeVZQYTdocy1jRGtndlFBLWo1RHI3NWppcGFSU2hUU3N1WTRJQmPSAfgBQVVfeXFMTlFmSHQ0TjMyYzF3VkZWQjVXZ2VIVU8zSWlvTF9UcUlqQTFDdjJEX3ZQS2FLTzNBNXRMdGo5bWpxWWxBXzV0azJ3bDBfbTJvYVI0Nm5PVExfdkNCSFJtYVp5Yi1USmxzb0JrWXBPeXhDR1VPRldkbzdoQkc2cFRvMkphOFhDV0VEbDBsRFFXNDVFejZvcTVSZVhOZU5QbDdjUjJ1bXJOOFpTY0ZnQ3hFSkJZNWk0aUczemlkbmFMWkUtMHkwcVZESnoxc0dZcU9EblRLT01WcktZajFfTzMtaG9FcEVYdjVoejlfbXRoZlBib1NGMUpCQjk?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T05:07:42+00:00",
-      "extracto": "AI adoption could put 24 million knowledge-worker jobs at risk: JP Morgan Business Standard"
-    },
-    {
-      "titulo": "10,000 jobs at risk as SAP restructures business around AI - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMDFXZ29VRmw1bWxlcFUxdFNZWi04WGl0bjdVSVVUZXp5ME1rektxMDUzdE5TemJoWVJYZWZrQ0pER09BSUxCQlZCVlpTckpEUmhSRlNjNWlFaTF3VlVfLWdjRVBMYlUzanFtYnhsbHJwTXJndFQ3SmUwMEdjZnl0QWg4dDRxbFEzRmQtMkRPbXduU2VNUzBDNzJZMHVRX2h4TTd6cGlnNEJoNHZfU1dFRUd30gG4AUFVX3lxTFB0ZXFMMGhXcS1obEpMcWMtUUx2OWNiTkZ0UjNIUkxRT0dNY2drZ0JDeEJWRmtLZkk2U3RkRTdrZFFlR1NsN2lCcFBVRTJqNjNqcTFLSkloOW1SczNWWnNaVUpYWXZUeWhYSHBNeDZCRjVpYXdSNHV5ZS1fZlBSWHlyMlZ0WDhnOVhaVUFObmkzcjFGUmxLQTJlM3ExX0d2M0czTnJULW1abDRxVWRUYkJOR1dpVzItOU0?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T02:45:50+00:00",
-      "extracto": "10,000 jobs at risk as SAP restructures business around AI The Indian Express"
-    },
-    {
-      "titulo": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjltUWRpMDVMNGNsbGdQdFhVNVFlUEQ1ZnV0REEzSFdNLWxDR1Z1c2hyNDFROFZvVXlYbmxFLTZTSlFWUGdhNk1RMzlaLThVSTdMOFZqNEdKLWM0ZllYcWRySU9mdWthWFBBcHVHVGxBZmVOcFBCZXJLTmlkaExmUjBvaFhqSnRnUFJKQ0hHSXh0RnR2cURoUXctUEh4LTJzUVRaNzdIanZCLXVOSmdNdmhHQk9UY2F1NGd4UUZYQmd5TTlvcXNOeGIwaDNuTTBncnBSRXdNaUJhdFlVZ1I3dExZd3E3RGFVRU9zcw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-26T21:51:00+00:00",
-      "extracto": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants Nikkei Asia"
-    },
-    {
-      "titulo": "Companies tighten AI spending controls to improve returns amid rising costs - ET CIO",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNcVdONUR0Z1NvZGJGNU90Nmo2UndMTVFiaVREZU5pbWg0UWtleEJ1TmZ6dHFDR1hHRXM4VnpWZjNXY3dmTGNpenk5bm9HWk9kZEdmci1rTzN2TUNtWW52SDlHNDVNQkZHWWtXTWJpVWZWZEt1TW9Zd2VqX0pJRU1qWmRPbmNQckRTZ2Q5UXNjcVhjTHZMRGRPdW8tNmRuOHhDSlZtZHFwNjVlbVFudHRmaWJHQ244V0pRR1pRd0FhTXBSSUZUejNiRTZUUE96VElTcElKMDRNWmZOQnNoazRxWXVwNnlQa0l3Z2kzeEhySWJUZjljbmVfdFlXZ25QNzBISmRSNS1QS0dGdUctejNBR2x6eWktZEYyTHYwbnBtOWdlT0xHY2RSVXpDc3p2SEJJbzlr0gHwAUFVX3lxTE5fQnp4NTV5Y2FJMmF2RU1qcTVDemQ2aUFrZ2V4T0ZHUFZubmh3X011Z2RfUWFGXzAyYk9hWGpnM0NITFlhbkwtbFZMc00yYThlRDNtMzlEODZOaWZtRWF3SThkUkdsT2VXdFNLbU5XUE8tNUpjc2JfZTBiMjl1Qkx0alR0WktZZFJmRF9IUWZGNWNnQW9NMFNEdWd0M1hkRVJpTVlYUGVrYXFUNktFRUtNWHVMVjB1Ykd6V1haMXhqQ1NuLW5kNXRseUh4Q0RDeEQxN0RnaHpURm1XTVhZQTlLaW5mSlFMWDR6bjViWFd3RQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T07:35:34+00:00",
-      "extracto": "Companies tighten AI spending controls to improve returns amid rising costs ET CIO"
-    },
-    {
-      "titulo": "KT has unveiled the commercialization results of artificial intelligence (AI) technology and service.. - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZeVF2WWdvT2phV1N0RjY1SDFkNXB6cGMtWDJoTjRTbGRoWVNvUzdQTG1MV2FnNkh0bmFZTHJLaWZFb2ZsZkYta3Vkdw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-27T05:41:33+00:00",
-      "extracto": "KT has unveiled the commercialization results of artificial intelligence (AI) technology and service.. 매일경제"
-    },
-    {
-      "titulo": "Google On When To Fix 404 Errors & Updates 404 & Sitemaps Docs",
-      "link": "https://www.seroundtable.com/google-404-and-sitemaps-docs-42634.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T17:12:00+00:00",
-      "extracto": "Google just pushed an update to its troubleshooting Google Search crawling errors help document and the what is a sitemap help document. The biggest change is that Google explains whether to fix 404 errors in Search Console or not. But there are other changes in these documents that you should be aware of."
-    },
-    {
-      "titulo": "Daily Search Forum Recap: November 27, 2026",
-      "link": "https://www.seroundtable.com/recap-11-27-2026-42630.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T15:00:00+00:00",
-      "extracto": "Here is a recap of what happened in the search forums today..."
-    },
-    {
-      "titulo": "Search News Buzz Video Recap: Google November Core Update, December Core Preannounced, Search Ranking Hub, Google StarSearch & Search Ad News",
-      "link": "https://www.seroundtable.com/video-11-2273-2026-42627.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T13:01:00+00:00",
-      "extracto": "This week, we covered the completion of the Google November 2026 core update and then were hit by a surprise, preannounced Google December 2026 core update; no, it is not live yet. Google launched a new search ranking hub...."
-    },
-    {
-      "titulo": "Bing AI Mode Ads Blending More With Organic Results",
-      "link": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T12:51:00+00:00",
-      "extracto": "Microsoft Advertising is making it harder to distinguish ads in Bing AI Mode results from organic results. Microsoft has a very long history of making it hard to understand what is an advertisement versus what is an organic listing in its search results, so you can expect them to continue to do this within AI Mode and Copilot Search."
-    },
-    {
-      "titulo": "Google AI Mode Image Results Ask A Follow Up Button",
-      "link": "https://www.seroundtable.com/google-ai-mode-images-ask-a-follow-up-42622.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T12:41:00+00:00",
-      "extracto": "Google AI Mode now lets you Ask a follow up question on image results, after you click on the image and see the image on the right side image pane. I see two variations of this, including \"Ask a follow-up\" that has an animated Google ring around the button and a \"Ask about this image\" button."
-    },
-    {
-      "titulo": "Google AI Mode Gains Multiple Image Uploads",
-      "link": "https://www.seroundtable.com/google-ai-mode-multiple-images-42620.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T12:31:00+00:00",
-      "extracto": "Google AI Mode now lets you snap multiple photos or upload multiple images for one query. Similar to what we saw with the image collections AI Mode feature, you can now attach up to 10 images to an AI Mode query and Google will respond taking into consideration all the images."
-    },
-    {
-      "titulo": "Google Ads Search Insights Tool",
-      "link": "https://www.seroundtable.com/google-ads-search-insights-42626.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T12:21:00+00:00",
-      "extracto": "Google Ads has a search ads insights tool, also known as search insights, that shows you emerging and declining trends related to your topic or category. I don't think this is super new, as I found some Google Ads documents and blog posts on it recently but I have never covered it before."
-    },
-    {
-      "titulo": "Google Merchant Center Ads Opportunities With New Features?",
-      "link": "https://www.seroundtable.com/google-merchant-center-ads-opportunities-42621.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T12:11:00+00:00",
-      "extracto": "Google Merchant Center may be rolling out the Ads opportunities feature in Google Merchant Center for Agencies, which we covered twice already. Now, some advertisers are seeing the \"new\" label on the \"Ads opportunities\" section in the console."
-    },
-    {
-      "titulo": "Copilot Has Ads From Microsoft Advertising",
-      "link": "https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T12:05:00+00:00",
-      "extracto": "Microsoft is showing ads in Copilot responses to some users powered by Microsoft Advertising. I don't think this is new, I see some examples of this from earlier this year, but this is the first time I am covering it."
-    },
-    {
-      "titulo": "Twilio SIGNAL London 2026: Turning AI Intelligence into Actionable Customer Engagement",
-      "link": "https://www.twilio.com/en-us/blog/events/signal-london-2026",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T00:00:00+00:00",
-      "extracto": "On 19 November 2026, developers, business leaders, and innovators packed into London’s historic Banqueting House for Twilio SIGNAL, the grand finale of the SIGNAL World Tour."
-    },
     {
       "titulo": "How Fault Tolerance Supports Reliable AI Workflows",
       "link": "https://blog.n8n.io/fault-tolerance/",
@@ -14405,6 +13347,1030 @@
       "extracto": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.",
       "vistas": 305849,
       "miniatura": "https://i.ytimg.com/vi/GdhaI9s6Unc/hqdefault.jpg"
+    },
+    {
+      "titulo": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "fuente": "OpenAI News",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+      "titulo": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "fuente": "OpenAI News",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+    },
+    {
+      "titulo": "Advancing the Model Hardware Standard with Arm",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "fuente": "Anthropic News (mirror)",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+    },
+    {
+      "titulo": "Rethinking Claude Code best practices",
+      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "fuente": "Claude Blog (mirror)",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks."
+    },
+    {
+      "titulo": "How the Claude Code team uses Artifacts",
+      "link": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "fuente": "Claude Blog (mirror)",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date."
+    },
+    {
+      "titulo": "Let users sign up and connect to your plugin with their Claude account",
+      "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "fuente": "Claude Blog (mirror)",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "Developers can now add Claude as a sign in option for their plugin. Available today in beta."
+    },
+    {
+      "titulo": "Advancing Claude for Microsoft 365",
+      "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "fuente": "Claude Blog (mirror)",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": "Advancing Claude for Microsoft 365"
+    },
+    {
+      "titulo": "v2.1.350",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "fuente": "Claude Code — Releases",
+      "categoria": "releases",
+      "fecha": "2026-12-16T19:45:09+00:00",
+      "extracto": "What's changed Bug fixes and reliability improvements"
+    },
+    {
+      "titulo": "v2.1.349",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "fuente": "Claude Code — Releases",
+      "categoria": "releases",
+      "fecha": "2026-12-16T18:15:07+00:00",
+      "extracto": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks..."
+    },
+    {
+      "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "fuente": "Google AI Blog",
+      "categoria": "releases",
+      "fecha": "2026-12-16T16:00:00+00:00",
+      "extracto": "Gemini Titanium logo on a metallic blue background"
+    },
+    {
+      "titulo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "fuente": "Google DeepMind",
+      "categoria": "releases",
+      "fecha": "2026-12-16T20:03:38+00:00",
+      "extracto": ""
+    },
+    {
+      "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "fuente": "Google DeepMind",
+      "categoria": "releases",
+      "fecha": "2026-12-16T16:00:35+00:00",
+      "extracto": ""
+    },
+    {
+      "titulo": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "fuente": "Hugging Face Blog",
+      "categoria": "releases",
+      "fecha": "2026-12-16T12:20:44+00:00",
+      "extracto": ""
+    },
+    {
+      "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "fuente": "Hugging Face Blog",
+      "categoria": "releases",
+      "fecha": "2026-12-16T00:00:00+00:00",
+      "extracto": ""
+    },
+    {
+      "titulo": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "fuente": "MIT Technology Review — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T14:00:00+00:00",
+      "extracto": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s"
+    },
+    {
+      "titulo": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "fuente": "MIT Technology Review — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T13:30:00+00:00",
+      "extracto": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping"
+    },
+    {
+      "titulo": "Making data security an advantage in the AI era",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "fuente": "MIT Technology Review — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T13:00:00+00:00",
+      "extracto": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information."
+    },
+    {
+      "titulo": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T20:48:54+00:00",
+      "extracto": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+    },
+    {
+      "titulo": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T20:38:07+00:00",
+      "extracto": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+    },
+    {
+      "titulo": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T19:13:34+00:00",
+      "extracto": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+    },
+    {
+      "titulo": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T18:00:00+00:00",
+      "extracto": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+    },
+    {
+      "titulo": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T17:39:53+00:00",
+      "extracto": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+    },
+    {
+      "titulo": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T15:54:58+00:00",
+      "extracto": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+    },
+    {
+      "titulo": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T15:34:04+00:00",
+      "extracto": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+    },
+    {
+      "titulo": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T14:00:00+00:00",
+      "extracto": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+    },
+    {
+      "titulo": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T18:30:00+00:00",
+      "extracto": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [ ]"
+    },
+    {
+      "titulo": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T18:20:59+00:00",
+      "extracto": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [ ]"
+    },
+    {
+      "titulo": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T16:33:19+00:00",
+      "extracto": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [ ]"
+    },
+    {
+      "titulo": "Photoshop and Lightroom will let you disable generative AI",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T15:45:27+00:00",
+      "extracto": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [ ]"
+    },
+    {
+      "titulo": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T13:13:06+00:00",
+      "extracto": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [ ]"
+    },
+    {
+      "titulo": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T13:00:00+00:00",
+      "extracto": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [ ]"
+    },
+    {
+      "titulo": "AI shopping is glitchy, messy, and maybe great for business",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T12:00:00+00:00",
+      "extracto": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as [ ]"
+    },
+    {
+      "titulo": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "fuente": "Ars Technica AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T18:47:34+00:00",
+      "extracto": "US tech firms found Russian recruiters using their AI and social media tools."
+    },
+    {
+      "titulo": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "fuente": "Ars Technica AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T17:49:10+00:00",
+      "extracto": "FTC gets Google to cave to parents’ demands on AI search in schools."
+    },
+    {
+      "titulo": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "fuente": "Ars Technica AI",
+      "categoria": "news",
+      "fecha": "2026-12-16T12:15:53+00:00",
+      "extracto": "Kansas man fighting Airbnb faces sanctions over his AI use."
+    },
+    {
+      "titulo": "How to Get AI Agents to Complete Your Marketing To-Do List for You",
+      "link": "https://www.marketingaiinstitute.com/blog/ai-agents-marketing-automation",
+      "fuente": "Marketing AI Institute",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:30:00+00:00",
+      "extracto": "AI agents are shifting the way we work in a big way: Instead of going to AI to get things done, you can let AI come do the work."
+    },
+    {
+      "titulo": "Stop Creating Content AI Can Make on Its Own",
+      "link": "https://www.marketingaiinstitute.com/blog/ai-native-content-team-maicon-2026",
+      "fuente": "Marketing AI Institute",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:30:00+00:00",
+      "extracto": "Marketers have adopted AI, but most have not adapted to it, says Mike Kaput, chief content officer at SmarterX and Marketing AI Institute."
+    },
+    {
+      "titulo": "Estados demandan a empresas de inteligencia artificial para frenar modelos “fuera de control” - CNN en Español",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjZ5MjJJLVE0ZWh3Y2VtN0VvQTh2QU8xQndyOTduYWRQQ0tUZzJ0ZE9KWkl5Z2JDN0FBa0dkSmJYVFBaaGpDZi0wSTdEUVZqTHhFWW1mamw4aFFIWU9oWUdGdzZ0Wm9qODVyenJUbzRjbnR3aWRmdlhGOXJEWHpLSzkzVWpUZ3J1VURnQVlLTkUxc1FpX09SeFF3Smo0MUw4V0E?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T13:36:00+00:00",
+      "extracto": "Estados demandan a empresas de inteligencia artificial para frenar modelos “fuera de control” CNN en Español"
+    },
+    {
+      "titulo": "Inteligencia artificial en las empresas: por qué el 89% ya la usa, pero solo el 6% logra impacto real en sus ganancias - Forbes Argentina",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPenBUTmpha2JEMEJtYlNPTnJEMG04ZXhvbFBuQ3lRMDEzXy02NDlMR3hzdURoaFA2dEQ0ZlAwV0cxSVRmeVRBS0F0Nk1iakY5SlBtWXJ2QlBvMUVBVTg1eEtzUl9LUWtfdTVGM1J6WkhYY01xU0RHTUpmOUtUbkRDUml4M2VfTnU0MEdaZFhSSUZNWnMtRTMxVHBQQkpCSm1WRUtDVTJ3Zmd0Z2ZLMHZUbTNsbU1SWGpaelRaX3hTOFlwMG5tX3BPWW1ud9IB0AFBVV95cUxOZEZDVV9RRU9ZN2NOdlowaUJqeEdoWGdrOElYS0ZjZUMwclJ6N2VaX1FWZTlkNlFSTzhBTS1iekZPQWxxNXVFS2I4LTV1OTQwNXJhczJoOG5XTnJpbF8xZklxcUhtNUQtLWlvVzJRRVdlU2I3dk9OemJIWUgxMHFGaE9yRE8zN0sxQW1JOHE5SzhHYWFwS2dzMXR1TFI0UlVadDlXc181cERadzZfbG1Ebm80SGt5ZzVXYTBWZ3ByM2hJZ0ZtN1pjR3UzTUR0VnRy?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T10:20:00+00:00",
+      "extracto": "Inteligencia artificial en las empresas: por qué el 89% ya la usa, pero solo el 6% logra impacto real en sus ganancias Forbes Argentina"
+    },
+    {
+      "titulo": "Estados demandan a empresas de inteligencia artificial para frenar modelos “fuera de control” - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnpqVGdBV1RvZDV0QlY4UFVxTU1iOTAxTUhrUHFkQVBPZGlBSlFZZmZudjd3N2xRRmRUR0dtamZBdURINFhMM1dXb0pXbUxValNoSi1HRlF1ZGtqQ0Zsel8yNkJkZ1l5V2RKTTdtXzMwMzlaNU1JRkp2WTdlcDN0VVVpeHgxT2tsX2xtNUdhdFNKS2ZZdnJIMDluWDU0Zw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T13:36:39+00:00",
+      "extracto": "Estados demandan a empresas de inteligencia artificial para frenar modelos “fuera de control” Yahoo"
+    },
+    {
+      "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSWJBeFVTbkMxc0ZDM2FIRTloVFFZelExN3EyOTZvNlBnSnVCVWdGT2F2TTRQbDFCR05COFk4SGhscTYzMF9vU3l1N2JWaUxSMGk4dDl5QjZ1VHBMNTFKRHcwUGJDNWNIcUp5QzVtMldyajE3ZVpqWkFjVEtRTXZOWHZlMWtPV3RMd254MTV5b3RsSWJ4cjFxN0d1MHpTZ0tqZVRqbjRJcC02NUx4eHpSQjZZYjN5T1JLTzZxSHl4ZHNnNTJTWUR1azcyN2wwZ3MzbHQ0cTVvMnlJb1AwZkRvWnBnTV8xXzN00gH8AUFVX3lxTFBVUldCdk5aZThGd181MVB5OWlZWExfZHpqZ1ZhOFVZTUJkTkdhNW9vOE5fcTJHbEc2MGYwQURXU3hZOWRTVmxuTGxhS0pwRlZKVU5McGxyeUZCMHJzZkx5djZEalgwcjdvVzFKMlZVcTBlLTY5eExsclhuNVFJWDVkdXdMc3NPSTFYNU9kVXVuLVBIOGRjbVlyTjlSckhYWHd0SGZpRzB0ekw3eGl3ejY2M2RsTDVZWk9QNG5EZmQ4bl9VYkFhV1dEdDRPWWZFWjJidXMxMmpsNlhUcU5jMmVwcUxReHJhdldoeHF1cEhwcXJoWW5aVWM1WGMxdg?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T15:43:02+00:00",
+      "extracto": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad EL PAÍS"
+    },
+    {
+      "titulo": "El lado oscuro de los agentes de IA en las empresas: datos expuestos, errores y decisiones equivocadas - ITSitio",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDFIcWhMMEpOY0pJVkgtTHNER1p4ajNvUWdvYXM3aE15VUNyYkFuczlaRlFicXMxdFFBMFdaUzNfNWphenRUUlRSbUZzWlZOTDlNYndPUTVDVDh4VUhKSnZCdG5LUmNUY0NuR2xxajZBT0NYdkhWRVVKTFFpODZIdVpPS0d0Nm54c0hudnNCOU5XcnhVQk5ELUN5ZnlPZFJERzg1bDNqUjd5aDBGNFIzX1d3NEYwWU9IcVJfbmtwUFRhYlVHUjZDNUtUTXJ0VFowQVFkeGVnc3FMVkRxV1IxbmVsdDZkbWc?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T15:28:17+00:00",
+      "extracto": "El lado oscuro de los agentes de IA en las empresas: datos expuestos, errores y decisiones equivocadas ITSitio"
+    },
+    {
+      "titulo": "La inteligencia artificial, la nube y la robótica marcarán la seguridad empresarial en 2027 - Interempresas Media",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmJPTklUbl95QkpPRkxWSDhOeWV5RFVoTGo3emNHVU1Kd2dSN1NYYXpIWFRIT3haTVBfVkJ6SVlVNmVHSTAydlU0NUlFOHJyUGVJSGE0eEJJRW5rSmxqZ2I2TkVlTWx2aEtrM0NQcDRweGNXYUR0eWxJd1RSSW9LTzRaX2RlcDNRUmFhWWpzbTJ2djJ0b2VOSEgxb0Y4OEwtSW1XekQ3UjQzVEVNdjdjUHR5VHNnRnBla1pwVjBHajJfdw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T11:12:02+00:00",
+      "extracto": "La inteligencia artificial, la nube y la robótica marcarán la seguridad empresarial en 2027 Interempresas Media"
+    },
+    {
+      "titulo": "Cuatro estados demandan a las empresas de inteligencia artificial medidas de seguridad antes de lanzar tecnologías de 'alto riesgo' - Univision",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYm9zNDQ4dVVfZWRGS2JSU0d2bVpCVmVyVkY0ZHhXTDhKdEdid0NHT0F0ZWRRRnlwdlRLMVpvV01hNl83R2NwQkpELS1wVXJuZmJWXzFGWWdWUWphanUta3Nva0tRb1JsQU5jVjVkYnF6OTRQcV9ROXF1ZndmbGd1cHNXd1UtUEZKN0o1bXB3UFNOLUFuRFN4OXRZc2RaRDNNRWVBeEN5T2s0elhXYzFyWC1hSnAzZ0h4WHV5SVBiMGQzSFBXd3VQbV9Rc1NYQzNHZUQzemVGOVhRa0JJYkRRbWp5TVctQjRaT0JURkpXcw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:36:27+00:00",
+      "extracto": "Cuatro estados demandan a las empresas de inteligencia artificial medidas de seguridad antes de lanzar tecnologías de 'alto riesgo' Univision"
+    },
+    {
+      "titulo": "Alphabet, SpaceX y Anthropic, entre las empresas de inteligencia artificial demandadas por varios estados por motivos de seguridad - MarketScreener España",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSUhaXzdoUHVwUWNUMk9VV29FanlOb3FUbW9KNHVYd19OWm9BeDJua3pza3dQQ0RFTGRQMWpTQnhCU25LN1NMWkVCeE90WlJybGE2NkZGY01hWkpKTUNKaFJPYU5wZ2s4Ym9nU0dpdkZ0X0M5N25XOWRqaTl5aF9qMUZfS3VIUVIweG4xRks5VzJtVjBlUjhQdHh2MGdXdS1XdkZkU0dPOXR4aDVZSzhQQUduaHB0WkNhWm1vQzlIdGJKMThpZFRzVjhmR2llMjc1MDYzdlJXTkZ2MjgzeEo0VnpaQWU0d0s3QVE?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:15:38+00:00",
+      "extracto": "Alphabet, SpaceX y Anthropic, entre las empresas de inteligencia artificial demandadas por varios estados por motivos de seguridad MarketScreener España"
+    },
+    {
+      "titulo": "Demandan a OpenAI, Anthropic, Meta y a firmas chinas para frenar la IA más avanzada - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnF3WmhJZVM3TnBvOG1vRkhJaE8yNmxtY05pUjEteFV4b2dHVGdnQnlFOWZncGJib2Q1bzRSZHFBU3hlR1FzQ3R6OWdwSnYtVkxxclBsaWd1YmhQUXJJbUpHYV9kV3VaVkxtaWhycDEzLVJkUFhYVW5MM3c4Z2JkbzdHbHFrOWM2MHEwOVVCZ3FQQ01ZMmhlNWM0OGhYYmQ2SWdYbzAxVEJfd0NKbWRweEZrMmJwNHNtVVo0dDhobUPSAdsBQVVfeXFMT01fUnA4cTJsUU9sc1lZTkN3SF9WQk1xZGVOU0hyU0VnajVLdUVyWnNQT1lFSVRuSkkwak5hNDAtc2RCOTBWVmFaOU5xNmJzcDRURFF4R3U1N1E3WXdnSU1md0JkWllTUW54ZFl3VXhuQjF3SlNuelJfS3hDbmFPU25FTlo1LU9hZlhzNmZqbUhHek1YQzVHVFNkUU5tcGpzMkRvdVZydGJ1TUhlYllNTm5ZQ0tQLWdEbjN1aXJ2VXNiODQzb0ZyelpoalIyaDBNMjh1cXRnYnFLd3Fv?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:29:00+00:00",
+      "extracto": "Demandan a OpenAI, Anthropic, Meta y a firmas chinas para frenar la IA más avanzada Infobae"
+    },
+    {
+      "titulo": "El boom de la inteligencia artificial está cambiando las reglas del juego para los emprendedores - Forbes Argentina",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTBzSUZKbnZZM0ZLMEtKMUpTS0NnNGpfYnVUWlVhbl9tRERzRG1Mc0NOSElCRFNwV1EybFZUaU5GTV9mT0hrWl9sR1RFN1hWb1B4dWtQTUJwTlFCVEV0cWRjQV80d0p1dlpNRVRQNlg5ZkZvUkN5ZUlsZmtFNXF4czB4cVl6Mk5LeHdwNVVZbElTbEVmMHZfTGdNUzVkeW5lMF9YeWVZaWtZU09fSXdRVkhYZUJsZzc5QkVNMzM2a9IBxAFBVV95cUxQX0ZkdDdfNlB4RWFYUmN1cjFtam5ta0d1elA3R1hTOEoxR3RFR3dHMk5FWExjWEtPRzFoeXduYXlBOTlpTkNkMm10bTZpOHNRazhoZUE1VkREeERRNDkxMzMtbXZ3VzVpbDdXQlNGd0FuTTRtS1lYcFYxNy1lYUZGLVZzQ1pCOEN3aG5VeWgzazRTc1UyTjNnQjJoczBDT0NOOU5pcldpWUZPNTdNcVJnbXM5dkhRbHFNWUxkLUpvbWJ2OGR1?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:10:00+00:00",
+      "extracto": "El boom de la inteligencia artificial está cambiando las reglas del juego para los emprendedores Forbes Argentina"
+    },
+    {
+      "titulo": "Guatemala | Claro Empresas amplía sus soluciones de ciberseguridad, nube e inteligencia artificial - DPL News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc0gxdkd4MTdPZ1JFTTQ2WUdBUzliVDQ4cEdDZHpaMC1uODd5VkhOMXJQam1JMXc3ZnRYOXRZbXdnekE0X1k0SndiT2NYdE5CTG54bEJQd282OHdLT0NONU9aYzgwblJKSFBvSS1ESVE1dzgtRUtOeUpWdWNENzhXYm1KLXNPRFhQd2xuX2w2QTVDSWhHdGlwVTI4eFZBcldFejNLb3lPTW1yYXE5TGFJUEFuRDhwQmM?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T18:47:25+00:00",
+      "extracto": "Guatemala | Claro Empresas amplía sus soluciones de ciberseguridad, nube e inteligencia artificial DPL News"
+    },
+    {
+      "titulo": "Cuatro estados demandan a Anthropic, Meta y otras empresas de inteligencia artificial para suspender el desarrollo de modelos avanzados - MarketScreener España",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVUNyNnJva3pGYUVyZDBZN3JPVlNfNUtqd2x6cEZwWXhJY2FNSGotYm8tenF3ZEVHV0ZtWTYzZGtDckRrNDBNUzc1eUptcUJybW9OS3p0ZUZKcXAxVmo5X0JMaW40eUZVYWJBQkY3d2Y4bG56S3h1N0pfdzJKYkRRV3MzdHBmaF9NeTMzYXliVF83Mnh4RGYtTm85Tzk0R0VjOUpVc2NuSHNrV2VQNFlYSVF0TzdnVUhpNFVxWm5OZ0F2dGZxN2lhWWR0VGlDSUQwUG5DdkM2V285aDhBQ1JXOWVSa1VMaG5nYUVZ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:46:21+00:00",
+      "extracto": "Cuatro estados demandan a Anthropic, Meta y otras empresas de inteligencia artificial para suspender el desarrollo de modelos avanzados MarketScreener España"
+    },
+    {
+      "titulo": "Empresas enfrentarán el reto de convertir la inteligencia artificial en resultados medibles durante 2027 - CRC 891",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaVVObVhKQmxIR2tOWlpaVFMzdXFWVVl0NlZFb0R3bnBLSjRFYTN6MTczOGhLSENHdWNwRFBmTnphMWNDdlk3OXAwSzN3SXJra3FtY09Vb0JXOVluYnhBUXBoWHRIbGNob1kzWFpNRTY5UnlPdkdmMnVfa0EtRG5uY2NYRXdCRjVRYUlXd1V6T0pHTnE4UG1hN25jU3JhY2FmR3dUTlRVclc2Q2dsY1I0dlYtRER4RTdsZmNPekdKVElMM2VJSmxBWmxaamdTb293?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:39:58+00:00",
+      "extracto": "Empresas enfrentarán el reto de convertir la inteligencia artificial en resultados medibles durante 2027 CRC 891"
+    },
+    {
+      "titulo": "Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a combatir en Ucrania - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWVhuTURldW1seEkxVV8weWtsYy1VYUdjaW0tLVZ6UGZ3U2haa2hDbFBNRDJsaHZvMjlweWluSi1pcl82WlNoYWJHMTV2aUt2SzV0LUIwX0hTVTVpNlNGVnVNWWZveEtyN0NmZThrdHpURmd2QlY5OXV3VVI0UjFpb2dLeVdyaFZ1X3VMOUxERUVVY2p6S0FGaTVXY3lrTjVFZDhjejdjN2xSel9LTUFnRC1OaENtRjRxV3dlR0J0ZVg1ZHU3LVVrMUVVX09QQzNHdnU4S0hFNlVDanM4ejVsb0J6elhqMHktd3RpRldULVFiUdIBjAJBVV95cUxPVlpnbWRHaERRV2F6d3RabC1McHAtU0JxaU45bEROZDlNV1hXX1E2eFFTRkx4Vi1OQkhwQldNaTFySnpPT2k1cDhhZHp2ZGNEYm0wVnQ3NlV6cGd2dExoUU1jNVJwVnRRbHZVN0lURnI5bDRxWlV3UGFqb1VXdWlTcHgxZzVNb1NadUxTWXBKNUJ2VXNjM2x4c3d0TmlIVGNnMUJ2VEJPZm40ZVVicjEtV2s5ZGlicElPMGVDNXNtUHpRTWdkbUFCdld3OXhZaWYtLXl0Sm94bGRSN0t6N3hpRGJTMnlDVTJFTjg5YzJDQjAzTUM1Y2p5WHl5Njh1UmI2N1VibkFuQ3hkbzA1?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T06:42:00+00:00",
+      "extracto": "Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a combatir en Ucrania Infobae"
+    },
+    {
+      "titulo": "Demandan a Elon Musk y Nvidia es protagonista con sus procesadores por posibles desvíos a xAI - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2hOTk9JREg3NjUwRG9JWVd6Q0F6TzFtNHYtcjV5SXVlYkk0YkoxUmdQYy1qRFc4b0o4bUU3ejEtbmlvRHlxanI1dFNlV0xGbkp1VVpnVVFENnRXQWs3cWpHODRBZzZKUUpDUG8xSTRnV2J0NDluWlVPR0lLNm9scWVxbExXYzYxeDkxNk9UektLUjJXS3VaRXB3SV9iYlpoM255YWtDbnFzYnlzZHN2bmx6Q3c0d09BaG1KaEtCSDgzT2xRS2tXUXhwdGlMWTE3ZTMwM29yV0HSAfMBQVVfeXFMTVV1RXlKMHYwbzM5ZnU3TGptbVlGUGxORGdNVDlOdVdONTlJdGY3WUFuZzU2NV9fdkVrZjlnNnNsSXg2VGstZEh0cWVqSzZhbE9WUUJWcGtQci1qbWE0QmdxdlA3a2RhWXlLcFl0ek1zek5Nbk9sUVQ5NGlDMWxhUGJ0TzNJbHFBVkF1aTBpc0ZaODR6c196Y3ZIRGpQdUhMUXQwcEY5SWY2X1htMXJ3NU4yYkRLQUI4UlFVZHlQLU5XSzZnZ0dZajdYNDIxN0ROWFpvMnYwNGN0ZlJZQzF6ZExxemU1YWxYWER3cEJyOW5fakdB?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T17:40:00+00:00",
+      "extracto": "Demandan a Elon Musk y Nvidia es protagonista con sus procesadores por posibles desvíos a xAI Infobae"
+    },
+    {
+      "titulo": "Cuatro estados de EE. UU. demandan a varias empresas de inteligencia artificial por sus nuevos modelos, según Axios - MarketScreener España",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdm40SW9fYmplR2duNW1UWGdLRWdVeVpTeHRvVXh6aUZhN0F5LXlobzlDRVo2UEJ4RDFUd2RNc3VqTXRmUTBreWZmS01nMVZWQmZTUUxtNDBTQjU2cnVFSDR2RzZ5RF84MHd5VjhsVVVtTTFKLUlMenpnaTlOLV9vRGk2dDB0cXdLYzhrRUp6RloxZ1ljRjc2WC14cFhzY2VqcUNiMTNYNUltcUtlQUVkNnJrSjZ2dVF3SGlpb3RjX2UzZUNDWXZLQkt4ZnBGQkNZeE9WUWRHdl9YOUs3WG1sX2ZaVFF6UFhtNnc?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T12:18:23+00:00",
+      "extracto": "Cuatro estados de EE. UU. demandan a varias empresas de inteligencia artificial por sus nuevos modelos, según Axios MarketScreener España"
+    },
+    {
+      "titulo": "MAIF refuerza su dirección general en torno a la inteligencia artificial y el negocio entre empresas - MarketScreener España",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYm5NTjdHQXlhS3J5VV9Wam1vaHRFSGJOS19yMjR2NTlyWEkzandkbUNpam5rWmhsYzZST0tTeVd1ZWFhTmFHU19xNDJpXzMwdm1vY1hieldmcUxoM1g5UTlFSTRaWFBVLVphTDZGeTVLYXV2bUtfNms1NTZrRC1xQXI1d2VYbEVRS2pLTTNtMV9kSkF3Yk5tcFVBdDFaZDZwdlNGQkxFQ1ZoUWg4WVhQbkhqNkZhMDBiYkptQ213NTR0a1lfckZDZmNDaFNMMUdVVUhPaUxuajdyR1FhMGtkZlphTGRFSkJwZkZBdg?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:59:22+00:00",
+      "extracto": "MAIF refuerza su dirección general en torno a la inteligencia artificial y el negocio entre empresas MarketScreener España"
+    },
+    {
+      "titulo": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:42:00+00:00",
+      "extracto": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models AP News"
+    },
+    {
+      "titulo": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T13:00:03+00:00",
+      "extracto": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks NPR"
+    },
+    {
+      "titulo": "Artificial intelligence strengthens business representation in Bolivia - International Labour Organization",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGNPdUZPQUZhV2YwZHR3ZHc3Y3lER1NQNEtVVnVlT3A2ekdOME1xNGtTNF9lMGJaY0g1OTA0TjhMSUY2YXFhdHROS3JaWnBvRDlQYXY0b1RkOXNydU94SDRDRl9Td3NVS2dBTlRraW1Sck1rWTFYMElJWDNYNU9xTW52TDFuOThvaG9CZ2dkUHdTaERqTGRlb2V2YVJORV9hQlZj?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:24:47+00:00",
+      "extracto": "Artificial intelligence strengthens business representation in Bolivia International Labour Organization"
+    },
+    {
+      "titulo": "Former Beats by Dre CMO Brings Artificial Intelligence to Marketing - cheddar.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGYySlZybU1SbW51UWRscGF1a3pwbmxIUGRRQXFVNHg4Q2lFZ2RwVUJfWDFNaFhWdVhjNzNmR0Vtc3FEbjhYNTAzZjUzb2RzSGZuZ0RLSll2WVNlR01kRjZoTDRhR0ZNcFhkUERSSmFBYVNmUElvelFIZmZtTHF4UnREdjZyTkVVemxPR1ljc1I5eUFZWENB?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T21:25:03+00:00",
+      "extracto": "Former Beats by Dre CMO Brings Artificial Intelligence to Marketing cheddar.com"
+    },
+    {
+      "titulo": "More U.S. states sue AI companies, citing ‘threat to humanity’ from ‘high-risk’ technology - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV2UzcEpGSHNvVVB2TGtsOV93WnM4bk5mWEdrYTFSeFUxSkVyd2ctRmx3dGxuYnN6NHJuNS02OGpWMk1sM0s1SW41X3pUUm5fQVUzZUJyTXlDQjVaUUQ1Y0hKQkE0RkRLYUtYQUxlckVJQTlSVUJPeFo5Z0V0ck9LMkpBT1JzbUxLbmQtSVRNMGJ0cFJIUWw4aUMxZlNvdlFaX3ZlWW5aS2tYZXJLZGRha1E5Q1pKU00xMlN2dTZndUhNbm85TEVYdjRfdGROUXc?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T20:40:09+00:00",
+      "extracto": "More U.S. states sue AI companies, citing ‘threat to humanity’ from ‘high-risk’ technology Los Angeles Times"
+    },
+    {
+      "titulo": "Four States Suing Massive AI Companies - GovTech",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmc3VmplUThzcy1PRl9KMV94YVNudkNYdlliODhiZFI5SDJFRmcydFlnNmhSTWRUc193MjRmT0RYc3NnTkt3SEZkX1cxQWF4NnhPSEhBOWl6QnJZSTFCbjU2dTRmSnNNRHJudTlGcWFpd1Q1QmtNUERxVmphVHJ1cURVT1lpR19Qd3JmbjU3dw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T18:40:39+00:00",
+      "extracto": "Four States Suing Massive AI Companies GovTech"
+    },
+    {
+      "titulo": "Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards - Kentucky Lantern",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjM4Vm9IRncwWTFqSmVnZ3ZqWXpHdk4wNlBqckZlSUJzbGJBeGxXQmNIaWtaZDVMQTdieGp1RmdHTnY4TU1FMHJRbTdnN1JVanBobzIwNU1qTlBaS2pWcXU3d3VrMnlRWHhJckxUTHJ2eUlBQVU2SU95NkcwX1BGODZJMGc0bHpjdnpMWUlJQVl2SlB4RzFybGVGLThlcWptQS13SGRwZFVYbzlMS3VWZkVQTHc0eTFoYjQxeC1Lbw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T15:34:03+00:00",
+      "extracto": "Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards Kentucky Lantern"
+    },
+    {
+      "titulo": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T21:10:09+00:00",
+      "extracto": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ The New York Times"
+    },
+    {
+      "titulo": "NH, RI among 4 states suing major AI companies over ‘high-risk' technology - NBC Boston",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjE3UjRQcXBKSk13MTJ4VVh0NzBlQ0o3eHhJbkdnbWtoYmxTVl9EUS12bXhQNzdNcWdRckwxZ1dMdGY0VG1lM19pYzdWVUw0bXpSRDF5Sl9nRVVVbXJmY09DMTZTMXN0WWtQejlva0htREhEazh3V1hWQWJkWFBIakRlLVhBYWNXdFFrNUx2dnE4SDd5dk5BR0NlQnhJTUNrTFVMUmttQlZRbDJqdjdrVlZEUmJCOU1R0gHAAUFVX3lxTFB0Z1BtU0N5ZGl0cE9zcjI1bDBacDdlVkpkV0c0NXB4VUpCVnpCbms3T0RVb05HQk1VSEMyMlhaUVRRYjVJcEJqRGZWV24xVVZZMWkzRjlOMmtaZExSc2hGMnlUNE5HaHplSE9lM200TU9RcG55VWlaVS1rMzRDeGtqd3FlVDBaaHgxX2N5aVN0MzVlOHJiQlR4TURsNlZvRkY4TVA4UWVwSmRRYzRwOUNqcFA4LWRSU01NcmpwSlJ1Vg?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:07:58+00:00",
+      "extracto": "NH, RI among 4 states suing major AI companies over ‘high-risk' technology NBC Boston"
+    },
+    {
+      "titulo": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:11:00+00:00",
+      "extracto": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News"
+    },
+    {
+      "titulo": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T19:08:45+00:00",
+      "extracto": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters"
+    },
+    {
+      "titulo": "New Hampshire joins lawsuit against AI developers - Concord Monitor",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NWg1RmlpdC1JOXozbDJLTUVRRVVpaG5Ua1ZBUEF3cHRSdmRkZlV0ektRZjEwWkxzVVZobnRNM3NjaWFJNGZDWGVVbDRtNmhXNkU1eVhVSkhNNExtbFY1dzBxOFBpeVJNVWQzRGM4WVg?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:53:37+00:00",
+      "extracto": "New Hampshire joins lawsuit against AI developers Concord Monitor"
+    },
+    {
+      "titulo": "Four states suing Anthropic, SpaceX, more tech giants over high-risk AI models: ‘Breakneck race to the AI bottom’ - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazBtSWl0ZW5Ca1ZXSGxDSWVMc0hqUTZmZmhFbWNPOGN4eXV0MmNQbVJhekRJVGVBNXZ4d3RLTWJWRTR4QWtwZXE4bFhsbHRjenlUUTlUYUZ5VnEybDVPOVJPdHpjcXY0RlhFTnVVTGhxRDA3UnJwZlI1RWsxY1NCajZPcTNRTjFMUzVuRHVBR21weERMQWRuZ3FSaHkwYjZ0U2tvSmo4dV9jcUNEUjJicDVsTjNHYlRXY1d6NGFLRmFxdWhOeHRTSF9HMWF2WGtM?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T19:06:56+00:00",
+      "extracto": "Four states suing Anthropic, SpaceX, more tech giants over high-risk AI models: ‘Breakneck race to the AI bottom’ New York Post"
+    },
+    {
+      "titulo": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Trentonian",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsanRPWFprbXUydnplQVhiTGVFaHRkLThNejlKMi1CUnVNdGtmcnZKdGlQSFl6QlNyTEM1VkI0OVJDVTBhaFZXb0xXQXNaa0ZpQTdrN0VfT3VXWVJ4aEhWOFp1NkpBZGJvMmJodFlneUhXQ1YzSWt0TmpnVQ?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T17:21:31+00:00",
+      "extracto": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models Trentonian"
+    },
+    {
+      "titulo": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T12:25:32+00:00",
+      "extracto": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns CNBC"
+    },
+    {
+      "titulo": "16 Top Artificial Intelligence Companies in Chicago - Built In Chicago",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zY1RZSjBXdUZuWUJsbEhrdTBDbjU5S19wVkFTM1RvNkQ0MDdtMXczUV9zQUJhRUMzZl9GV1JiRnpHLW5oRWZzc21FTHA0UW1Tb2Z5UDZmd1hHVzRjOEZvLVFHTnVzb0xEaGdBQg?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T19:13:38+00:00",
+      "extracto": "16 Top Artificial Intelligence Companies in Chicago Built In Chicago"
+    },
+    {
+      "titulo": "Four States Sue OpenAI, Google and Meta to Halt Development of High-Risk AI Without Independent Oversight - Law Commentary",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeVVpRHhDRW9VS2szTjVwLUxzOEl4Y1BrcnM4Q2FyX2JSMlhFRk9xMG5wRDliNFVzc2lNaWhUS3p3cEpLVl85LU5GQndOck5xTW4tSTlwUkFJWGg5VkxsLVhEVjVYUnNiejMzX1BYUlVEV2Y5RksycDI1SVBWdUM5WkdHWkFyWHhyUUZ5amFyLVlPdw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T19:38:00+00:00",
+      "extracto": "Four States Sue OpenAI, Google and Meta to Halt Development of High-Risk AI Without Independent Oversight Law Commentary"
+    },
+    {
+      "titulo": "New Hampshire joins bipartisan lawsuit against major AI companies - WMUR",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWVORVRfWXdWU1VQYmNOZGpRMVl4RXlPbFFzMzY3eERmTkt4amZMV01reXAtVnlCZ0dsSGpJak5rVkRmbjBaaXpxNVhWb3hxTUgwRndNbV9RZFdoMGQxdmxueUJiTGxVVHlfZHZwam1HMGVzeGR1QnJRczZBVDVoN2cyNkFhYUpnZ2Zj?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T13:00:00+00:00",
+      "extracto": "New Hampshire joins bipartisan lawsuit against major AI companies WMUR"
+    },
+    {
+      "titulo": "Kentucky joins lawsuit targeting 'real and imminent' threats of AI - The Courier-Journal",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDBRVDFUVFdtdFlYd2FiR0FaUkp3SXp0Z0J5b1pBU0dRbjE0Wk9oc2swX0Q2WHdWNlVpb1Y2MGV5R3FkOTBfU3lMb09IQWVITGdUVXRSTXM0MjFNamVzXzlVVEFrdHA1amhUaTRxdm9nelhweHhMSXdZQlJWdHdkclR4ZEExY0JfMHJpbDRaWmV5ZERyeU5DaGJwTUwzN3VWN2RDb2RDUDA3azRsb1FtalIzUHU5Q0RKRU4xUHJjWFQtR2w1bnFKUzRmMXY4dzREUnlhcjlnMDQyVkdaWWc?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T16:10:00+00:00",
+      "extracto": "Kentucky joins lawsuit targeting 'real and imminent' threats of AI The Courier-Journal"
+    },
+    {
+      "titulo": "G7 Cybersecurity Working Group pushes for unified small business support - MSSP Alert",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVUpnVV9mTl94ckVYTjNucl9yMXNaZW42Q183anRiTmNwR0hNSFRUZVd0VFptNTItbEhfS2NLU1hDaGJxWjQxMWd5UTRmNDM3a1FROGlERk1FYXZkYWtINmx3eUhxbXU3RTNsLW9pYXZpMzAxdTlia0l0VWVNNXpxbmNWRWhON2JBM3hIM2pkNWhmREJXd05oeThlYzFNT0xCNjJiX3VzZGxnT1pPaUoySjl3?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:40:31+00:00",
+      "extracto": "G7 Cybersecurity Working Group pushes for unified small business support MSSP Alert"
+    },
+    {
+      "titulo": "Can a Pasadena Employer Use Artificial Intelligence to Read Workers’ Emotions? Starting Jan. 1, 2027, California Says No - Pasadena Now",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdHlyWHZkc1RZT0pjYVh2Mm1meEVYTl9sbldvV2NNVFFlYXp0YUdybm5uNXBMd19QckdLMy1ZYnBZcWJRMHprejVGemR1Y0xkRjFjTVp1S1ZUQmoxWGh3cnBuQTYyak5iLUh4QU9Tc19LcTdnTnhneVFRNko1eWZFQUJ5Vzd1dEZLSDZPVC1vYmVkUTM5c2xPTDJueVpsN2QtbWxELVdNdnhKMDZSQ1BFTzNWb1hJc2hyVTdlSkZqejB0b0ZkbE5wY2tPREtPMVlwRl92LXIyd1VabWlIbW1LbVJVSnJyNUNu?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-15T08:00:00+00:00",
+      "extracto": "Can a Pasadena Employer Use Artificial Intelligence to Read Workers’ Emotions? Starting Jan. 1, 2027, California Says No Pasadena Now"
+    },
+    {
+      "titulo": "Four US states sue AI companies over ‘unreasonably dangerous practices’ - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOU5uYW9JTHJ3eGVJamhpcU5idXAzRGlZZl92MnNZYTNHZnpQTDFwWm0xWWFaNDQzUFRxc2laOE43bEtvZ0E3dmVFSkgzeXBpWm1IOEdyc0xRQW9NS3o5ai1PLXdqZ29Pa2c5OHd1R2F1b0RURE5VZHh4MW5VaTFUdkFKV3RKSC1pM1lRSW51a2JLYzRqU2hJMDVaZw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:01:00+00:00",
+      "extracto": "Four US states sue AI companies over ‘unreasonably dangerous practices’ The Independent"
+    },
+    {
+      "titulo": "AI giants face lawsuit over lack of oversight in the US - Inspenet",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FMk1UVzBaVEQzRlB0Q2FRalNpUG5aZWxscEhFbl9yd0pEOFRMcHRxRDJSUENBbERzZWtWNzc0RWNySmdWQS1pWk1WbVNsWTA4RjFQUllSVUpRTF9rN2lYa3ZoVGxOUUNCWjRV?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T14:19:24+00:00",
+      "extracto": "AI giants face lawsuit over lack of oversight in the US Inspenet"
+    },
+    {
+      "titulo": "Beyond AI adoption: How can businesses turn intelligence into value? - Gulf Business",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0JkWmhpU0J4bm1GcTdOMkIxUU40VVlnSmxhQ2MyRzdiSnBhVlJNUW5VRFkzQ1BaVnZNN3hIRWpCRVBDRkUwUWloeXRhLVVNZFlPNVFac0JUdDlFekpPTGhHN0pkaEhVRDZONExiVEUwSkUzNGRiY3FpbjIyTG1LNUo5OGN1QXk4UUQ2OUNUNC1PcUpvbkRB?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T10:40:59+00:00",
+      "extracto": "Beyond AI adoption: How can businesses turn intelligence into value? Gulf Business"
+    },
+    {
+      "titulo": "Korean firms unload prized assets to fund AI data center buildout - KED Global",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByV1BKSXNaY2ZFWkJiTFdhTHdSdEs1VVJfYkJ1a3NlZVdIc1lWcl9Lc0JZQ0lRUjR5M28wT2dXR3l6M1NjdUw4UUttNVRucUJ1VUpPVU4yVHNTOEJsMzlfRjFlZUllLUJlVHZqbGJOVExqTnFfdWFZdl9qVmlTYjg?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-16T09:35:00+00:00",
+      "extracto": "Korean firms unload prized assets to fund AI data center buildout KED Global"
+    },
+    {
+      "titulo": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+      "link": "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T16:40:00+00:00",
+      "extracto": "Google has officially started rolling out the pre-announced December 2026 core update two weeks ago on December 2, 2026 and didn't tell us. Google previously announced the update on November 24th, the same day it marked the November 2026 core update as complete (which obviously confused people). That said, the last core update of 2026 is now underway and should take about two weeks to complete."
+    },
+    {
+      "titulo": "Daily Search Forum Recap: December 16, 2026",
+      "link": "https://www.seroundtable.com/recap-12-16-2026-42779.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T15:00:00+00:00",
+      "extracto": "Here is a recap of what happened in the search forums today..."
+    },
+    {
+      "titulo": "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+      "link": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T14:25:00+00:00",
+      "extracto": "Dan Taylor, Vice President, Global Ads at Google, announced this morning that Google is bringing ads to AI Overviews and AI Mode for searchers in Brazil and Mexico. This is part of Google's efforts to expand ads for its AI search experiences to more users, in more countries."
+    },
+    {
+      "titulo": "Google Didn't Understand How SmartASS (Smart Ad Serving System) Worked",
+      "link": "https://www.seroundtable.com/google-smartass-42770.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:51:00+00:00",
+      "extracto": "Sridhar Ramaswamy, former Senior Vice President of Ads & Commerce at Google, wrote on X the other day that \"it terrified us that no human could explain why smartass (which was our planet scale logistic regression system built in 2005 no less) behaved the way it did.\" But \"it was way better than any hand designed algorithm,\" so \"we kept shipping,\" he added."
+    },
+    {
+      "titulo": "Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines",
+      "link": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:41:00+00:00",
+      "extracto": "Google has updated its responsive search ads help documentation to note that up to one callout, site name, or domain URL can now serve as a headline. Google AI may even move that asset from the headline position to the beginning of your description if it predicts better performance."
+    },
+    {
+      "titulo": "Google Merchant Center AI-Generated Short Titles Feature",
+      "link": "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:31:00+00:00",
+      "extracto": "Google Merchant Center has added a new Short titles feature that uses AI to make your provided titles fit other formats. \"Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut off,\" Google wrote."
+    },
+    {
+      "titulo": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+      "link": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:21:00+00:00",
+      "extracto": "Rajan Patel, VP of Engineering for Search at Google, seemed to confirm that Google made numerous quality improvements to AI Overview answers over the past year. This includes showing far fewer self-promoting vendor listicles in AI responses than a year ago."
+    },
+    {
+      "titulo": "Google Google Shopping To Allow Users To Download Original Images & Metadata",
+      "link": "https://www.seroundtable.com/google-download-original-images-metadata-42769.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:11:00+00:00",
+      "extracto": "Google updated some of its help documentation to say that searchers using Google Shopping may be able to download the original image file for product images shown in Google Shopping, which also includes all the metadata associated or attached to that image."
+    },
+    {
+      "titulo": "Google Analytics Search Console Generative AI Report Now Live",
+      "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:08:00+00:00",
+      "extracto": "Last week we covered how Google Analytics added the Generative AI report from Google Search Console. The report wasn't live, but it started rolling out a few days ago, and now it seems to be live for most, if not all, Google Analytics users."
+    },
+    {
+      "titulo": "[Webinar] Beyond the Unknown Number",
+      "link": "https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number",
+      "fuente": "Twilio Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T00:00:00+00:00",
+      "extracto": "Discover how The Home Depot consolidated unbranded short codes into verified RCS senders, integrated Branded Calling for deliveries, and achieved immediate lifts in trust."
+    },
+    {
+      "titulo": "Hosting an AI Language Model Inside a 512MB Twilio Function",
+      "link": "https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function",
+      "fuente": "Twilio Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T00:00:00+00:00",
+      "extracto": "Learn how a small language model runs inside a Twilio Function with llama.cpp and no outside AI API."
+    },
+    {
+      "titulo": "What is n8n?",
+      "link": "https://zapier.com/blog/what-is-n8n",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "If you'd asked me what automation was 10 years ago, when I was a legal assistant and just proud of myself for using Zapier to send Toggl time logs to a spreadsheet, my answer would've been a lot different than it is today. The world of automation has come a long way in the last decade. What started as simple if-this-then-that workflows has evolved into something that can involve AI, agents, branching logic, and entire systems of workflows working..."
+    },
+    {
+      "titulo": "MuleSoft integrations: Capabilities and limitations",
+      "link": "https://zapier.com/blog/mulesoft-integrations",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "I have an engineering degree, which I once bravely attempted to use for its intended purpose. I tried connecting devices that absolutely didn't want to be connected. After all, where else was I supposed to use the IoT concepts I spent years pretending I fully understood? My smart setup included a light that needed one app, a plug that needed another app, and a speaker that refused to talk to either of them. That small adventure taught me that int..."
+    },
+    {
+      "titulo": "What is a customizable automation platform? Definition, features, and top picks",
+      "link": "https://zapier.com/blog/customizable-automation-platform",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "Everyone has opinions about how to load a dishwasher. Bowls on the top rack or the bottom? Do you pre-rinse or just trust the machine? These can feel like small preferences, but roommate relationships have blown up over less. Automation is a lot like that. The basic goal is the same for everyone: get things done without doing them manually. But how you get there depends entirely on your team, tools, processes, and approximately a million other va..."
+    },
+    {
+      "titulo": "MuleSoft pricing: Is it worth it? [2027]",
+      "link": "https://zapier.com/blog/mulesoft-pricing",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "MuleSoft has been around since the mid-2000s, back when developers like me were still stitching applications together using CSV file transfers and duct tape. It was one of the first dedicated data integration software packages on the market, and computer geeks loved that we could use it to program our interfaces and build complicated workflows. Another reason we loved MuleSoft, called Mule ESB (enterprise service bus) in those days, was that it w..."
+    },
+    {
+      "titulo": "Is n8n good for small businesses?",
+      "link": "https://zapier.com/blog/is-n8n-good-for-small-businesses",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "I've worked everywhere from a solo content agency to a small law firm and an enterprise tech company. On my smaller teams, automation was something one person handled. And every hour spent babysitting infrastructure was an hour not spent on customers. n8n is a capable automation workflow tool, especially for technical teams—but whether it's right for your small business depends less on its reputation and more on whether you have the people and ti..."
+    },
+    {
+      "titulo": "Gumloop vs. n8n: Which is best? [2027]",
+      "link": "https://zapier.com/blog/gumloop-vs-n8n",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "We live in an era of absurd abundance when it comes to workflow automation platforms. There are so many options that choosing one has become its own unautomated nightmare. The latest matchup demanding attention? Gumloop vs. n8n. Both promise to liberate you from the monotony of repetitive tasks. Both promise to put AI inside your workflows (because nothing is allowed to exist anymore without AI inside it like a turducken of enterprise software)...."
+    },
+    {
+      "titulo": "What is MuleSoft? [2027]",
+      "link": "https://zapier.com/blog/what-is-mulesoft",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "I'm not an engineer, but I like building overly nerdy systems that can talk to each other without any handholding. Even years ago, I leaned on Zapier to automate administrative tasks at the small law firm where I worked. Now, as a Zapier employee, I still reach for Zapier to speed up my workflows so I can spend more time on the parts of my job I actually like (like discussing the latest Survivor episode in Slack). Zapier makes it easy for everyon..."
+    },
+    {
+      "titulo": "n8n integrations: What you can automate with n8n",
+      "link": "https://zapier.com/blog/n8n-integrations",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "If you've been shopping around for automation tools, you've probably come across n8n. It's a source-available (fair-code) workflow automation platform that's gained traction among developers and technical teams who want granular control over their automations. There are plenty of things to love about n8n, but when it comes to integrations, I have to lay my cards on the table: I'm spoiled. I've been using Zapier for years (long before I convinced..."
+    },
+    {
+      "titulo": "n8n for marketing automation: Is it a good fit? [2027]",
+      "link": "https://zapier.com/blog/n8n-for-marketing-automation",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:00:00+00:00",
+      "extracto": "I've been annoyingly obsessed with automation and perfecting processes since my very first job, and the one pattern I've seen across every workplace is that the best automation ideas never come from the top down. They come from the person closest to the work who got fed up with a manual step and decided to fix it. So when anyone asks me whether n8n is the right tool for marketing automation, my answer starts with a question. Who would you rather..."
+    },
+    {
+      "titulo": "The 7 best Semrush alternatives in 2027",
+      "link": "https://zapier.com/blog/semrush-alternatives",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "I signed up for a Costco membership because of the $1.50 hot dogs. Two years later, I have a cabinet stocked with no less than 17 rolls of toilet paper at all times, and a pantry that houses a 50-pound bag of flour (we make bread maybe twice a month). The hot dogs are elite, but every $150+ shopping trip makes me wonder whether I'm paying for a warehouse when I just wanted a snack. Semrush is the Costco of SEO tools, and I mean that as a complime..."
+    },
+    {
+      "titulo": "API security best practices: 11 steps to keeping your systems safe",
+      "link": "https://zapier.com/blog/api-security-best-practices",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "I have a key problem. When I fumble through my key ring for the one that opens my front door, I find at least three I don't recognize. So I'm a hoarder. And apparently, I'm also generous. Over the years, I've handed out copies of my house key like Oprah giving away cars—one to a dog sitter, another to a neighbor, and countless more to people I can no longer name. My API keys are the same problem with a little more panache. Every new AI tool I try..."
+    },
+    {
+      "titulo": "What is capacity planning?",
+      "link": "https://zapier.com/blog/capacity-planning",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "Every Monday morning (Sunday night, if I'm feeling extra saucy), I open a blank Google Doc and plan my weekly to-dos. I fill it with gym sessions, errands, regular chores, and whatever went wrong with my house this week. The list itself is immaculate; my problem is that I never check whether my week can actually hold it. Capacity planning is the business version of that list, minus the endless chores and overly ambitious workout cadence. It measu..."
+    },
+    {
+      "titulo": "What is Gemini for Google Workspace?",
+      "link": "https://zapier.com/blog/gemini-for-workspace",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "My editor recently sent me an email packed with feedback on a project outline. With admittedly zero desire to personally sort through the notes and rebuild the outline, I turned to Gemini to do my least desirable work. Gemini read the email thread and rewrote the article based on my editor's notes. I gave the draft a human review (because we're all reviewing our AI-generated content, right?), told Gemini to output the article as a doc, and bibbid..."
+    },
+    {
+      "titulo": "You can now use your Claude account to sign in to Zapier",
+      "link": "https://zapier.com/blog/sign-in-to-zapier-with-claude",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "Zapier now supports signing in with Claude. You can use your Claude account to sign up for Zapier or log in to an existing account, so there's no new password to create. If you already use Claude, this gets you from chat to your first Zap faster. If you've been using Zapier for years, it gives you one more way to log in. Sign up from inside Claude You can start from Claude. If you find the Zapier plugin in Claude and don't have a Zapier account y..."
+    },
+    {
+      "titulo": "The 7 best Moz alternatives in 2027",
+      "link": "https://zapier.com/blog/moz-alternatives",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "My grandmother went to the same hair salon for decades in a leased-out portion of a hardware store in small town Wisconsin (don't ask). When the owner retired, she finally tried somewhere new, loved her cut, and spent the rest of her life annoyed she hadn't switched sooner. I think my grandma stayed all those years out of loyalty more than anything. Plenty of SEOs feel the same way about Moz. It's one of the oldest names in SEO, and many still tr..."
+    },
+    {
+      "titulo": "What is data governance? A complete guide",
+      "link": "https://zapier.com/blog/data-governance",
+      "fuente": "Zapier Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:00:00+00:00",
+      "extracto": "My dad and I share a YouTube TV login that's been used on so many devices that the account now regularly kicks us off for having too many viewers. We don't know who the extra viewers are, and everyone we interrogate pleads the Fifth. At this point, we may have to go nuclear and reset the login entirely. I'm a walking, talking data governance problem. Swap YouTube TV for your CRM and your army of AI tools, and you may realize you are, too. A lot o..."
+    },
+    {
+      "titulo": "Do not disturb: Building an E-paper meeting status display for Nod",
+      "link": "https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/",
+      "fuente": "n8n Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T15:30:00+00:00",
+      "extracto": "My husband and I both work from home, which means we re often navigating our respective workdays under the same roof. Sometimes, we ll exchange meeting schedules at the start of the day so that we have a general sense of when the other is available to chat."
+    },
+    {
+      "titulo": "n8n Assistant for Enterprise: more builders, same governance",
+      "link": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+      "fuente": "n8n Blog",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T08:48:54+00:00",
+      "extracto": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls."
+    },
+    {
+      "titulo": "AWS Amplify",
+      "link": "https://www.producthunt.com/products/aws",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T04:33:11+00:00",
+      "extracto": "Fast Hosting, Postgres, and auth for web apps on AWS. Discussion | Link"
+    },
+    {
+      "titulo": "Validere",
+      "link": "https://www.producthunt.com/products/validere",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T15:01:27+00:00",
+      "extracto": "Environmental Operations Software Discussion | Link"
+    },
+    {
+      "titulo": "Nemotron 3.5 Decision",
+      "link": "https://www.producthunt.com/products/nvidia",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T04:39:03+00:00",
+      "extracto": "Intelligent Decision-Making for AI Agents Discussion | Link"
+    },
+    {
+      "titulo": "Geekflare Crawl API",
+      "link": "https://www.producthunt.com/products/geekflare-api",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T12:54:34+00:00",
+      "extracto": "Crawl a whole website into Markdown with one API call Discussion | Link"
+    },
+    {
+      "titulo": "Willow Notetaker",
+      "link": "https://www.producthunt.com/products/willow-voice",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T03:12:05+00:00",
+      "extracto": "Take meeting notes without inviting a bot Discussion | Link"
+    },
+    {
+      "titulo": "Insta360 Toast",
+      "link": "https://www.producthunt.com/products/insta-360",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T05:07:47+00:00",
+      "extracto": "A tiny color E Ink photo frame you can update from anywhere Discussion | Link"
+    },
+    {
+      "titulo": "Kea by Heard Labs",
+      "link": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T06:21:12+00:00",
+      "extracto": "Your AI teammate who gets stuff done Discussion | Link"
+    },
+    {
+      "titulo": "Clypy Teams",
+      "link": "https://www.producthunt.com/products/clypy",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:20:19+00:00",
+      "extracto": "Saved replies for your whole team, on every device Discussion | Link"
+    },
+    {
+      "titulo": "‘Paying Up’ in AI. OpenAI’s Skydive, Nvidia & Gemini Agent. ARD #229 - AI: Reset to Zero",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVTBtaUNubzBSY213bU5oQWdZV0loQlkxbGt4SXRZcGxQbVhBM3drWUtkZlVEbjFpd3gxMG9nUGJSaWt2bnFPNVV4WHlNRW9lWVhMaGhNUHc3alZ3cXZZN3hRZlhXT1I0REREb3JXeWhMV3RyNnNYeEVrdEU5elpHNQ?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T18:02:30+00:00",
+      "extracto": "‘Paying Up’ in AI. OpenAI’s Skydive, Nvidia & Gemini Agent. ARD #229 AI: Reset to Zero"
+    },
+    {
+      "titulo": "Clearline launches Luna, an AI voice agent for car dealerships - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFE3QVp0SjBPSzBjaDNybTZlSWhNQ3ZsYkRzTmpFMWdNUjBPM2t0U1Z1N0I2QmRSZE0tMEV5M1JiNE10a0RQa3gyTFVnRlJLYjNZYmV6VzR2d25RMndpNDQzUWRya2ljYTRHdjdIUlBWR2FRVXk3U3lUVHRJQkJXOFBrUGg1ckZsTUZ6TFN6cmUtZ1lqcDhjVC1PZw?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T09:12:44+00:00",
+      "extracto": "Clearline launches Luna, an AI voice agent for car dealerships Dealroom"
+    },
+    {
+      "titulo": "312 Adversarial Calls in Week One: Hardening Voice AI Receptionists Against Prompt Injection and Booking Hijacks + Video - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wZGtOalhORFhvSnRKR2FsWGRFeEhicFM2RnhiNDR1emFhVVZiWUxERnZ3XzhENG0waVp3?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T06:38:16+00:00",
+      "extracto": "312 Adversarial Calls in Week One: Hardening Voice AI Receptionists Against Prompt Injection and Booking Hijacks + Video Howl.Link"
+    },
+    {
+      "titulo": "Liberate Voice AI Resolves 90% of Targeted Calls for Xodus Travel Services, Changing the Travel Insurance Customer Experience - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUTdqbHM1QjV2Zko1Wm5CdllQMjNsUWVMMnU4T2NSbU8tbGhMMFdGbXNmdVo2eXNkT0hGRE1UTFBpNzVoNXJOYndTZHp4RVFXZGFrLUd6bko3OUZ0dVN1WlZhdzVUVk9LSFJydUFYTjZwXzJKWlUybjNrWjE5UEJGa2haZGl6TFJ3LVlJbjhoaTVzRFBONXkzWHB2SWZIN0pFbEwtRmtiRE03bUs1ZDB2M21tYUZhN1A2QnpzN0tFN01HcXFsNl9CQXU2RnkwaUhkbTY0TVZIdEtIaGNjX2N2NHloRHhvN0Znc3lNUTluRVFnYWRfZGVSUDd1QmItN0Z1NzVTdG42MTZTX3Vt?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T14:00:00+00:00",
+      "extracto": "Liberate Voice AI Resolves 90% of Targeted Calls for Xodus Travel Services, Changing the Travel Insurance Customer Experience Business Wire"
+    },
+    {
+      "titulo": "AI-driven scams spur Growth Street's Conduit investment; Keensight to back field service software company Praxedo - PEI Private Equity",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFU4RFV5MTJmQ282OGtoVnpqYTdTbVVQVFBxalh2NFoybmY5bTU4Vnp0MGluaHpaMFVtVnpfUktuQzZaT01DMlc5T0lRRXowTVloYTQtakJrakYxYWJDSURzdy1JX19yQ0toVHU0VE1GLXFVUDZYNEI1dkVVOWJ3aGJqV1Q5bU1ZdHlKVDhHM19CVHJVa2ptY3EtbjcwTWo2cVVESUpZNEN4OFhnWlVkTzZQMjBDQVZmaGY2dnFYVGJpaHd0SkxobnhCZ1VZSmNBczVNTUpId0JBQzQ?oc=5",
+      "fuente": "GN — Home services software",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T14:24:57+00:00",
+      "extracto": "AI-driven scams spur Growth Street's Conduit investment; Keensight to back field service software company Praxedo PEI Private Equity"
+    },
+    {
+      "titulo": "Keensight buys MBO+'s stake in field-service software firm Praxedo - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0hxeV9nNVVoUUk3b1hhcDlnTmItZWM4Y2RwSy05Nk0zal9LY3R5cWlaelZRX21CeWRLc20wMlQxSTJUQnh4UW15dTV0UnMxbTdZSHdYczYxVDhWN2hlYkEzNUUzZFZoUEZzZExocEdMSE03enpISGdWOGlZb3FrWlNqRWVJelVuNVVHRnZvR1FtRmlHNXpUUXJDcGR3Qnpx?oc=5",
+      "fuente": "GN — Home services software",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T11:59:52+00:00",
+      "extracto": "Keensight buys MBO+'s stake in field-service software firm Praxedo Dealroom"
+    },
+    {
+      "titulo": "GoDaddy Airo AI Builder Helps Home Services Businesses Build Their Online Presence - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVl5Y2ZySkh2czBRNjdiWFNmUTlGd2I3STRqQkxPRVZhdVZEVlVvTHJqX1YzZ3NHb00zUjc0ak9RT2UxZ0JMYlh4OWZxV1FBM1JPNHBNTU9KWGs1dlMwRGFIeElub0p3NkZ1U3gycHg0N3IwTTRfN1h2VmFCb2x3N3YzU29jdWtCdXhyczFKOHRXQXlHbVRIOV9pUC1jVnp6RV9hbTFxcVJTaU13RUtpTzR3V2RJcVBHdVE3ZU5hSmFULTl6dkJSQUNJLXBORGdTRDNOZg?oc=5",
+      "fuente": "GN — Home services software",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T21:20:00+00:00",
+      "extracto": "GoDaddy Airo AI Builder Helps Home Services Businesses Build Their Online Presence PR Newswire"
+    },
+    {
+      "titulo": "ECI Software Solutions Transforms Field Service Operations with Newest Fleet Tracking Software, Powered by Azuga - The National Law Review",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2Y3YXMtLWh5QjR1SVdnSmxPNVV0dDVvb0VkR0IzMlhUSDlDSzdmcHFOby03Mi1tbDZhdDVCU3hZbFlEbDlzei1qemJzY2tuU2ZwTER5QmoxN2o4eGM0MXNxdXRlWHlTWm4yWmFYa1VLbTVPOVhRendNQWI1ZHowdE1tYlR2eW9YRU1rR25TMnFtM1BQbFhFNTRJOXhkdG5wTEFEQzI3X0h2c2NIX1U0Rw?oc=5",
+      "fuente": "GN — Home services software",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T08:37:14+00:00",
+      "extracto": "ECI Software Solutions Transforms Field Service Operations with Newest Fleet Tracking Software, Powered by Azuga The National Law Review"
+    },
+    {
+      "titulo": "The Loop Marketing Wins Two 2026 Web Excellence Awards for Web Design and Answer Engine Optimization - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWWl6Y2g1Y2tSeGEzWTNJTThMM1JDM1B4dnNUZVAtN1RBUE5nUDJJR1k5ektmQjZMYkNRVHNESHdILW9zc3c3Qjlqd1VDc3FfRkpyekNYc092UTVEei11THpkRFBOLUtqV25EM1hIQXk2N05Gc09PTHJIanNkQmVGeTZPc0lsQ3JZTVdsR2hzWTUzLWlxdDhldFNhV2J1cVF3eFdWMHJ3c0QzemVRbC1Jb2xWbHNBaWU0UUZOYWRrdnhqX2RZaE5WelRkM0NrdTFuMGdPRWR4UFhRSGY5QUQtbWd2LVpYa09sVERtUQ?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T19:25:51+00:00",
+      "extracto": "The Loop Marketing Wins Two 2026 Web Excellence Awards for Web Design and Answer Engine Optimization The Detroit News"
+    },
+    {
+      "titulo": "New Platform Learn AEO Brings Answer Engine Optimization Education to Everyone, Free - FinancialContent",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVi1kRmRvTms5Z1B2TXU0X1FCZEJQWXZtLWU4VkVLeGpubmUtR3pLS0dxbjVfT0lzeXRhSm9UenBUWFNCdWpXQ051VHNWNk1MUlI0YjJtckJ4ampiQVIxNEhtbGtGeGNkOFBoSUcxb2FsZTd0VU5NTHIzekNsZWlXdGFZeFFQRFI3bjZORFFNbzRXQkhtN2hPWW9OWjhwUzJIN292NGUzdTNINE9YNFFqOEx5ZExEaDdWVHN4c251dGVONi1UT3U3RlNYZUZ6OWZiWU1kSjhyelM3VEpMTklZcEU3MFNScFNJT1NrRA?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T12:35:00+00:00",
+      "extracto": "New Platform Learn AEO Brings Answer Engine Optimization Education to Everyone, Free FinancialContent"
+    },
+    {
+      "titulo": "SERP Masters Reports 15,332 AI Citations Across 28 Client Sites as It Expands Answer Engine Optimization Services in San Francisco - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcElKdllIcjVfOXBFTzFYc3VZZ3RNYy1wNDdjM000V0xGZVlibmhSRVVGb0lIY2pHaTVuUU1RNVdHdS1ZdVZZQlNvUXMxS05Ma00tX0V0SkhoNTk2SFNoQWgxakJSZUlzVGwycVJObUtSZm5lMzF3QVRvS2lzTjVoSG5kTHJOSk1rU08tby0tZ2RScGdOZmg5ZVZGSnZyNTl6bEk2SVNIRGJiZEdKNkM5cGczRTF0YlJZR0pLVEZyZlhabi1oTlo1ZUJDOEFWRDdCY0FvbmFvLXZ2TnFoaUtGbktWZkxLNzdYbWNFMWhBV3B5VkIyZUZyakt6YnRMWHZwSWpuQ19PeVBYUmUzMkE?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-15T03:49:03+00:00",
+      "extracto": "SERP Masters Reports 15,332 AI Citations Across 28 Client Sites as It Expands Answer Engine Optimization Services in San Francisco USA Today"
+    },
+    {
+      "titulo": "Alpha Geeks Sharpens Focus on AI Search Visibility as Founder Raj Jariyal Charts Its Next Phase - https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWVFidmdjbWoxYU9Gc3p4VnpNN3JMaTM1QlpnU0FHajBoUFFSUTZBNno1NkZCcjgxSW84SlVrOXpGYVJ1aWxFWE9ZNV9XaXM1N3VacFV6dHdvMFhPVXJQU3BoMGxSaVpWeVdmUXN4ZlZ2X0daSEthdXplNkkwU2pQcExGUEkycnVSZ2lFVnp1UFNBcEc4VXZPWU1sRHVDa3lqSUVEOVAtZ2F3SHlQb0pjQUdqS2NuZHNaaXNUd3YtNnM4V3Q4TGIwRUNmbWZmcE5JY1l6SUdn?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-16T08:51:00+00:00",
+      "extracto": "Alpha Geeks Sharpens Focus on AI Search Visibility as Founder Raj Jariyal Charts Its Next Phase https://www.indiagazette.com/"
     }
   ]
 }
