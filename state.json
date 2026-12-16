@@ -1,13 +1,5 @@
 {
   "vistos": [
-    "e8d8051633ba4fa3",
-    "b6cdf419867a321a",
-    "31b7ed52bbfe23d5",
-    "cf52703c0d14eaea",
-    "8f68f21f063efaa1",
-    "08cd7ced88b35dd0",
-    "8ce70aec2e038188",
-    "673028c3aa100c55",
     "e6b04dd8f5019743",
     "402be7f3a2b494a1",
     "6c9f4dcc6abaf045",
@@ -1999,73 +1991,17 @@
     "9132c83486195795",
     "d18c71dd3586d901",
     "7a09d455155c167e",
-    "87c5e49948f37102"
+    "87c5e49948f37102",
+    "dffdc0c201eab96c",
+    "68f3368a15f1f93e",
+    "d02f64d7df0f2f3f",
+    "74f3b822e6882501",
+    "0f411f76bf00ff02",
+    "aa2f7368d1f96c6a",
+    "4e5684268892f39c",
+    "64d0bb7be641ede4"
   ],
   "archivo": [
-    {
-      "titulo": "How Fault Tolerance Supports Reliable AI Workflows",
-      "link": "https://blog.n8n.io/fault-tolerance/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T16:39:41+00:00",
-      "extracto": "Fault tolerance can keep a failed API call from derailing an AI workflow. Learn how to plan recovery without repeating actions that already succeeded."
-    },
-    {
-      "titulo": "Architectural Patterns for Deterministic AI Pipelines",
-      "link": "https://blog.n8n.io/deterministic-ai/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T16:33:26+00:00",
-      "extracto": "Learn what deterministic AI is, how it differs from non-deterministic AI, and which architectural patterns make AI pipelines reliable and auditable."
-    },
-    {
-      "titulo": "Usability Testing 101",
-      "link": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "fuente": "Nielsen Norman Group (UX)",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T17:00:00+00:00",
-      "extracto": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this."
-    },
-    {
-      "titulo": "Depost AI",
-      "link": "https://www.producthunt.com/products/depost-ai",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-27T03:17:55+00:00",
-      "extracto": "The LinkedIn AI agent that learns what works for your brand Discussion | Link"
-    },
-    {
-      "titulo": "slay",
-      "link": "https://www.producthunt.com/products/slay-3",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T07:23:58+00:00",
-      "extracto": "AI composition guide camera app for iPhone Discussion | Link"
-    },
-    {
-      "titulo": "Form Action Store",
-      "link": "https://www.producthunt.com/products/form-action-store",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T20:08:11+00:00",
-      "extracto": "Discover, create and grow with powerful digital tools. Discussion | Link"
-    },
-    {
-      "titulo": "Remove Silence",
-      "link": "https://www.producthunt.com/products/remove-silence",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T01:07:23+00:00",
-      "extracto": "Cut the silence from audio in your browser, free Discussion | Link"
-    },
-    {
-      "titulo": "Onset",
-      "link": "https://www.producthunt.com/products/onset",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-26T19:18:34+00:00",
-      "extracto": "AI reviews, titles and thumbnails for YouTube creators Discussion | Link"
-    },
     {
       "titulo": "RightFont 2026",
       "link": "https://www.producthunt.com/products/rightfont",
@@ -14371,6 +14307,86 @@
       "categoria": "dxw",
       "fecha": "2026-12-16T08:51:00+00:00",
       "extracto": "Alpha Geeks Sharpens Focus on AI Search Visibility as Founder Raj Jariyal Charts Its Next Phase https://www.indiagazette.com/"
+    },
+    {
+      "titulo": "Introducing widgets on iOS",
+      "link": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T17:54:39+00:00",
+      "extracto": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball ...",
+      "vistas": 1531050,
+      "miniatura": "https://i.ytimg.com/vi/Vyf_xvsn4Os/hqdefault.jpg"
+    },
+    {
+      "titulo": "Hill climbing with Claude Code",
+      "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T20:52:38+00:00",
+      "extracto": "An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use ...",
+      "vistas": 350111,
+      "miniatura": "https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg"
+    },
+    {
+      "titulo": "15 Mind Blowing Ways to Use Claude in 2027",
+      "link": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T15:15:57+00:00",
+      "extracto": "6 FREE Clay skills to land your first clients: https://dub.sh/4HTmLIR How I built an AI agency from 0 to over $1 million per year: ...",
+      "vistas": 275141,
+      "miniatura": "https://i.ytimg.com/vi/8ccw0DznyRQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude alone on an island for 30 hours",
+      "link": "https://www.youtube.com/watch?v=B40AGmkDg-8",
+      "fuente": "Hussein Younes",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T16:04:04+00:00",
+      "extracto": "Researchers at MIT left 13 copies of Claude alone, each on its own island, for 30 hours with nothing to do. What they played with, ...",
+      "vistas": 241180,
+      "miniatura": "https://i.ytimg.com/vi/B40AGmkDg-8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Dreamina MCP·CLI × Claude Code｜AIエージェント1人で商品広告を大量制作！最新AIマーケティング活用術",
+      "link": "https://www.youtube.com/watch?v=ZXtH8ShPzHE",
+      "fuente": "リーダークリプト Leader of Crypto",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:01:55+00:00",
+      "extracto": "https://dreamina.capcut.com/ai-tool/marketing-studio?utm_medium=social&utm_source=youtube&utm_campaign= ...",
+      "vistas": 73661,
+      "miniatura": "https://i.ytimg.com/vi/ZXtH8ShPzHE/hqdefault.jpg"
+    },
+    {
+      "titulo": "MCP vs API: Why Do AI Agents Need MCP If We Already Have APIs?",
+      "link": "https://www.youtube.com/watch?v=PwNgM-SoLq8",
+      "fuente": "Tech with Nabin",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T03:30:18+00:00",
+      "extracto": "What is MCP (Model Context Protocol), and why do we need it if we already have APIs? Short answer: MCP doesn't replace APIs.",
+      "vistas": 1698,
+      "miniatura": "https://i.ytimg.com/vi/PwNgM-SoLq8/hqdefault.jpg"
+    },
+    {
+      "titulo": "🚨 Claudeにインスタ分析を丸投げする方法【エルグラム連携】 #Claude #AI活用 #インスタ運用 #MCP #ChatGPT",
+      "link": "https://www.youtube.com/watch?v=gwSv8tvGFP4",
+      "fuente": "かみ_AI活用ラボ",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T13:27:08+00:00",
+      "extracto": "インスタの分析、 Claudeに丸投げできるって知ってました？ インスタ連携ツール「エルグラム」とClaudeをつなぐだけで、 ...",
+      "vistas": 1314,
+      "miniatura": "https://i.ytimg.com/vi/gwSv8tvGFP4/hqdefault.jpg"
+    },
+    {
+      "titulo": "What Is an MCP Server? Plug Any App into Claude",
+      "link": "https://www.youtube.com/watch?v=V4Cqa6BNwcs",
+      "fuente": "Automate with Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T20:00:38+00:00",
+      "extracto": "Claude can only use the tools you plug into it, and MCP is the plug. Once that clicks, any app with an API can join your content ...",
+      "vistas": 839,
+      "miniatura": "https://i.ytimg.com/vi/V4Cqa6BNwcs/hqdefault.jpg"
     }
   ]
 }
