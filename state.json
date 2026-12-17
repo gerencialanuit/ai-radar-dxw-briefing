@@ -1,15 +1,5 @@
 {
   "vistos": [
-    "ce26472497625777",
-    "1a55eb72f7900409",
-    "5154f02b826f39c0",
-    "2a41478fdba3e2ba",
-    "0516db9fc1b5554e",
-    "c6e6dd3144d06f2f",
-    "c81ec82c10810645",
-    "637f8dce3443d1fb",
-    "9741aeb8d8c89e68",
-    "348c3da1bf208d05",
     "70e74a1208c44502",
     "851c87189b1026d5",
     "b663a2f9295067c9",
@@ -1999,81 +1989,19 @@
     "ed7b8cbf299d6757",
     "0dcb0164cd94c791",
     "5b215fcde51afc1c",
-    "1e3ddbce22c9c0cb"
+    "1e3ddbce22c9c0cb",
+    "135a599e1c0d0b1e",
+    "827dd004281895c8",
+    "abfcea319c730d10",
+    "8b4322374d861f69",
+    "81543ade5e78bee6",
+    "a70027a5a72dd118",
+    "74eb0314aaf5dc90",
+    "2e82ce2185e4e27f",
+    "fea1089286e88224",
+    "0c4b49866935e839"
   ],
   "archivo": [
-    {
-      "titulo": "NH's Business: Artificial Intelligence changing the way New Hampshire businesses operate - WMUR",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZWGNaQ0otX1RmUmduVmg0d0JUUlZYU2pZcjlURlZiSTRFTkZZYVlCRmduZUZPX0RsaW9xbm8zbXBsWEZvRzlWVW8zQnZJQWJSNWdXY3Y2NFRqcmpQdHFvOWx3M3l3UzlGQ0JaVlhmMFYzR0Zq?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-29T14:25:00+00:00",
-      "extracto": "NH's Business: Artificial Intelligence changing the way New Hampshire businesses operate WMUR"
-    },
-    {
-      "titulo": "Why Business Must Use Artificial Intelligence To Attack Themselves - Crowdfund Insider",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRC1PTG0yZHN0bVFiRGNjb3VZLVg4eGN1ZlZjV1lHZWVHNy01SjRXLWxDQXhUaGp6bm9aZjVjZDZub3VSMFhXV1BlY0llMk15Nl9kTzF0eWNuTE1BSEcxWXBPcUhfYUhwTThPLW9VNGhDZF9wMXlQY01YbkIzNWlsRWpIekxDc3NkU1EtUjdycTZ2RTV1cGhOSzdUMVlMaTRkeFNYZjBnelFId1pXN09yYVh3emRGN3Qx?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-29T20:53:07+00:00",
-      "extracto": "Why Business Must Use Artificial Intelligence To Attack Themselves Crowdfund Insider"
-    },
-    {
-      "titulo": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-30T16:00:22+00:00",
-      "extracto": "Trump Family’s Ties to Nvidia Draw Questions and Criticism The New York Times"
-    },
-    {
-      "titulo": "Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVRLbzdNSnpJVE9VdUxVMTRWVkdqLWdzWmhuUUVtelBBQTRucnB0M2xWakM0ZTl3cWc1QVhtT1dXdUwzY0U3VENJOWc2ZzI2QzlabEZzOTF5MXdlQ0NxN3piMmxFRGJZbGc1ak5NR25Da3BRU0Ztc2lOY1BreTlyRlEzS0lqd2FSczQyLXMxU2VFakpXVjlPMHhVYVQySXBRSEtoVkNMMTJwYU5xLVphMjF3ZHlwTElqbTFFdjVnUDk?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-30T17:25:00+00:00",
-      "extracto": "Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption Investor's Business Daily"
-    },
-    {
-      "titulo": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHAxM3BibFJQcXdRTThreUROWVplVFpnQnVjRktrbHJROHZxLWs0a1JnejVVeW93RjVOb0dZX25JcXhVUWttUFNwQnVkenRQM3p6ZHN1ankwazRIWFI2SWdKZlNkQkRxSHJ5cEFsbXZMV28yZTZ5SmZVeWdWbHBpck5uM1BCbEVhQ0tUVWtVRnhTYm52ZmdJdXExOUF5dWtGUVg2NkUwaUZjTUFpd29XbF9IWVMxSlJZVFlLUmR6djJyN3hEMjI3NVZXYw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-29T13:19:00+00:00",
-      "extracto": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity The Guardian"
-    },
-    {
-      "titulo": "Hey, do you use Claude in a small business? We want to hear from you - SmartCompany",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUZ3b0Vva05haDQ4ZjBkUEJJUWRMdGlBTHNOaVEzVkpoY0kzeExCa3Zxd1J1TVVuWF9yc0FnVEhvLU03MS03M0ZlUGRsbm15SnF2NDVnWDc1eU5Qem1yU0RCSDM3dy1tRlFnM09JaFRUS0VQNHlMOXhQMHVLYW9IdXJBNUJZbV90dHlrU0d2Mkl4ZEk4N1FyZ25B?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-01T00:32:22+00:00",
-      "extracto": "Hey, do you use Claude in a small business? We want to hear from you SmartCompany"
-    },
-    {
-      "titulo": "The U.S. shut a chip loophole. Could China’s AI momentum stall? - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-29T23:03:44+00:00",
-      "extracto": "The U.S. shut a chip loophole. Could China’s AI momentum stall? CNBC"
-    },
-    {
-      "titulo": "Daily Search Forum Recap: November 30, 2026",
-      "link": "https://www.seroundtable.com/recap-11-30-2026-42642.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-30T15:00:00+00:00",
-      "extracto": "Here is a recap of what happened in the search forums today..."
-    },
-    {
-      "titulo": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027",
-      "link": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-30T13:51:00+00:00",
-      "extracto": "Google Search is going to transform into a \"personal knowledge agent\" according to internal documents from October from Liz Reid, Google's head of Search. Liz Reid reportedly \"shared a document with some employees mapping out how the company plans to evolve its most important product,\" according to Business Insider."
-    },
     {
       "titulo": "Reddit Continues To Decline In Google & Stock Price",
       "link": "https://www.seroundtable.com/reddit-continues-to-decline-42637.html",
@@ -14373,6 +14301,96 @@
       "categoria": "dxw",
       "fecha": "2026-12-17T15:44:22+00:00",
       "extracto": "team.blue buys majority stake in OtterlyAI to add AI-search visibility tools Superpower Daily"
+    },
+    {
+      "titulo": "AI Scientist Grills Claude AI Over Superintelligence And Extinction",
+      "link": "https://www.youtube.com/watch?v=4U1aaTW8rzE",
+      "fuente": "Decoded Genius Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:00:03+00:00",
+      "extracto": "Full conversation: https://youtu.be/QJu1oiOAlzw BECOME A SPONSOR: Email: will@decodedgenius.com Will read him nine ...",
+      "vistas": 1089480,
+      "miniatura": "https://i.ytimg.com/vi/4U1aaTW8rzE/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Through Rome 1960 🎯",
+      "link": "https://www.youtube.com/watch?v=Psxqnc9ii34",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T15:09:17+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Seedance 2.5 on @higgsfield.ai ...",
+      "vistas": 639121,
+      "miniatura": "https://i.ytimg.com/vi/Psxqnc9ii34/hqdefault.jpg"
+    },
+    {
+      "titulo": "Roman Yampolsky went one on one with Claude AI #shorts Credits by: Decoded Mindset",
+      "link": "https://www.youtube.com/watch?v=mtn7Ik6vRDc",
+      "fuente": "ImBlack  Power",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T02:00:21+00:00",
+      "extracto": "SUPPORT THE BLACK POWER MOVEMENT https://www.patreon.com/c/soulchattv Get Your Immigration Case Approved ...",
+      "vistas": 471302,
+      "miniatura": "https://i.ytimg.com/vi/mtn7Ik6vRDc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code: 10 trucos para programar mejor",
+      "link": "https://www.youtube.com/watch?v=b4vvqyKKX4w",
+      "fuente": "MoureDev by Brais Moure",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T09:00:19+00:00",
+      "extracto": "10 buenas prácticas de Claude Code para conseguir mejor código, gastar menos tokens y repetirte mucho menos.",
+      "vistas": 20810,
+      "miniatura": "https://i.ytimg.com/vi/b4vvqyKKX4w/hqdefault.jpg"
+    },
+    {
+      "titulo": "🔥 I Built a FULLY Voice-Acted AI Game From Scratch Using Dreamina MCP Claude!",
+      "link": "https://www.youtube.com/watch?v=OfZUcqRi-IM",
+      "fuente": "𝘉𝘭𝘰𝘤𝘬𝘝𝘦𝘳𝘴𝘦 𝘈𝘐",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T05:02:05+00:00",
+      "extracto": "Try SeedAudio 1.5 On Dreamina AI: ...",
+      "vistas": 4777,
+      "miniatura": "https://i.ytimg.com/vi/OfZUcqRi-IM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Plug Claude Into Your Facebook Ads (Meta s Official Connector)",
+      "link": "https://www.youtube.com/watch?v=X35LTIhYBPg",
+      "fuente": "John Simon",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T07:14:04+00:00",
+      "extracto": "You can now plug Claude straight into your Facebook and Instagram ads, and Meta built the plug themselves. Talk to your ad ...",
+      "vistas": 2146,
+      "miniatura": "https://i.ytimg.com/vi/X35LTIhYBPg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Davinci resolve MCP | claude chatgpt free MCP server | free davinci resolve MCP | viral claude MCP",
+      "link": "https://www.youtube.com/watch?v=WpbW4CMoybE",
+      "fuente": "TechnoMean",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T14:12:15+00:00",
+      "extracto": "",
+      "vistas": 1113,
+      "miniatura": "https://i.ytimg.com/vi/WpbW4CMoybE/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Paid Claude $100 to Make Custom Skins...",
+      "link": "https://www.youtube.com/watch?v=lp-PWi6KNX8",
+      "fuente": "Premfn",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T21:44:39+00:00",
+      "extracto": "I Paid Claude $100 to Make Custom Skins... music rights: \"Getting It Done\" Kevin MacLeod (incompetech.com) Licensed under ...",
+      "vistas": 384536,
+      "miniatura": "https://i.ytimg.com/vi/lp-PWi6KNX8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Projects Are INSANE When You Set Them Up Right",
+      "link": "https://www.youtube.com/watch?v=iLyIkPecgXs",
+      "fuente": "Brooke Wright - AI Strategist + Educator",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T21:00:03+00:00",
+      "extracto": "Join my community here: https://www.skool.com/wright-mode-membership/about Claude just completely rebuilt Projects. If you've ...",
+      "vistas": 340518,
+      "miniatura": "https://i.ytimg.com/vi/iLyIkPecgXs/hqdefault.jpg"
     }
   ]
 }
