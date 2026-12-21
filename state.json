@@ -1,31 +1,5 @@
 {
   "vistos": [
-    "02a66cf2f9a8705f",
-    "5652edbc90c47b29",
-    "954e0d681ddd7570",
-    "cc1f9018dde7f1ad",
-    "37e2b0d2c2bfc499",
-    "7269235ed2cd95bd",
-    "717626b76ea030ce",
-    "294380d1fa5d8b93",
-    "dbb2285f26a4166a",
-    "c794660dc50f3523",
-    "853b24ff0d6ecd3f",
-    "9a2add85dd26cede",
-    "8f587655be060217",
-    "52d3da25a9b0b71d",
-    "e47decd9ca71a60e",
-    "dfa8ff9af1cdbc91",
-    "8832a5aba553fd74",
-    "2979e5447e3f04f2",
-    "1a4338e3b1aa3375",
-    "dc8935e9622e4d5d",
-    "c0bf6bcd51ad61a7",
-    "d7e181771d9c5f28",
-    "d4d1e6cfc7831842",
-    "4cb1e6d586b69bd6",
-    "a55ed2529d5ed6ae",
-    "7cf6701b5e39cf39",
     "b5e5136e384b3135",
     "2dcdf8b57c3653e1",
     "91de9f7131575fbd",
@@ -1999,217 +1973,35 @@
     "cf641b3869857f20",
     "22f830be61ee6203",
     "ba1b63d8b70fbf72",
-    "e0090c2140817376"
+    "e0090c2140817376",
+    "1564ad73b8450e47",
+    "21cf4037faa500fd",
+    "fd2d9c61cf8ba395",
+    "9203dd2c16da1743",
+    "8a0a5de5dcd7c64a",
+    "5ef5a73d64f18259",
+    "41abd6c0fc6c99e3",
+    "634b4a78a0353946",
+    "0a77ec4d79c69e24",
+    "4bac9b287bb8d118",
+    "60be556a71de8674",
+    "7f01f26735c510b9",
+    "4528c011c3d1adfb",
+    "c6be34da003da5b5",
+    "281ba3076e6dfbc1",
+    "a5295e71c26f7a0b",
+    "93b56b70254c929b",
+    "63117305649dabef",
+    "f5ad6a944e575082",
+    "f56c9f946fe39c40",
+    "0ce2a618101d6131",
+    "bf61241560040932",
+    "711b8a37ee71edd8",
+    "2793aa2bcef46c90",
+    "7fc23fb2df77826c",
+    "804385434fc18e25"
   ],
   "archivo": [
-    {
-      "titulo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-03T05:01:31+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-02T15:59:23+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-02T15:06:47+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Voice Code Bench joins the Open ASR Leaderboard",
-      "link": "https://huggingface.co/blog/voice-code-bench",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-02T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Rethinking governance for AI at scale",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "fuente": "MIT Technology Review — AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T14:00:00+00:00",
-      "extracto": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint"
-    },
-    {
-      "titulo": "Building for two complementary modes of AI work",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "fuente": "MIT Technology Review — AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T14:00:00+00:00",
-      "extracto": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,"
-    },
-    {
-      "titulo": "Dew’s new web browser is an Arc alternative with AI agents",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T15:17:42+00:00",
-      "extracto": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-    },
-    {
-      "titulo": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T14:20:33+00:00",
-      "extracto": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-    },
-    {
-      "titulo": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T02:10:36+00:00",
-      "extracto": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
-    },
-    {
-      "titulo": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T20:46:53+00:00",
-      "extracto": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-    },
-    {
-      "titulo": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T19:29:16+00:00",
-      "extracto": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-    },
-    {
-      "titulo": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T17:02:00+00:00",
-      "extracto": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
-    },
-    {
-      "titulo": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T16:55:23+00:00",
-      "extracto": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
-    },
-    {
-      "titulo": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T16:00:00+00:00",
-      "extracto": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
-    },
-    {
-      "titulo": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T14:35:00+00:00",
-      "extracto": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
-    },
-    {
-      "titulo": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T14:00:00+00:00",
-      "extracto": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-    },
-    {
-      "titulo": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T13:01:50+00:00",
-      "extracto": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
-    },
-    {
-      "titulo": "Motional goes driverless in Las Vegas",
-      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T13:00:00+00:00",
-      "extracto": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
-    },
-    {
-      "titulo": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T13:00:00+00:00",
-      "extracto": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
-    },
-    {
-      "titulo": "The head of Zocdoc is preparing for a world without websites",
-      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T15:00:00+00:00",
-      "extracto": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a [ ]"
-    },
-    {
-      "titulo": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-03T10:28:30+00:00",
-      "extracto": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [ ]"
-    },
-    {
-      "titulo": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T19:01:43+00:00",
-      "extracto": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [ ]"
-    },
-    {
-      "titulo": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T16:00:00+00:00",
-      "extracto": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [ ]"
-    },
-    {
-      "titulo": "OpenAI just dropped the cost of Dots by $80 a month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T14:30:00+00:00",
-      "extracto": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [ ]"
-    },
-    {
-      "titulo": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T12:27:57+00:00",
-      "extracto": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [ ]"
-    },
-    {
-      "titulo": "Will Congress hunt Jensen Huang for sport?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-12-02T12:00:00+00:00",
-      "extracto": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [ ]"
-    },
     {
       "titulo": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
@@ -14335,6 +14127,266 @@
       "categoria": "dxw",
       "fecha": "2026-12-21T17:27:17+00:00",
       "extracto": "7SEA Marketing Reports 100% Growth in AI Citations, Details AI SEO Results Cincinnati Enquirer"
+    },
+    {
+      "titulo": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt",
+      "link": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T12:38:47+00:00",
+      "extracto": "A researcher faked the end of the world, then woke up 5 AI models (Gemini, ChatGPT, Claude, DeepSeek and MiniMax) and only ...",
+      "vistas": 4275604,
+      "miniatura": "https://i.ytimg.com/vi/s-eBsbzHglg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai #gemini #deepseek #claude #chatgpt",
+      "link": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+      "fuente": "Anubhav Pareek",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T12:30:02+00:00",
+      "extracto": "What happens when AI believes the entire human race has disappeared? In a fascinating experiment, researchers tested five AI ...",
+      "vistas": 1109099,
+      "miniatura": "https://i.ytimg.com/vi/X6yOMQqyxbE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude asked for a $40 radio, just to hear the ferries",
+      "link": "https://www.youtube.com/watch?v=TowezQ_vYDQ",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T01:00:00+00:00",
+      "extracto": "Every six hours, the Claude on a developer's home computer gets free time with no task. It used it to decode a picture the space ...",
+      "vistas": 980927,
+      "miniatura": "https://i.ytimg.com/vi/TowezQ_vYDQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "He had a crazy come up… #ai #claude #ecom #landingsitepartner",
+      "link": "https://www.youtube.com/watch?v=-UWdGJ2PJ2E",
+      "fuente": "Landingsite",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T16:51:41+00:00",
+      "extracto": "He had a crazy come up… #ai #claude #ecom #landingsitepartner.",
+      "vistas": 611666,
+      "miniatura": "https://i.ytimg.com/vi/-UWdGJ2PJ2E/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Is Too Smart 😨💵 #usa",
+      "link": "https://www.youtube.com/watch?v=MDSjs9492qE",
+      "fuente": "cenotshi",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T18:35:01+00:00",
+      "extracto": "",
+      "vistas": 1043722,
+      "miniatura": "https://i.ytimg.com/vi/MDSjs9492qE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Why Top AI Engineers Dropped Everything to Watch xQc Vibe Code",
+      "link": "https://www.youtube.com/watch?v=7_qAsnNL1ig",
+      "fuente": "Luke Skyward",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T17:07:09+00:00",
+      "extracto": "A Twitch streamer who didn't even know what Git was just outperformed half of tech Twitter at building with AI agents, pulling ...",
+      "vistas": 771842,
+      "miniatura": "https://i.ytimg.com/vi/7_qAsnNL1ig/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic now has its own coding language, called Rattle",
+      "link": "https://www.youtube.com/watch?v=zCQHIT2mbyk",
+      "fuente": "Connor Davis | AI News",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T15:22:37+00:00",
+      "extracto": "Anthropic, the company behind Claude, just released its own programming language called Rattle. In one independent test, Rust ...",
+      "vistas": 646704,
+      "miniatura": "https://i.ytimg.com/vi/zCQHIT2mbyk/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc s Most UNHINGED Vibe Coding Moments",
+      "link": "https://www.youtube.com/watch?v=cDvkGrQkSs4",
+      "fuente": "xQc",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T14:00:36+00:00",
+      "extracto": "Subscribe to my other Youtube channels for even more content! xQc Reacts: https://bit.ly/3FJk2Il xQc Gaming: ...",
+      "vistas": 886676,
+      "miniatura": "https://i.ytimg.com/vi/cDvkGrQkSs4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic, Claude, Claude Code, AI Agents the Future of Programming | Lex Fridman Podcast #507",
+      "link": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "fuente": "Lex Fridman",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T21:24:17+00:00",
+      "extracto": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.",
+      "vistas": 721251,
+      "miniatura": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Just Shipped 8 MASSIVE Claude Features (Master them in 11 mins)",
+      "link": "https://www.youtube.com/watch?v=QQBEzI00z1U",
+      "fuente": "Jay E | RoboNuggets",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T22:41:15+00:00",
+      "extracto": "Get the Claude Updates PDF guide for free ...",
+      "vistas": 402316,
+      "miniatura": "https://i.ytimg.com/vi/QQBEzI00z1U/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude fixed my Wi-Fi in 2 minutes (30 → 86 Mbps) #shorts",
+      "link": "https://www.youtube.com/watch?v=KNVkI9idyFs",
+      "fuente": "Yashashvi Bhadauria",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T11:29:33+00:00",
+      "extracto": "The hidden prompt I gave Claude is in the pinned comment I was paying for 100 Mbps and getting just 30. Router restart, new ...",
+      "vistas": 308148,
+      "miniatura": "https://i.ytimg.com/vi/KNVkI9idyFs/hqdefault.jpg"
+    },
+    {
+      "titulo": "The New Era of Home Assistant | Claude Code + AI",
+      "link": "https://www.youtube.com/watch?v=LQX_jlc-IbA",
+      "fuente": "Teach Me Smart Life",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T14:45:10+00:00",
+      "extracto": "In this video I show how I run Home Assistant with Claude Code: custom dashboards, a tablet voice assistant, my own iPhone app ...",
+      "vistas": 318799,
+      "miniatura": "https://i.ytimg.com/vi/LQX_jlc-IbA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)",
+      "link": "https://www.youtube.com/watch?v=rhnN-UX8SOc",
+      "fuente": "Chase AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T01:31:35+00:00",
+      "extracto": "Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chaseai.io/community Get 1:1 help: ...",
+      "vistas": 243869,
+      "miniatura": "https://i.ytimg.com/vi/rhnN-UX8SOc/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Built My Own Higgsfield with Claude Code (Open Source)",
+      "link": "https://www.youtube.com/watch?v=GOfzciFuyzE",
+      "fuente": "Code With Antonio",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T14:55:24+00:00",
+      "extracto": "Higgsfield uses AI models like Seedance, Kling and Veo, all of which we can access ourselves. In this video, you will learn how to ...",
+      "vistas": 37977,
+      "miniatura": "https://i.ytimg.com/vi/GOfzciFuyzE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code × 確定申告準備合宿 1コマ目：会計ソフトとAIをつないで始める「確定申告の準備」（12月19日9時00分〜10時50分）【授業で使用する資料は概要欄にあります⇩⇩】",
+      "link": "https://www.youtube.com/watch?v=CWn47uVv1sw",
+      "fuente": "【リベ大】リベシティチャンネル",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T13:57:50+00:00",
+      "extracto": "講義で使用している資料はこちらです⇩ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ ▽スライド ...",
+      "vistas": 9842,
+      "miniatura": "https://i.ytimg.com/vi/CWn47uVv1sw/hqdefault.jpg"
+    },
+    {
+      "titulo": "comment CLAUDE for the link 🔗 #composio #aitools #remotework #productivitytips #claudotai",
+      "link": "https://www.youtube.com/watch?v=dKxCFB4FZJE",
+      "fuente": "Aalex",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T22:04:26+00:00",
+      "extracto": "comment CLAUDE for the link #composio #aitools #remotework #productivitytips #claudotai.",
+      "vistas": 4179,
+      "miniatura": "https://i.ytimg.com/vi/dKxCFB4FZJE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Your Favorite AI Tools Meet Your Favorite Website Builder | Cornerstone MCP",
+      "link": "https://www.youtube.com/watch?v=XgTr18GALIs",
+      "fuente": "Themeco",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T16:05:51+00:00",
+      "extracto": "Cornerstone MCP brings AI apps like Claude Code, Codex, and Cursor directly into your website building workflow. Create pages ...",
+      "vistas": 7667,
+      "miniatura": "https://i.ytimg.com/vi/XgTr18GALIs/hqdefault.jpg"
+    },
+    {
+      "titulo": "First Step to learning AI for Power BI",
+      "link": "https://www.youtube.com/watch?v=ccaiXb0zk3Y",
+      "fuente": "Power BI Park",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T20:26:29+00:00",
+      "extracto": "Use an MCP server - Get it through the Power BI Authoring Plugin from Microsoft - It can search measures, the data, and the ...",
+      "vistas": 1612,
+      "miniatura": "https://i.ytimg.com/vi/ccaiXb0zk3Y/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Built an AI Skin Analysis SaaS With Claude MCP YouCam API",
+      "link": "https://www.youtube.com/watch?v=CZRn6DB926o",
+      "fuente": "Astro K Joseph",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T11:30:21+00:00",
+      "extracto": "I built an AI-powered skin analysis SaaS application using Claude and the YouCam API, and the results are surprisingly ...",
+      "vistas": 1952,
+      "miniatura": "https://i.ytimg.com/vi/CZRn6DB926o/hqdefault.jpg"
+    },
+    {
+      "titulo": "Le pedí a Claude que me arreglara una automatización de GoHighLevel y lo hizo solo",
+      "link": "https://www.youtube.com/watch?v=vgmlRb2DIjs",
+      "fuente": "Chema Aznar",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T11:45:36+00:00",
+      "extracto": "Por fin: HighLevel ha abierto la API de workflows. Hasta ahora Claude podía tocar contactos, calendarios y conversaciones, pero ...",
+      "vistas": 1208,
+      "miniatura": "https://i.ytimg.com/vi/vgmlRb2DIjs/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Through Venice 🎯",
+      "link": "https://www.youtube.com/watch?v=du-8s5Cn4u8",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T14:20:54+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Seedance 2.5 on @higgsfield.ai ...",
+      "vistas": 419772,
+      "miniatura": "https://i.ytimg.com/vi/du-8s5Cn4u8/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Tested ChatGPT s Skydive. What You Need to Know.",
+      "link": "https://www.youtube.com/watch?v=eDxivJuAP6k",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T15:57:46+00:00",
+      "extracto": "FREE First Client SOP: ...",
+      "vistas": 306326,
+      "miniatura": "https://i.ytimg.com/vi/eDxivJuAP6k/hqdefault.jpg"
+    },
+    {
+      "titulo": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥",
+      "link": "https://www.youtube.com/watch?v=zKg110g9D1w",
+      "fuente": "Nitesh Nayak",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T13:35:07+00:00",
+      "extracto": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) Want to create long AI videos, 2D animated stories or 3D ...",
+      "vistas": 153595,
+      "miniatura": "https://i.ytimg.com/vi/zKg110g9D1w/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude just killed YouTube",
+      "link": "https://www.youtube.com/watch?v=_AxnR30tS4Y",
+      "fuente": "Maverick Maltin | ChatGPT, Claude, & AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T01:55:02+00:00",
+      "extracto": "Claude just killed YouTube. You can now connect Claude to your YouTube channel and it plans and writes your entire channel for ...",
+      "vistas": 172250,
+      "miniatura": "https://i.ytimg.com/vi/_AxnR30tS4Y/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s Engineers Quit Building AI Agents. Do This Instead",
+      "link": "https://www.youtube.com/watch?v=Zrpo131UXjo",
+      "fuente": "Thomas Smith",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T09:12:23+00:00",
+      "extracto": "One agent, with a playbook for every job: 1. Interview: let Claude or ChatGPT quiz you until it can take over the task 2. Playbook: ...",
+      "vistas": 303834,
+      "miniatura": "https://i.ytimg.com/vi/Zrpo131UXjo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Here’s a FREE alternative to Claude Code!",
+      "link": "https://www.youtube.com/watch?v=G114KtYuZ_Q",
+      "fuente": "Aevy TV",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T15:47:45+00:00",
+      "extracto": "Follow us on Instagram here: https://www.instagram.com/aevytvdaily/ https://www.instagram.com/aevyvideoschool/ ...",
+      "vistas": 169997,
+      "miniatura": "https://i.ytimg.com/vi/G114KtYuZ_Q/hqdefault.jpg"
     }
   ]
 }
