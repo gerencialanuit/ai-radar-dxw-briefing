@@ -1,15 +1,5 @@
 {
   "vistos": [
-    "bf35b9b9ef7e63ed",
-    "0f88d8b65d7bdbef",
-    "8ac922816ad80ae3",
-    "cfd7d63f9a3c8a37",
-    "f00fbcc824d84abe",
-    "07299bb6d814b188",
-    "7bc74f34705eb400",
-    "3d2e53ac23a7e778",
-    "67c61c9f1f530442",
-    "9a8972814d6356b5",
     "802a5907c701fcb9",
     "806467bd145eca77",
     "1f4ebf64ddb89aaf",
@@ -1999,89 +1989,19 @@
     "8ecb2686c4b26b76",
     "3e07a7151082f809",
     "5a81bd27a8089e63",
-    "fd944e42aa0c462f"
+    "fd944e42aa0c462f",
+    "cc2a6c4705cc6f77",
+    "6fbef76e97438983",
+    "23c66293392385e3",
+    "1ddc8bf84e6c7791",
+    "592122e9da276eff",
+    "0cf3e04808d33432",
+    "6cd5edcdb71e3db9",
+    "3827a00afab9156a",
+    "92dd2ad691c28aa8",
+    "81b458bbe8454041"
   ],
   "archivo": [
-    {
-      "titulo": "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
-      "link": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T12:51:00+00:00",
-      "extracto": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.\""
-    },
-    {
-      "titulo": "Google Merchant Center Can Generate Your Shipping Policy Using AI",
-      "link": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T12:41:00+00:00",
-      "extracto": "Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping policy by asking you a few questions, and it already understands your website and your products."
-    },
-    {
-      "titulo": "Microsoft To Fix Bing AI Mode Ad Targeting Issues",
-      "link": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T12:31:00+00:00",
-      "extracto": "Aishwarya Nagarajan Hayenga, the PM Director at Microsoft AI, confirmed Microsoft Advertising is working to improve the ad targeting it shows in Bing AI Mode. The other day, I showed an example of me asking AI Mode in Bing about SEO tips, and then I asked a follow-up question to show me some tools that can help me. Microsoft showed me construction tools and not SEO tools."
-    },
-    {
-      "titulo": "Bing Tests Expanding Local Pack Maps",
-      "link": "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T12:21:00+00:00",
-      "extracto": "Microsoft is testing expanding the local pack map in Bing search when you click on the expanding arrows. Bing normally takes you into the Bing Maps interface when you click on that icon, but here, Bing is testing dynamically expanding the map interface directly within Bing Search."
-    },
-    {
-      "titulo": "Google AI Mode Thumbs Up Emoji Reactions On Queries",
-      "link": "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T12:11:00+00:00",
-      "extracto": "Google is testing adding a thumbs-up reaction to your questions on queries within AI Mode. I believe other AI chatbots do this, like Muse from Meta/Facebook. I don't see this from Google on all queries on AI Mode but some are."
-    },
-    {
-      "titulo": "Posts On Google Search Central Live 2026 Event",
-      "link": "https://www.seroundtable.com/google-search-central-live-2026-42683.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T11:12:00+00:00",
-      "extracto": "I was not able to make the Google Search Central Live 2026 event in person but there are plenty of SEOs and marketers there who are sharing content from the event. The event is currently underway, it is one day event, today, December 4th, and here are some of the posts I found from the event. I will continue to add posts that I find to this story."
-    },
-    {
-      "titulo": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
-      "link": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T02:13:00+00:00",
-      "extracto": "Google updated the aggregator feature and supplier feature help documentation to state that these features can also in the AI Mode and AI Overviews results within Google Search. This follows Google's update to the ecosystem carousel documentation earlier today, which added AI Mode support."
-    },
-    {
-      "titulo": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
-      "link": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-04T02:02:00+00:00",
-      "extracto": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini 4 Neon, for Google AI Pro & Ultra subscribers. Google announced Gemini 4 Neon a couple of weeks ago and it is now finally in Google AI Mode."
-    },
-    {
-      "titulo": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
-      "link": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-03T18:45:00+00:00",
-      "extracto": "I am hearing rumors of really big changes coming to the Google Shopping carousel within most of the European regions where instead of competing for individual ad positions within a Google Shopping Ads carousel, Comparison Shopping Services (CSSs) will now compete to display their own version of the entire Google Shopping Ads carousel."
-    },
-    {
-      "titulo": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
-      "link": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-03T17:57:00+00:00",
-      "extracto": "If you lost followers on your publisher or creators Google Search Profile, you are not alone. This is due to the new Favorites feature that is combining the preferred sources and follow feature and the data is still migrating. Rajan Patel from Google said on X, \"We're migrating things over carefully, but I recognize this in between state isn't ideal.\""
-    },
     {
       "titulo": "Daily Search Forum Recap: December 3, 2026",
       "link": "https://www.seroundtable.com/recap-12-03-2026-42674.html",
@@ -14381,6 +14301,106 @@
       "categoria": "dxw",
       "fecha": "2026-12-23T15:52:00+00:00",
       "extracto": "Amplified360 Highlights the Growing Importance of AI Search Visibility for Small Businesses Heading Into 2027 EIN Presswire"
+    },
+    {
+      "titulo": "EL GATO MONTOU UMA EMPRESA SÓ DE IA 😂 #elgato #claude #ia #flowpodcast",
+      "link": "https://www.youtube.com/watch?v=plUADIRWcIU",
+      "fuente": "Loren",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T15:30:03+00:00",
+      "extracto": "No Flow, o El Gato mostrou como pede um projeto pra IA: um agente procura ferramenta no GitHub, outro é o juiz, tem um só pra ...",
+      "vistas": 1094771,
+      "miniatura": "https://i.ytimg.com/vi/plUADIRWcIU/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Is About to Go Insane (6 HUGE Predictions for 2027)",
+      "link": "https://www.youtube.com/watch?v=Uw8L2R6Mrbo",
+      "fuente": "Riley Brown",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T23:33:12+00:00",
+      "extracto": "I think someone who's never written a line of code will build a game better than Call of Duty in 2027. And over a million people will ...",
+      "vistas": 446845,
+      "miniatura": "https://i.ytimg.com/vi/Uw8L2R6Mrbo/hqdefault.jpg"
+    },
+    {
+      "titulo": "100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fridman",
+      "link": "https://www.youtube.com/watch?v=8dHMivj4wmA",
+      "fuente": "Lex Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T13:00:12+00:00",
+      "extracto": "Lex Fridman Podcast full episode: https://youtube.com/watch?v=Ghu6Od2nCuA Thank you for listening ❤ Check out our ...",
+      "vistas": 472785,
+      "miniatura": "https://i.ytimg.com/vi/8dHMivj4wmA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Opus 5.6 vs Sonnet 5.6: One Now Costs You More",
+      "link": "https://www.youtube.com/watch?v=E2Kf84syiLw",
+      "fuente": "DIY Smart Code",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T21:45:59+00:00",
+      "extracto": "Claude Opus 5.6 and Claude Sonnet 5.6 cost the same per token as Opus 5.5 and Sonnet 5.5. On one coding test, though, one of ...",
+      "vistas": 393929,
+      "miniatura": "https://i.ytimg.com/vi/E2Kf84syiLw/hqdefault.jpg"
+    },
+    {
+      "titulo": "comment MCP and I will send you the Link 🔗 and prompt@picsart #picsartmcp #picsartpartner #getrich",
+      "link": "https://www.youtube.com/watch?v=z3fbpdb3PXI",
+      "fuente": "FinanceWith_Yashu",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T13:55:03+00:00",
+      "extracto": "",
+      "vistas": 20535,
+      "miniatura": "https://i.ytimg.com/vi/z3fbpdb3PXI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Make Claude design like Apple #claudecode",
+      "link": "https://www.youtube.com/watch?v=xtbP6F52TI8",
+      "fuente": "Owen Meridian",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T16:27:23+00:00",
+      "extracto": "What if Claude could make anything you build look like Apple designed it? There's a free collection on GitHub called ...",
+      "vistas": 242782,
+      "miniatura": "https://i.ytimg.com/vi/xtbP6F52TI8/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went",
+      "link": "https://www.youtube.com/watch?v=tpUb4WSC968",
+      "fuente": "The Wall Street Journal",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T00:00:09+00:00",
+      "extracto": "WSJ's Gunjan Banerji describes her experience allowing a roster of AI agents with varying risk profiles to try to beat the market.",
+      "vistas": 233312,
+      "miniatura": "https://i.ytimg.com/vi/tpUb4WSC968/hqdefault.jpg"
+    },
+    {
+      "titulo": "OpenAl GPT-Ada just took us closer to the singularity🤯 #openai #chatgpt #ai #linux #claude",
+      "link": "https://www.youtube.com/watch?v=uMRolofMPEs",
+      "fuente": "Spawnlaunch",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T23:04:34+00:00",
+      "extracto": "",
+      "vistas": 782738,
+      "miniatura": "https://i.ytimg.com/vi/uMRolofMPEs/hqdefault.jpg"
+    },
+    {
+      "titulo": "HANUMAN JI FTW🔥",
+      "link": "https://www.youtube.com/watch?v=6ANQjUBOvW4",
+      "fuente": "SehajFX",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T13:41:36+00:00",
+      "extracto": "FOLLOW ME ON INSTAGRAM: https://www.instagram.com/sehajfx Like the video, share it with your friends, and subscribe for ...",
+      "vistas": 580522,
+      "miniatura": "https://i.ytimg.com/vi/6ANQjUBOvW4/hqdefault.jpg"
+    },
+    {
+      "titulo": "3 Steps to Make AI Animations in 2027 (Full Breakdown)",
+      "link": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+      "fuente": "kaye.creatives",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T16:11:50+00:00",
+      "extracto": "Can I make a real AI anime in under 2 hours without burning all my credits? TRY ANIME STUDIO: https://higgsfield.ai/ab/rdpjmg ...",
+      "vistas": 335456,
+      "miniatura": "https://i.ytimg.com/vi/q8aNJMBPh_I/hqdefault.jpg"
     }
   ]
 }
