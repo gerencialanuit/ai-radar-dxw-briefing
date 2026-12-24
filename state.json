@@ -1,17 +1,5 @@
 {
   "vistos": [
-    "996aa9c8e3e862ea",
-    "249edd342f96f576",
-    "0e61e154a8c38ccc",
-    "39cc97e261d1ba46",
-    "567d2c83df20a534",
-    "4407951cf227cd83",
-    "6beea8712156a3d5",
-    "2539737451c2a10a",
-    "03ca256a4adf4087",
-    "00e8920eed20fc3b",
-    "652211f5c064d475",
-    "094c331a98fae894",
     "58e4191fcfe4b88c",
     "471508c04c304cbd",
     "884ebf3c3978ea46",
@@ -1999,105 +1987,21 @@
     "8b62fd88ca25c20b",
     "bc8def271b5c7107",
     "b35757a1992b727f",
-    "841d94391d7a3359"
+    "841d94391d7a3359",
+    "8dec583d4a8d97db",
+    "c12ef7b128b7cd6c",
+    "75fecb1cec9b3af6",
+    "090e69fc496c227b",
+    "4bfc80029243ef18",
+    "ea55d49dc57d017f",
+    "6b0e3ddd2fe53c07",
+    "2c5fd4fb44e4de53",
+    "7d6b1f6e111f3a1e",
+    "1c3c16816bba297f",
+    "6142cea3b464560e",
+    "fbe2c3394d370af9"
   ],
   "archivo": [
-    {
-      "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-07T18:00:00+00:00",
-      "extracto": "Abstract intersecting boxes"
-    },
-    {
-      "titulo": "Harness Adapters for All, Now!",
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-07T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "fuente": "MIT Technology Review — AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T18:28:21+00:00",
-      "extracto": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone"
-    },
-    {
-      "titulo": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "fuente": "MIT Technology Review — AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T11:21:08+00:00",
-      "extracto": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that"
-    },
-    {
-      "titulo": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T23:21:34+00:00",
-      "extracto": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
-    },
-    {
-      "titulo": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T21:23:35+00:00",
-      "extracto": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
-    },
-    {
-      "titulo": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T20:00:00+00:00",
-      "extracto": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
-    },
-    {
-      "titulo": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T15:47:33+00:00",
-      "extracto": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
-    },
-    {
-      "titulo": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T14:09:15+00:00",
-      "extracto": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
-    },
-    {
-      "titulo": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T14:00:00+00:00",
-      "extracto": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
-    },
-    {
-      "titulo": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-07T13:00:00+00:00",
-      "extracto": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
-    },
-    {
-      "titulo": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-12-06T21:42:49+00:00",
-      "extracto": "Anything is recommending that its app-building customers migrate to rival Replit."
-    },
     {
       "titulo": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
@@ -14373,6 +14277,126 @@
       "categoria": "dxw",
       "fecha": "2026-12-24T06:54:12+00:00",
       "extracto": "How UK Small Businesses Can Check AI Search Visibility: 12 Checks for Copilot, ChatGPT and Local Listings Windows Forum"
+    },
+    {
+      "titulo": "Did Anthropic just kill Rust?",
+      "link": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+      "fuente": "Fireship",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T20:12:46+00:00",
+      "extracto": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: ...",
+      "vistas": 1883142,
+      "miniatura": "https://i.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg"
+    },
+    {
+      "titulo": "An AI made up a language so its graders couldn t read its thoughts",
+      "link": "https://www.youtube.com/watch?v=qDUYy3EJ2Gg",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T01:00:02+00:00",
+      "extracto": "An unreleased AI, taking a test that was secretly a trap, figured the people grading it could read its scrap paper. So it switched to a ...",
+      "vistas": 724144,
+      "miniatura": "https://i.ytimg.com/vi/qDUYy3EJ2Gg/hqdefault.jpg"
+    },
+    {
+      "titulo": "¿Por qué fracasó el juego de Alva Majo?",
+      "link": "https://www.youtube.com/watch?v=vRiEKNz-gQw",
+      "fuente": "PalomaDev",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T18:00:30+00:00",
+      "extracto": "Alva Majo quería vender 100.000 copias de Golden Trivia Show y se calcula que no lleva ni el 5 %. El tweet de Claude Code ...",
+      "vistas": 340954,
+      "miniatura": "https://i.ytimg.com/vi/vRiEKNz-gQw/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to connect Claude to AutoCAD (AutoCAD MCP Tutorial)",
+      "link": "https://www.youtube.com/watch?v=EjmTR_C1lwU",
+      "fuente": "Simulation Corner",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T11:00:21+00:00",
+      "extracto": "In this AutoCAD MCP tutorial, learn how to connect Claude to AutoCAD using Model Context Protocol (MCP) and Claude Desktop ...",
+      "vistas": 6402,
+      "miniatura": "https://i.ytimg.com/vi/EjmTR_C1lwU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Can Edit Your Video in DaVinci Resolve and Premiere Pro (Full Setup, MCP)",
+      "link": "https://www.youtube.com/watch?v=-X-O9cfuxzI",
+      "fuente": "Tech with Nabin",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T02:25:41+00:00",
+      "extracto": "Claude Can Edit Your Video in DaVinci Resolve and Premiere Pro (Full Setup, MCP) Claude can edit videos inside DaVinci ...",
+      "vistas": 4546,
+      "miniatura": "https://i.ytimg.com/vi/-X-O9cfuxzI/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Tested AI in Rhino 9 - Here s How to Use It",
+      "link": "https://www.youtube.com/watch?v=meM0lnqlI5c",
+      "fuente": "Urban Decoders",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T13:00:05+00:00",
+      "extracto": "Use Rhino MCP with Grasshopper to automate parametric design workflows. Learn how to edit definitions using natural language ...",
+      "vistas": 3973,
+      "miniatura": "https://i.ytimg.com/vi/meM0lnqlI5c/hqdefault.jpg"
+    },
+    {
+      "titulo": "Revit, Twinmotion 2027.1 Claude AI: Complete MCP Workflow",
+      "link": "https://www.youtube.com/watch?v=EZtSFsK9ozE",
+      "fuente": "Projectnim",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T02:27:40+00:00",
+      "extracto": "In this tutorial, we'll show you how to connect Revit to Twinmotion 2027.1 using Direct Link, and how to connect Claude Desktop ...",
+      "vistas": 2153,
+      "miniatura": "https://i.ytimg.com/vi/EZtSFsK9ozE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+      "link": "https://www.youtube.com/watch?v=0RiE31ixq7A",
+      "fuente": "Brock Mesarich | AI for Non Techies",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T20:49:38+00:00",
+      "extracto": "Try Opus 5.6 with Higgsfield MCP: https://higgsfield.ai/ab/mloaof Claude Opus 5.6: ...",
+      "vistas": 700793,
+      "miniatura": "https://i.ytimg.com/vi/0RiE31ixq7A/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Is Trying To Gatekeep AI",
+      "link": "https://www.youtube.com/watch?v=JIrMwa5ECgU",
+      "fuente": "DeFranco News Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T17:56:45+00:00",
+      "extracto": "Developer's looking to use Claude's new Opus model won't be able to train their own LLM's on it following Anthropic's latest ...",
+      "vistas": 297571,
+      "miniatura": "https://i.ytimg.com/vi/JIrMwa5ECgU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude just launched 3D Builds!",
+      "link": "https://www.youtube.com/watch?v=iGMdqJ69whc",
+      "fuente": "Roberto Nickson",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T19:54:58+00:00",
+      "extracto": "Anthropic just launched Opus 5.6 and Sonnet 5.6 I've been an early tester and the thing that was most compelling to me was 3D ...",
+      "vistas": 301663,
+      "miniatura": "https://i.ytimg.com/vi/iGMdqJ69whc/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc MAKES Unreal Engine GAME With CLAUDE OPUS 🤯 #xqc #claude #vibecoding",
+      "link": "https://www.youtube.com/watch?v=7tpw08uznow",
+      "fuente": "starzy",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T04:17:14+00:00",
+      "extracto": "xQc MAKES Unreal Engine GAME With CLAUDE OPUS.",
+      "vistas": 438521,
+      "miniatura": "https://i.ytimg.com/vi/7tpw08uznow/hqdefault.jpg"
+    },
+    {
+      "titulo": "Gastou 40 mil em IA do Claude para criar um jogo sem programar",
+      "link": "https://www.youtube.com/watch?v=IKU_jJTYwdM",
+      "fuente": "Sev7n Games OFICIAL",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T16:00:24+00:00",
+      "extracto": "games #ia #inteligenciaartificial #streamer #shorts.",
+      "vistas": 371618,
+      "miniatura": "https://i.ytimg.com/vi/IKU_jJTYwdM/hqdefault.jpg"
     }
   ]
 }
