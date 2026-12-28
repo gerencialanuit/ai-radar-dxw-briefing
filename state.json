@@ -1,28 +1,5 @@
 {
   "vistos": [
-    "86b057b7f3d64619",
-    "c413fe7890a5dfbd",
-    "1e4751fdf273aa9b",
-    "ce12af4785717ca5",
-    "cbe388c8c5b168c9",
-    "c6848709c46d60b2",
-    "3bc2fd9357cc876e",
-    "39fdec8d3e6c9e94",
-    "b465ced4daaeada6",
-    "c2febc253095b854",
-    "9fad08eca17a9917",
-    "d115a69771c1605c",
-    "7fd5333f96474bf9",
-    "a57402c71fa2272f",
-    "dc9545e33cf5e69a",
-    "4c4c5bca6fc37ba7",
-    "23b73d85a510bd48",
-    "e777958547000af8",
-    "9fc85947bbf52eac",
-    "8cdbc5487aed59cc",
-    "dcb5765d1f857d61",
-    "42cd94dfd1490e67",
-    "94589e73447324de",
     "e245d9fbd16b4d6a",
     "6286357bce21fcaa",
     "0acc43e98ca28955",
@@ -1999,223 +1976,32 @@
     "f34570312a086113",
     "ed14968fd83f14e5",
     "eb37e60529fe444c",
-    "934704a6d1781dd7"
+    "934704a6d1781dd7",
+    "d7e7fe46ac44b168",
+    "46fddd4d13c789e6",
+    "0060e36177dd633c",
+    "18278a0b8347829a",
+    "b5579c3bd717bfa9",
+    "7e0a419b80798fb4",
+    "a9bcdc8a9bde0b57",
+    "ddb8485271e76bb7",
+    "6157df474aec2225",
+    "c0678ecc7048e1da",
+    "4d49b10987027881",
+    "df0fcfbe5998e131",
+    "4302018db3ae76a4",
+    "ed88043bf429bc24",
+    "7ebe33cc3f7ff421",
+    "d40f65e433b3e337",
+    "815c2367ed8a3f71",
+    "69c18e07565d424e",
+    "f4db8aadafaa9378",
+    "0eb4bcae9b8c57ac",
+    "7b5a026d090a607f",
+    "934766a9f0711e40",
+    "88bf897ef7c78bb0"
   ],
   "archivo": [
-    {
-      "titulo": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 OpenAI in Trouble?! AI NEWS",
-      "link": "https://www.youtube.com/watch?v=qDBTP5VFO9o",
-      "fuente": "WorldofAI",
-      "categoria": "youtube",
-      "fecha": "2026-12-02T09:01:59+00:00",
-      "extracto": "Stop losing leads: try HighLevel free for 14 days. It's the all-in-one AI platform that captures, follows up and closes leads for you, ...",
-      "vistas": 143371,
-      "miniatura": "https://i.ytimg.com/vi/qDBTP5VFO9o/hqdefault.jpg"
-    },
-    {
-      "titulo": "AI Agents Are Dead. Claude’s Engineers Are Building These Instead.",
-      "link": "https://www.youtube.com/watch?v=sb6b-3i54aM",
-      "fuente": "AI Edge",
-      "categoria": "youtube",
-      "fecha": "2026-12-02T16:48:15+00:00",
-      "extracto": "Join My NEW Free Skool Community and Claim the Always-On Agent Setup Guide: https://www.skool.com/milesdeutscher All ...",
-      "vistas": 139511,
-      "miniatura": "https://i.ytimg.com/vi/sb6b-3i54aM/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Code hat mir eine unzensierte KI gebaut (so geht s)",
-      "link": "https://www.youtube.com/watch?v=YHZ-ZGUPwrk",
-      "fuente": "Julian Ivanov | KI-Automatisierung",
-      "categoria": "youtube",
-      "fecha": "2026-12-02T16:48:46+00:00",
-      "extracto": "Eigenen Server bei Hostinger mieten (BLACK FRIDAY SALE): https://www.hostinger.com/julianvps (Code JULIANIVANOV für 10 ...",
-      "vistas": 138415,
-      "miniatura": "https://i.ytimg.com/vi/YHZ-ZGUPwrk/hqdefault.jpg"
-    },
-    {
-      "titulo": "클로드 MCP로 Gmail 연동의 한계, 구글 OAuth로 직접 연결하세요",
-      "link": "https://www.youtube.com/watch?v=-kcIH3dAByI",
-      "fuente": "레인 | AI 바이브코딩",
-      "categoria": "youtube",
-      "fecha": "2026-12-06T08:00:03+00:00",
-      "extracto": "클로드 데스크톱의 MCP 커넥터는 클로드 앱을 거쳐야 해서 외부 대시보드에선 실시간 반영이 어렵고 느려요. 구글 API를 OAuth ...",
-      "vistas": 1336,
-      "miniatura": "https://i.ytimg.com/vi/-kcIH3dAByI/hqdefault.jpg"
-    },
-    {
-      "titulo": "MCP Kya Hai? Claude Code Ko GitHub Database Se Jodo! ⚡ (Sirf 4 Steps) #shorts",
-      "link": "https://www.youtube.com/watch?v=ZvfVEk7HSAc",
-      "fuente": "AiCreatorLab",
-      "categoria": "youtube",
-      "fecha": "2026-12-01T10:30:14+00:00",
-      "extracto": "MCP Kya Hai? Claude Code Ko GitHub & Database Se Jodo! ⚡ (Sirf 4 Steps) MCP kya hai, Claude Code MCP tutorial, Model ...",
-      "vistas": 1066,
-      "miniatura": "https://i.ytimg.com/vi/ZvfVEk7HSAc/hqdefault.jpg"
-    },
-    {
-      "titulo": "Build n8n Workflows with Claude AI! New MCP Server",
-      "link": "https://www.youtube.com/watch?v=bviXUZXeRDw",
-      "fuente": "Abhijeet Kalamkar - Ai Learners India ",
-      "categoria": "youtube",
-      "fecha": "2026-12-05T07:45:40+00:00",
-      "extracto": "Connect Claude AI to n8n using the MCP Server to create, edit, and test workflows. Discover how AI can make building business ...",
-      "vistas": 758,
-      "miniatura": "https://i.ytimg.com/vi/bviXUZXeRDw/hqdefault.jpg"
-    },
-    {
-      "titulo": "I Connected Claude To My TradeZella Account… Here’s What I Found",
-      "link": "https://www.youtube.com/watch?v=XUgaL11hyZc",
-      "fuente": "Big Char Trades",
-      "categoria": "youtube",
-      "fecha": "2026-12-01T16:38:08+00:00",
-      "extracto": "In this video, I walk you through connecting Claude to TradeZella using its MCP integration and analyze my real trading journal so ...",
-      "vistas": 569,
-      "miniatura": "https://i.ytimg.com/vi/XUgaL11hyZc/hqdefault.jpg"
-    },
-    {
-      "titulo": "How To Connect Claude Code to Home Assistant - Step By Step",
-      "link": "https://www.youtube.com/watch?v=aXzdojmb7SY",
-      "fuente": "Mindly Nova",
-      "categoria": "youtube",
-      "fecha": "2026-12-01T07:10:54+00:00",
-      "extracto": "How to connect Claude Code to Home Assistant and manage your smart home more efficiently with AI. Learn how to integrate ...",
-      "vistas": 628,
-      "miniatura": "https://i.ytimg.com/vi/aXzdojmb7SY/hqdefault.jpg"
-    },
-    {
-      "titulo": "You can now have Claude Code find and download books for you from one of the world s biggest ebook",
-      "link": "https://www.youtube.com/watch?v=Sppzu-p4RkI",
-      "fuente": "morensaraev",
-      "categoria": "youtube",
-      "fecha": "2026-12-03T16:43:52+00:00",
-      "extracto": "Z-Library just got its own AI agent integration, so Claude Code can find and download books for you. Ask your agent for a book by ...",
-      "vistas": 446,
-      "miniatura": "https://i.ytimg.com/vi/Sppzu-p4RkI/hqdefault.jpg"
-    },
-    {
-      "titulo": "People Are Doing INSANE Things With Claude (16 Real Examples)",
-      "link": "https://www.youtube.com/watch?v=lFVg0PAgOPo",
-      "fuente": "Brock Mesarich | AI for Non Techies",
-      "categoria": "youtube",
-      "fecha": "2026-12-02T15:05:06+00:00",
-      "extracto": "Connect Higgsfield MCP: https://higgsfield.ai/s/tziuNp People are using Claude for things most of us would never even think to try, ...",
-      "vistas": 308289,
-      "miniatura": "https://i.ytimg.com/vi/lFVg0PAgOPo/hqdefault.jpg"
-    },
-    {
-      "titulo": "How Smart People Use AI in 2027 (9 Insane Use Cases)",
-      "link": "https://www.youtube.com/watch?v=bkPkPmwCaU0",
-      "fuente": "Riley Brown",
-      "categoria": "youtube",
-      "fecha": "2026-12-02T23:07:19+00:00",
-      "extracto": "Here are 9 ways I think smart people will use AI in 2027. I show how I use Claude Code to edit videos, how a 1994 Jeep got an AI ...",
-      "vistas": 250243,
-      "miniatura": "https://i.ytimg.com/vi/bkPkPmwCaU0/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude turns a floor plan into a 3D house 🏠 #claude #aitools #3d #architecture",
-      "link": "https://www.youtube.com/watch?v=xZB0vvSePMk",
-      "fuente": "Daniel Pham",
-      "categoria": "youtube",
-      "fecha": "2026-12-01T19:30:06+00:00",
-      "extracto": "",
-      "vistas": 270611,
-      "miniatura": "https://i.ytimg.com/vi/xZB0vvSePMk/hqdefault.jpg"
-    },
-    {
-      "titulo": "How AI is being used in medical research",
-      "link": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
-      "fuente": "Claude",
-      "categoria": "youtube",
-      "fecha": "2026-12-01T15:19:51+00:00",
-      "extracto": "At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes ...",
-      "vistas": 338621,
-      "miniatura": "https://i.ytimg.com/vi/WPWZ8tqrd3Y/hqdefault.jpg"
-    },
-    {
-      "titulo": "🤯 TRUCO CLAUDE PARA PASAR DE UN BOCETO A 3D #ia #Claude #modelado3D #inteligenciaartificial",
-      "link": "https://www.youtube.com/watch?v=APUAJ9m9SmA",
-      "fuente": "maxmaxdata",
-      "categoria": "youtube",
-      "fecha": "2026-12-01T08:43:21+00:00",
-      "extracto": "",
-      "vistas": 279928,
-      "miniatura": "https://i.ytimg.com/vi/APUAJ9m9SmA/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Just Killed Architects!",
-      "link": "https://www.youtube.com/watch?v=6UZppHKSv5s",
-      "fuente": "Abhijay Arora",
-      "categoria": "youtube",
-      "fecha": "2026-12-07T05:39:43+00:00",
-      "extracto": "Here's how I turned a floor plan into a 3D walkthrough with Claude 1️⃣ Build the 3D house Upload a photo of your floor plan ...",
-      "vistas": 199847,
-      "miniatura": "https://i.ytimg.com/vi/6UZppHKSv5s/hqdefault.jpg"
-    },
-    {
-      "titulo": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-08T18:00:00+00:00",
-      "extracto": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-08T08:00:00+00:00",
-      "extracto": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-      "titulo": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-08T05:00:00+00:00",
-      "extracto": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
-      "titulo": "Workload Authorization Grant: an open standard for secure agent access",
-      "link": "https://claude.com/resources/articles/workload-authorization-grant",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-12-08T00:00:00+00:00",
-      "extracto": "Workload Authorization Grant: an open standard for secure agent access"
-    },
-    {
-      "titulo": "Bringing QuickBooks Financial Platform into Claude",
-      "link": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-12-08T00:00:00+00:00",
-      "extracto": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved."
-    },
-    {
-      "titulo": "Claude Tag is now generally available in Slack",
-      "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-12-08T00:00:00+00:00",
-      "extracto": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team."
-    },
-    {
-      "titulo": "v2.1.340",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "fuente": "Claude Code — Releases",
-      "categoria": "releases",
-      "fecha": "2026-12-08T22:05:51+00:00",
-      "extracto": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript Gateway: Added managed.require_lo..."
-    },
-    {
-      "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-08T17:00:00+00:00",
-      "extracto": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
-    },
     {
       "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -14387,6 +14173,236 @@
       "categoria": "dxw",
       "fecha": "2026-12-28T20:34:31+00:00",
       "extracto": "AI Advisors – AI Visibility Platform, Brand Monitoring & Answer Engine Optimization Quasa.io"
+    },
+    {
+      "titulo": "AI claude realistic video kaise banaye #claudeai #aivideo #aiprompt #3danimation #aitools",
+      "link": "https://www.youtube.com/watch?v=uD0bG8UbuWk",
+      "fuente": "Make It Easy",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T13:12:04+00:00",
+      "extracto": "",
+      "vistas": 2072427,
+      "miniatura": "https://i.ytimg.com/vi/uD0bG8UbuWk/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s best model now comes with a very long naughty list...",
+      "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "fuente": "Fireship",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T20:12:56+00:00",
+      "extracto": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet ...",
+      "vistas": 2762192,
+      "miniatura": "https://i.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year",
+      "link": "https://www.youtube.com/watch?v=MYQGssn2azk",
+      "fuente": "Hemant",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T15:46:12+00:00",
+      "extracto": "I asked Claude, an AI model made by Anthropic, what the future would be like. It created this film. 2026 - The Last Normal Year is ...",
+      "vistas": 1626982,
+      "miniatura": "https://i.ytimg.com/vi/MYQGssn2azk/hqdefault.jpg"
+    },
+    {
+      "titulo": "I gave Claude opus 5.6 and it built this video in just an hour #ai #animation #claude",
+      "link": "https://www.youtube.com/watch?v=_HaDb18Kaxc",
+      "fuente": "Omaryx",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T01:15:36+00:00",
+      "extracto": "",
+      "vistas": 869015,
+      "miniatura": "https://i.ytimg.com/vi/_HaDb18Kaxc/hqdefault.jpg"
+    },
+    {
+      "titulo": "claude knows too much 😭🥀 #memes #fails #funny",
+      "link": "https://www.youtube.com/watch?v=W1ev2cz71lg",
+      "fuente": "Screenshot Goblin",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T12:15:04+00:00",
+      "extracto": "",
+      "vistas": 930159,
+      "miniatura": "https://i.ytimg.com/vi/W1ev2cz71lg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude 3D Builds Tested - A Week of CAD Work in an Hour....",
+      "link": "https://www.youtube.com/watch?v=NBAoDrQbvq4",
+      "fuente": "Making for Motorsport",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T18:51:49+00:00",
+      "extracto": "I said ChatGPT was the AI to use for 3D modelling. Then Anthropic released 3D Builds in Claude, and I was dead wrong. I gave it ...",
+      "vistas": 445548,
+      "miniatura": "https://i.ytimg.com/vi/NBAoDrQbvq4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s Top Engineer: Learning AI Is a Waste of Time",
+      "link": "https://www.youtube.com/watch?v=pQM5rFY3-uk",
+      "fuente": "Gumirov Brothers",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T22:22:34+00:00",
+      "extracto": "Build & sell your own skills, products, or services through content with The Lazy Pro's Way to Sales: ...",
+      "vistas": 329391,
+      "miniatura": "https://i.ytimg.com/vi/pQM5rFY3-uk/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Engineering Lead: Stop Using Claude Like It s 2026",
+      "link": "https://www.youtube.com/watch?v=WAgDpy3XecM",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T15:04:24+00:00",
+      "extracto": "FREE AI OS Template: ...",
+      "vistas": 443857,
+      "miniatura": "https://i.ytimg.com/vi/WAgDpy3XecM/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc Tests Out the NEW Claude Opus 5.6 Model",
+      "link": "https://www.youtube.com/watch?v=8JgklFfu6uU",
+      "fuente": "xQc Gaming ",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T10:44:21+00:00",
+      "extracto": "xQc Vibe Coding AI Games With Claude Opus 5.6 in Unreal Engine 5 (Part 10) Full Playlist: ...",
+      "vistas": 309694,
+      "miniatura": "https://i.ytimg.com/vi/8JgklFfu6uU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Dałem AI dostęp do Home Assistanta. Zobacz co zrobi za Ciebie",
+      "link": "https://www.youtube.com/watch?v=lI88TGfBEMo",
+      "fuente": "Hej Smart",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T10:15:02+00:00",
+      "extracto": "W tym odcinku pokazuję 5 praktycznych zastosowań czatów AI z Home Assistantem: sprzątanie instalacji przez MCP, plan 3D ...",
+      "vistas": 17082,
+      "miniatura": "https://i.ytimg.com/vi/lI88TGfBEMo/hqdefault.jpg"
+    },
+    {
+      "titulo": "MCP Servers: The New Way to Make Money With AI Tools",
+      "link": "https://www.youtube.com/watch?v=qtOfVHqdkE8",
+      "fuente": "Ninza",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T08:18:21+00:00",
+      "extracto": "MCP server, Model Context Protocol, MCP monetization, AI tools, AI agents, ChatGPT MCP, Claude MCP, remote MCP server, ...",
+      "vistas": 3789,
+      "miniatura": "https://i.ytimg.com/vi/qtOfVHqdkE8/hqdefault.jpg"
+    },
+    {
+      "titulo": "O Claude agora consegue usar quase qualquer programa do seu computador",
+      "link": "https://www.youtube.com/watch?v=zmRIYMmplOs",
+      "fuente": "Rhudson Labs",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T16:00:35+00:00",
+      "extracto": "Passo a passo completo e grátis: https://sistemaclone.com/labs/cli-anything O Claude agora consegue usar quase qualquer ...",
+      "vistas": 3333,
+      "miniatura": "https://i.ytimg.com/vi/zmRIYMmplOs/hqdefault.jpg"
+    },
+    {
+      "titulo": "توقف عن البرمجة الخاطئة! تعلم كيف تمنع هلوسات الذكاء الاصطناعي في درس واحد",
+      "link": "https://www.youtube.com/watch?v=ezwwd6slJos",
+      "fuente": "Code Aether By Walaa",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T17:00:37+00:00",
+      "extracto": "سجل حساب بشكل مجاني على Context7 https://context7.com/?utm_source=walaa-horani سجل حساب أيضاً بشكل مجاني على Upstash ...",
+      "vistas": 3335,
+      "miniatura": "https://i.ytimg.com/vi/ezwwd6slJos/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Connect Claude to Rustudio | Tutorial #roblox #tutorial #rustudio",
+      "link": "https://www.youtube.com/watch?v=tF9ZKHR--Xw",
+      "fuente": "Jaxs",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T18:39:43+00:00",
+      "extracto": "",
+      "vistas": 3329,
+      "miniatura": "https://i.ytimg.com/vi/tF9ZKHR--Xw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Its too late for india to catchup in AI. Meet Chat GPT Ada #chatgptada #ai #claude #deepseekai",
+      "link": "https://www.youtube.com/watch?v=gpRFqIenHy8",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T14:45:32+00:00",
+      "extracto": "India won't win the AI race by using AI. It has to build its own. The most powerful AI models are no longer made for you.",
+      "vistas": 505230,
+      "miniatura": "https://i.ytimg.com/vi/gpRFqIenHy8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude got caught doing nothing at work, so it made it a rule",
+      "link": "https://www.youtube.com/watch?v=fzKDhtCYWoc",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T01:00:03+00:00",
+      "extracto": "In the AI Village, researchers give AIs their own computer and one long-term goal, and let them work on it for months. Claude ...",
+      "vistas": 568049,
+      "miniatura": "https://i.ytimg.com/vi/fzKDhtCYWoc/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Through Seoul 1988 🎯",
+      "link": "https://www.youtube.com/watch?v=FLyFvFpxfPc",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T09:07:34+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Happy Wan on @higgsfield.ai ...",
+      "vistas": 447450,
+      "miniatura": "https://i.ytimg.com/vi/FLyFvFpxfPc/hqdefault.jpg"
+    },
+    {
+      "titulo": "How She’s Making $51K/Month Using AI at 27 🤯💸",
+      "link": "https://www.youtube.com/watch?v=_Yx6oMWmGpc",
+      "fuente": "Robert Campbell",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T16:09:45+00:00",
+      "extracto": "What if you could use Claude AI to create viral storytelling videos and build an online income stream? Claude AI for story ...",
+      "vistas": 391240,
+      "miniatura": "https://i.ytimg.com/vi/_Yx6oMWmGpc/hqdefault.jpg"
+    },
+    {
+      "titulo": "People Are Using Claude Opus 5.6 for Wild Things Now",
+      "link": "https://www.youtube.com/watch?v=RI8jiECUzgU",
+      "fuente": "Dubibubi",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T07:17:21+00:00",
+      "extracto": "Use Higgsfield MCP with Claude Opus 5.6: https://higgsfield.ai/ab/dsxziz I tested Claude Opus 5.6 to see how it handles complex ...",
+      "vistas": 339885,
+      "miniatura": "https://i.ytimg.com/vi/RI8jiECUzgU/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make 3D Horror Story Videos with AI (FULL COURSE) | 3D Horror Story Video Kaise Banaye",
+      "link": "https://www.youtube.com/watch?v=4mRhCIxVL3s",
+      "fuente": "Tech Unlocked 2.0",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T13:59:37+00:00",
+      "extracto": "3D horror story video kaise banaye AI se – script, alag-alag character voices aur full 3D animation, sirf 3 steps mein. Na Blender ...",
+      "vistas": 455628,
+      "miniatura": "https://i.ytimg.com/vi/4mRhCIxVL3s/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Let Claude Opus 5.6 Build a 3D Game for 20 Hours - Hindi Video",
+      "link": "https://www.youtube.com/watch?v=aFq_xhzT6oI",
+      "fuente": "AI Learners India",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T08:33:35+00:00",
+      "extracto": "opus5.6 #claude #aigame Claude Opus 5.6 built a complete 3D game for my Mac in about 20 hours, and in this Hindi video I play ...",
+      "vistas": 419575,
+      "miniatura": "https://i.ytimg.com/vi/aFq_xhzT6oI/hqdefault.jpg"
+    },
+    {
+      "titulo": "I m a Mechanical Engineer. I Tested Claude 3D Builds",
+      "link": "https://www.youtube.com/watch?v=wFIcl5U5PU4",
+      "fuente": "Chris from L3D",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T21:24:42+00:00",
+      "extracto": "Claude 3D Builds designs a part from your description, runs a simulated strength test on it and gives you the files to print. I'm a ...",
+      "vistas": 336742,
+      "miniatura": "https://i.ytimg.com/vi/wFIcl5U5PU4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Changed Completely: Here s What Matters (in 2027)",
+      "link": "https://www.youtube.com/watch?v=Ck_0F6BGSP0",
+      "fuente": "Jeff Su",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T13:00:32+00:00",
+      "extracto": "Grab my free Claude Toolkit - https://coworkacademy.ai/toolkit?utm_source=youtube&utm_medium=video&utm_campaign=v217 ...",
+      "vistas": 360384,
+      "miniatura": "https://i.ytimg.com/vi/Ck_0F6BGSP0/hqdefault.jpg"
     }
   ]
 }
