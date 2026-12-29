@@ -1,21 +1,5 @@
 {
   "vistos": [
-    "c7c1ef3e80b46007",
-    "593db2dde969f6e8",
-    "0c6f3899cf1b0d2b",
-    "ad951e990dfc1963",
-    "d481a5b37600a478",
-    "9be77d786abbd802",
-    "3c3f3f1c1184c318",
-    "190e2964f832cd69",
-    "195060420f2de4db",
-    "365a61686b05b11e",
-    "f95902b5a085e756",
-    "8cc69f441e83d35d",
-    "61c73c4c977a2a01",
-    "55ffc1176e4e7630",
-    "e28e030f03d27aae",
-    "4722684e80c02ae8",
     "148a1030187e3834",
     "4e5c90ad123a4503",
     "69df402ac686a776",
@@ -1999,137 +1983,25 @@
     "a392f024e7a57949",
     "fcd40ecaff00b6a6",
     "ae1085a857f3ed88",
-    "28611b34c3f6bfba"
+    "28611b34c3f6bfba",
+    "25cad33d350efc08",
+    "625b2a94f7dc20d1",
+    "f0e78a74b27e41a9",
+    "2182f986132bdf93",
+    "9d2f6f8df8815b62",
+    "da4254f40329ee26",
+    "f956433f85aaa0eb",
+    "a07b4397f7132d5d",
+    "ed80a67367b1d8da",
+    "fccfd57ea8ac3122",
+    "177de0e5f43a7dad",
+    "d0c9a33a3c826754",
+    "ccc7fbc6e32cccab",
+    "617e9c010ac2100b",
+    "b23aaa3282ac818b",
+    "a302eee24f6375d9"
   ],
   "archivo": [
-    {
-      "titulo": "Daily Search Forum Recap: December 8, 2026",
-      "link": "https://www.seroundtable.com/recap-12-08-2026-42710.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T15:00:00+00:00",
-      "extracto": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google has released the December 2026 spam update, not the core update yet, this morning..."
-    },
-    {
-      "titulo": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
-      "link": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T12:51:00+00:00",
-      "extracto": "A few months ago, OpenAI announced the ability to add sponsored agent chats to ads, and now advertisers can \"enable agent chats\" on their ads. This will add to the ChatGPT ad the ability to click a chat button, the chat button can say \"Chat with us,\" \"Start chat,\" \"Chat with us\" and various flavors of that."
-    },
-    {
-      "titulo": "Google Ads Lets You Dismiss All Recommendations For Time Period",
-      "link": "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T12:41:00+00:00",
-      "extracto": "Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations."
-    },
-    {
-      "titulo": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
-      "link": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T12:31:00+00:00",
-      "extracto": "Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe]."
-    },
-    {
-      "titulo": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
-      "link": "https://www.seroundtable.com/google-news-gai-features-42691.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T12:21:00+00:00",
-      "extracto": "Google posted a new help document in the Google Publisher Center named About Google News GAI features and publisher partnerships. This document talks about how Google News licenses content that \"powers Google News GAI features.\" These features include story previews, audio briefings and multimedia article cards - some features we've covered here before."
-    },
-    {
-      "titulo": "Google Ads Suggested Reporting Columns",
-      "link": "https://www.seroundtable.com/google-ads-suggested-columns-42693.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T12:11:00+00:00",
-      "extracto": "Google Ads is now testing showing \"suggested\" columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels."
-    },
-    {
-      "titulo": "Google Unleashed The December 2026 Spam Update",
-      "link": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T10:50:00+00:00",
-      "extracto": "Google announced the December 2026 spam update and said it could take up to a week to roll out (though Google posted two weeks on LinkedIn). This is a global update and impacts all languages. This only impacts sites that spam, but any update may cause collateral damage."
-    },
-    {
-      "titulo": "The 6 best performance management software tools in 2027",
-      "link": "https://zapier.com/blog/performance-management-software",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T05:00:00+00:00",
-      "extracto": "When my dog was a puppy, I took him to obedience school, and the instructor's entire philosophy came down to a stopwatch. You have about 1.5 seconds, she said, between the behavior and the treat. Any longer and the dog isn't learning what you think it's learning. I fumbled with the treat pouch every time, and by the time I got a piece of dehydrated turkey esophagus into my hand, he'd already abandoned the sit and dropped to the floor, which means..."
-    },
-    {
-      "titulo": "10 Essential Nodes for Automating the Physical World",
-      "link": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T16:30:00+00:00",
-      "extracto": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try."
-    },
-    {
-      "titulo": "What 1.7million builders taught us about automation at work in 2026",
-      "link": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T08:24:50+00:00",
-      "extracto": "n8n 2026 year in review: AI, agents and community at work"
-    },
-    {
-      "titulo": "UX Conference March Announced (Mar 15 - Mar 26)",
-      "link": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "fuente": "Nielsen Norman Group (UX)",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T06:58:29+00:00",
-      "extracto": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026."
-    },
-    {
-      "titulo": "Postatron",
-      "link": "https://www.producthunt.com/products/postatron",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T14:50:55+00:00",
-      "extracto": "Let your AI agent run your social media on 8 platforms Discussion | Link"
-    },
-    {
-      "titulo": "Evals by Agnost AI",
-      "link": "https://www.producthunt.com/products/agnost-ai",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T10:34:10+00:00",
-      "extracto": "Self-maintaining evals for your AI agents Discussion | Link"
-    },
-    {
-      "titulo": "Reflex Workflows",
-      "link": "https://www.producthunt.com/products/reflex-5",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T00:01:36+00:00",
-      "extracto": "Build AI workflows into the software that runs your business Discussion | Link"
-    },
-    {
-      "titulo": "Trigger.dev: Agent observability",
-      "link": "https://www.producthunt.com/products/trigger-dev",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T20:39:20+00:00",
-      "extracto": "See why your AI agent runs fail, then fix and replay them Discussion | Link"
-    },
-    {
-      "titulo": "Shotik",
-      "link": "https://www.producthunt.com/products/shotik",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T17:38:34+00:00",
-      "extracto": "The AI growth engineer for your app Discussion | Link"
-    },
     {
       "titulo": "Aux Browser",
       "link": "https://www.producthunt.com/products/aux-browser",
@@ -14403,6 +14275,166 @@
       "categoria": "dxw",
       "fecha": "2026-12-29T13:15:50+00:00",
       "extracto": "Simon Dalley on AI search, Bacup and turning a church into a tech hub Business Matters"
+    },
+    {
+      "titulo": "AI just cracked animal languages #Shorts",
+      "link": "https://www.youtube.com/watch?v=a4HsT5S-yzE",
+      "fuente": "Avi Grondin",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T01:15:34+00:00",
+      "extracto": "AI just cracked animal languages humans have failed to decode for thousands of years — elephants have names for each other, ...",
+      "vistas": 800183,
+      "miniatura": "https://i.ytimg.com/vi/a4HsT5S-yzE/hqdefault.jpg"
+    },
+    {
+      "titulo": "OPUS 5.6 + Three js = FILMES ULTRARREALISTAS… (passo a passo)",
+      "link": "https://www.youtube.com/watch?v=8DVWyRjdcXA",
+      "fuente": "LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T21:30:46+00:00",
+      "extracto": "Muse Video 2 de graça por 7 dias https://higgsfield.ai/ab/mcwbyj Todos os prompts do vídeo ...",
+      "vistas": 1058985,
+      "miniatura": "https://i.ytimg.com/vi/8DVWyRjdcXA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Ганс Ланда уже не тот! #клод #вайбкодинг #claude #claudecode",
+      "link": "https://www.youtube.com/watch?v=izC3fWM2Tc8",
+      "fuente": "Владимир Киселев | ИИ",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T17:50:49+00:00",
+      "extracto": "",
+      "vistas": 218523,
+      "miniatura": "https://i.ytimg.com/vi/izC3fWM2Tc8/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+      "link": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T20:30:14+00:00",
+      "extracto": "Christmas Sale, up to 70% off: https://higgsfield.ai/ab/ogbupi Connect Higgsfield to Claude: https://higgsfield.ai/ab/ixadev All ...",
+      "vistas": 313674,
+      "miniatura": "https://i.ytimg.com/vi/ZxOz0cq-Lz4/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Automation Full Course 2027 [21 Hours] | n8n, Zapier, Copilot Claude AI Agents | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=i6VpVo-IyGY",
+      "fuente": "Simplilearn",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T14:30:34+00:00",
+      "extracto": "Microsoft AI Engineer Program ...",
+      "vistas": 45057,
+      "miniatura": "https://i.ytimg.com/vi/i6VpVo-IyGY/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI for Productivity (2027 SaaS Workflow)",
+      "link": "https://www.youtube.com/watch?v=mXw9ckl7A_o",
+      "fuente": "Next Gen Tools",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T19:04:46+00:00",
+      "extracto": "Discover AI for Productivity with a practical workflow for tracking software subscriptions and organizing invoices using Claude AI.",
+      "vistas": 1561,
+      "miniatura": "https://i.ytimg.com/vi/mXw9ckl7A_o/hqdefault.jpg"
+    },
+    {
+      "titulo": "Connect Claude to NSE in 60 seconds",
+      "link": "https://www.youtube.com/watch?v=KdHWup9qFXs",
+      "fuente": "Ravindra Gangadhar",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T15:46:54+00:00",
+      "extracto": "You can now connect Claude directly to NSE data NSE has launched MCP servers, so Claude can work with data on 3500+ ...",
+      "vistas": 3940,
+      "miniatura": "https://i.ytimg.com/vi/KdHWup9qFXs/hqdefault.jpg"
+    },
+    {
+      "titulo": "No Code AI Automation (Claude MCP 2027)",
+      "link": "https://www.youtube.com/watch?v=HnKzMhNTNpg",
+      "fuente": "AI Daily",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T18:47:58+00:00",
+      "extracto": "Discover how No Code AI Automation can simplify software subscription tracking, invoice management, and recurring business ...",
+      "vistas": 1340,
+      "miniatura": "https://i.ytimg.com/vi/HnKzMhNTNpg/hqdefault.jpg"
+    },
+    {
+      "titulo": "O Claude instalou o SHEREX sem o El Gato saber 😂 #elgato #sherex #claude",
+      "link": "https://www.youtube.com/watch?v=LZekhN9bm6M",
+      "fuente": "Hype Culture Cuts",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T19:42:41+00:00",
+      "extracto": "O El Gato mandou a IA trabalhar a madrugada inteira sem parar… e acordou com 8 mil prints e um tal de Sherex comendo 28 GB ...",
+      "vistas": 534889,
+      "miniatura": "https://i.ytimg.com/vi/LZekhN9bm6M/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude knows my friend’s Girlfriend but how?? #claude #anthropic #darioamodei #umberfinch #spyware",
+      "link": "https://www.youtube.com/watch?v=zTqM98bCgts",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T10:52:04+00:00",
+      "extracto": "What was Anthropic actually doing inside Claude? A recent privacy controversy revealed that Claude Desktop, along with its ...",
+      "vistas": 271042,
+      "miniatura": "https://i.ytimg.com/vi/zTqM98bCgts/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make Crazy Video Editing With Opus 5.6 (Claude Motion)",
+      "link": "https://www.youtube.com/watch?v=exDMmwHpd7Q",
+      "fuente": "kaye.creatives",
+      "categoria": "youtube",
+      "fecha": "2026-12-27T14:40:28+00:00",
+      "extracto": "I let Claude Opus 5.6 edit my real videos using motion graphics with no code and no After Effects. But how good is it actually?",
+      "vistas": 414463,
+      "miniatura": "https://i.ytimg.com/vi/exDMmwHpd7Q/hqdefault.jpg"
+    },
+    {
+      "titulo": "Ok surely now engineers are listening 👂 Claude’s new 3D design artifact is insane 🤯",
+      "link": "https://www.youtube.com/watch?v=RkbHMcHozcI",
+      "fuente": "David List",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T00:42:10+00:00",
+      "extracto": "",
+      "vistas": 317783,
+      "miniatura": "https://i.ytimg.com/vi/RkbHMcHozcI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027",
+      "link": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+      "fuente": "HBA Services",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T11:04:37+00:00",
+      "extracto": "Assalam o Alekum! Claude video editing explained step by step: learn how to edit videos with Claude AI without coding, and edit ...",
+      "vistas": 339240,
+      "miniatura": "https://i.ytimg.com/vi/gRPKnmJwwek/hqdefault.jpg"
+    },
+    {
+      "titulo": "This GitHub s #1 Trending Tool Just Replaced Every Claude Code Workflow",
+      "link": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+      "fuente": "AI LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T15:03:06+00:00",
+      "extracto": "Claude Code Workflow gets much stricter with ECC, a GitHub repo with 300000+ stars. Learn how to use Claude Code with it: a ...",
+      "vistas": 226190,
+      "miniatura": "https://i.ytimg.com/vi/PBkk_NYlM38/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude s New Apps are Amazing (Use These 7)",
+      "link": "https://www.youtube.com/watch?v=Wpu8ANU-iAY",
+      "fuente": "Ben AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T13:27:27+00:00",
+      "extracto": "The Video, Audio and Image Tool I Use → https://c.benai.co/7icai-video Get the free Claude Apps Toolkit (all 7 apps + a short ...",
+      "vistas": 205546,
+      "miniatura": "https://i.ytimg.com/vi/Wpu8ANU-iAY/hqdefault.jpg"
+    },
+    {
+      "titulo": "Finally I Cracked TOI’s Animation Style with Claude! (Same Exact Look!)",
+      "link": "https://www.youtube.com/watch?v=-Kxrmbz_3tQ",
+      "fuente": "AI Man ",
+      "categoria": "youtube",
+      "fecha": "2026-12-27T11:31:24+00:00",
+      "extracto": "How to Make 3d Videos like TOI & Miko with Claude AI — completely using code! In this video, I'll show you step by step how to ...",
+      "vistas": 199502,
+      "miniatura": "https://i.ytimg.com/vi/-Kxrmbz_3tQ/hqdefault.jpg"
     }
   ]
 }
