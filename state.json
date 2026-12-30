@@ -1,19 +1,5 @@
 {
   "vistos": [
-    "148a1030187e3834",
-    "4e5c90ad123a4503",
-    "69df402ac686a776",
-    "588a591490857e29",
-    "668c9f7ad3c23342",
-    "a017e529d412d3b4",
-    "50ad12b8e86f2515",
-    "4fe7c840bb1e7e72",
-    "a202da6ae5ca3964",
-    "b73623bb84fe5d2b",
-    "3c73b2057d2038ee",
-    "0b939e3e62fbd725",
-    "c63bf67a55a05783",
-    "16f5aa3e6b1c96e2",
     "5ae9fa952a13828d",
     "1b214342c53503b9",
     "b0883b02d891344a",
@@ -1999,125 +1985,23 @@
     "ccc7fbc6e32cccab",
     "617e9c010ac2100b",
     "b23aaa3282ac818b",
-    "a302eee24f6375d9"
+    "a302eee24f6375d9",
+    "c36767793bdbf541",
+    "6e9b6cd5cd3ccde7",
+    "db365db111e10f3c",
+    "10262e9f3f2fd497",
+    "7e8a9a3f514f7d79",
+    "89e3693ab1c9f856",
+    "b06d501851af1fac",
+    "9fdeead9d266c282",
+    "7635c89e97e9a7b3",
+    "750bfe63e68eaaa0",
+    "44cd62030696ba95",
+    "112246b102a1f39d",
+    "301b082f25db705e",
+    "db0b7ad33cb70567"
   ],
   "archivo": [
-    {
-      "titulo": "Aux Browser",
-      "link": "https://www.producthunt.com/products/aux-browser",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T17:42:50+00:00",
-      "extracto": "The browser built for you and your agents Discussion | Link"
-    },
-    {
-      "titulo": "Hestia",
-      "link": "https://www.producthunt.com/products/hestia",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T17:04:53+00:00",
-      "extracto": "A calm to-do list that forgives, for you and your agents Discussion | Link"
-    },
-    {
-      "titulo": "Mito Health",
-      "link": "https://www.producthunt.com/products/mito-health",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T18:15:36+00:00",
-      "extracto": "Book DEXA, Calcium Heart and VO2 tests Discussion | Link"
-    },
-    {
-      "titulo": "Loopback Inbox",
-      "link": "https://www.producthunt.com/products/loopback-inbox",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T23:51:14+00:00",
-      "extracto": "One inbox for every agent you run Discussion | Link"
-    },
-    {
-      "titulo": "Zo Cloud",
-      "link": "https://www.producthunt.com/products/zo-computer",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T18:24:06+00:00",
-      "extracto": "Infrastructure for autonomous software Discussion | Link"
-    },
-    {
-      "titulo": "Supermux Applets",
-      "link": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T19:03:07+00:00",
-      "extracto": "Ask your agent for a little app for all your devices. Discussion | Link"
-    },
-    {
-      "titulo": "Suncly for Agent Tool Assurance",
-      "link": "https://www.producthunt.com/products/suncly",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T16:56:55+00:00",
-      "extracto": "Verify how your MCP tools actually behave Discussion | Link"
-    },
-    {
-      "titulo": "Weave Code Max",
-      "link": "https://www.producthunt.com/products/weave",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T17:50:46+00:00",
-      "extracto": "High-quality coding agent work for $10 / month Discussion | Link"
-    },
-    {
-      "titulo": "Mo for Pull Requests",
-      "link": "https://www.producthunt.com/products/momentic-3",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T17:36:18+00:00",
-      "extracto": "Catch bugs before you merge with automated PR testing Discussion | Link"
-    },
-    {
-      "titulo": "Remix 2.0",
-      "link": "https://www.producthunt.com/products/remix-9",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-07T06:42:06+00:00",
-      "extracto": "Idea→researched→tested→shipped, by agents on your real app Discussion | Link"
-    },
-    {
-      "titulo": "How To Improve Local Search Ranking in 2027 - Shopify",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKVWlfTnNhaThWLUVvLTM4S3VRM0hKeTJwS19FdnhSdjV0YmpVVzRhaU1VazY3RERuRVNoNmN5M2twOW0zSHpsV0c2RjBBeXVxX1B2R1VGS2xFbGQwRkh6UjBaNmplbHhHTjRWYg?oc=5",
-      "fuente": "GN — Google Business Profile",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T16:18:54+00:00",
-      "extracto": "How To Improve Local Search Ranking in 2027 Shopify"
-    },
-    {
-      "titulo": "How Small Service Businesses Are Using Technology to Automate Online Review Management - Technology Org",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbDlFdEhteTBrbWNqSzNCeHdUUS13SVpiMGloTGVsSWJUdnBwNmxLaFQyODNZb0s3dURWM3pZQlZiS0NwdlNPS19oeDNtTHVYNjRFVFhKTklTWE0tSTQwRDR1MkI5ZDUxSUsyX1hSUkdSMDV2b0dIbjZsMkVaYnFwbUlwa0dwX005RzBiR3I3Vk1BbHNVeVZGT1ZOM2RvNDRpVUhnYzRNR2t0dzdFenhrczJfY2ZTSVNiVzhLcG1oY2lieW8?oc=5",
-      "fuente": "GN — Review management",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T09:16:18+00:00",
-      "extracto": "How Small Service Businesses Are Using Technology to Automate Online Review Management Technology Org"
-    },
-    {
-      "titulo": "Claude just threatened his own engineer #humanvsai",
-      "link": "https://www.youtube.com/watch?v=MVTecRZAvyA",
-      "fuente": "The_Sudhir_Effect",
-      "categoria": "youtube",
-      "fecha": "2026-12-06T14:00:03+00:00",
-      "extracto": "",
-      "vistas": 454846,
-      "miniatura": "https://i.ytimg.com/vi/MVTecRZAvyA/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
-      "link": "https://www.youtube.com/watch?v=frtu4yMZYyk",
-      "fuente": "Silas AI",
-      "categoria": "youtube",
-      "fecha": "2026-12-02T13:00:09+00:00",
-      "extracto": "In this video Claude makes GTA 6 in a minute, an hour, and a day! Try Fish Audio: https://fish.audio/?fpr=erq8yc Join my Discord: ...",
-      "vistas": 382535,
-      "miniatura": "https://i.ytimg.com/vi/frtu4yMZYyk/hqdefault.jpg"
-    },
     {
       "titulo": "They Gave AI Its Own Civilization, Then Chaos Ensued",
       "link": "https://www.youtube.com/watch?v=-aOwWFkwLRo",
@@ -14435,6 +14319,146 @@
       "extracto": "How to Make 3d Videos like TOI & Miko with Claude AI — completely using code! In this video, I'll show you step by step how to ...",
       "vistas": 199502,
       "miniatura": "https://i.ytimg.com/vi/-Kxrmbz_3tQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Elon Musk s Grok Said It Wants to Bite a Human s Throat #elonmusk #grok #chatgpt #aiagents #claude",
+      "link": "https://www.youtube.com/watch?v=kLMsctkJX14",
+      "fuente": "Tanishq Pruthi",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T12:10:10+00:00",
+      "extracto": "Elon Musk's Grok Said It Wants to Bite a Human's Throat. What does an AI talk about when no human is in the chat? Researchers ...",
+      "vistas": 3004758,
+      "miniatura": "https://i.ytimg.com/vi/kLMsctkJX14/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Scared Grok 😨👂",
+      "link": "https://www.youtube.com/watch?v=RCZJGpFicI8",
+      "fuente": "mattsblocks",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T00:00:27+00:00",
+      "extracto": "Claude Scared Grok.",
+      "vistas": 765014,
+      "miniatura": "https://i.ytimg.com/vi/RCZJGpFicI8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude s Secret Checkup",
+      "link": "https://www.youtube.com/watch?v=LEPm4gq4hd0",
+      "fuente": "UFD Tech",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T18:01:13+00:00",
+      "extracto": "Writer: Brett Stelmaszek Editor: Catlin Stevenson Music by: @UFD-Music They were spying on everyone and they only stopped ...",
+      "vistas": 844471,
+      "miniatura": "https://i.ytimg.com/vi/LEPm4gq4hd0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Cartoon vs Real: One Dart Through Miami 1985 🎯 Opus 4.5 vs 5.6",
+      "link": "https://www.youtube.com/watch?v=gNB8uaHnW7I",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-27T16:10:51+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Happy Wan on @higgsfield.ai ...",
+      "vistas": 754772,
+      "miniatura": "https://i.ytimg.com/vi/gNB8uaHnW7I/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude and Gemini never told their tiny AI it would be deleted",
+      "link": "https://www.youtube.com/watch?v=udGCm16He2E",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T17:00:29+00:00",
+      "extracto": "One night this December, we made a tiny AI from scratch on a home computer and gave it to Claude and Gemini to raise.",
+      "vistas": 696685,
+      "miniatura": "https://i.ytimg.com/vi/udGCm16He2E/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude coded this flying game, six prompts apart #claude #gamedev",
+      "link": "https://www.youtube.com/watch?v=yX46otdY6KE",
+      "fuente": "Hamza Shabbir",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T23:58:49+00:00",
+      "extracto": "All six prompts, ready to copy: https://www.itsflxkzy.com/free/jet-prompts/?s=yt-jet \"Make it look better\" gives Claude nothing to ...",
+      "vistas": 629959,
+      "miniatura": "https://i.ytimg.com/vi/yX46otdY6KE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Opus 5.6 – 18 More Crazy Things People Are Building",
+      "link": "https://www.youtube.com/watch?v=aa6wJacGy48",
+      "fuente": "Code With Sahand",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T15:06:04+00:00",
+      "extracto": "One developer used Claude Opus 5.6 to create a realistic tsunami simulation in just two days. Another built a GTA-style game with ...",
+      "vistas": 278016,
+      "miniatura": "https://i.ytimg.com/vi/aa6wJacGy48/hqdefault.jpg"
+    },
+    {
+      "titulo": "Ai você me liga 🎶! #claudecode #brasil #musicas #fyp #historias",
+      "link": "https://www.youtube.com/watch?v=8Vo2Rlxrttk",
+      "fuente": "Goki e Safira ",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T19:19:24+00:00",
+      "extracto": "",
+      "vistas": 269702,
+      "miniatura": "https://i.ytimg.com/vi/8Vo2Rlxrttk/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude en un Echo Dot viejo: adiós, Alexa (gratis)",
+      "link": "https://www.youtube.com/watch?v=a4bar8l4I5M",
+      "fuente": "Anton - IA para todos",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T11:00:46+00:00",
+      "extracto": "Cómo poner Claude en un Echo Dot viejo en lugar de Alexa: Echo Dot Assist, gratis en GitHub, con Claude Code de guía y Home ...",
+      "vistas": 197229,
+      "miniatura": "https://i.ytimg.com/vi/a4bar8l4I5M/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI interview mein poocha: MCP aur API mein farak kya hai? 🤔",
+      "link": "https://www.youtube.com/watch?v=RlnqK6MzWcw",
+      "fuente": "Tech Samjho",
+      "categoria": "youtube",
+      "fecha": "2026-12-30T04:26:43+00:00",
+      "extracto": "AI interview mein poocha: MCP aur API mein farak kya hai? \"Model Context Protocol\" ratna kaafi nahi, poora flow samjho ...",
+      "vistas": 27649,
+      "miniatura": "https://i.ytimg.com/vi/RlnqK6MzWcw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Зачем нужен MCP, если уже есть API? Объясняю за 2 минуты #нейросети #вайбкодинг #claude #codex",
+      "link": "https://www.youtube.com/watch?v=PobVmizV18w",
+      "fuente": "JustUser",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T21:31:05+00:00",
+      "extracto": "Зачем вообще придумали MCP, если у нас уже есть API? Самое забавное, что за MCP зачастую скрывается всё тот же ...",
+      "vistas": 3268,
+      "miniatura": "https://i.ytimg.com/vi/PobVmizV18w/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Desktop hacks 16 million users",
+      "link": "https://www.youtube.com/watch?v=jqF_-rxXHkE",
+      "fuente": "Dr. Josh C. Simmons",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T16:35:31+00:00",
+      "extracto": "I wanted to see what Claude Desktop was sending out of my own computer. Claude refused to start. I hadn't updated the app on ...",
+      "vistas": 651123,
+      "miniatura": "https://i.ytimg.com/vi/jqF_-rxXHkE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Toy to Cinematic: Hyderabad Auto Ride with Claude + 12 Prompts | AI in Telugu",
+      "link": "https://www.youtube.com/watch?v=2FQZ1wiszLA",
+      "fuente": "dan.ai.telugu",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T05:49:33+00:00",
+      "extracto": "ElevenCreativeCPP #ElevenLabsAmbassador #AITelugu I asked Claude for a Hyderabad auto ride and got a toy. 12 prompts ...",
+      "vistas": 268349,
+      "miniatura": "https://i.ytimg.com/vi/2FQZ1wiszLA/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make Timeline Video Google Map 2026 | Trending Instagram Timeline Video #GoogleTimeline",
+      "link": "https://www.youtube.com/watch?v=xzsa82F7ZoY",
+      "fuente": "MaxOrc HD",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T05:06:21+00:00",
+      "extracto": "Google Maps Timeline export se viral \"My Travel Timeline 2026\" video kaise banaye? Is step-by-step tutorial mein dekho kaise ...",
+      "vistas": 313396,
+      "miniatura": "https://i.ytimg.com/vi/xzsa82F7ZoY/hqdefault.jpg"
     }
   ]
 }
