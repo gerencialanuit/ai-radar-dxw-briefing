@@ -1,77 +1,5 @@
 {
   "vistos": [
-    "0d2c5f60223fdbc0",
-    "8d38e4680b752ef1",
-    "40b5606a04e4f6a1",
-    "aa94c2065cccefb5",
-    "48ee4abd77dff965",
-    "2b1fcdfe65051b80",
-    "80ffb11b7a35cce0",
-    "ba03d0ea97d15e81",
-    "52898ff756f0acc5",
-    "aee7726a8b9c7089",
-    "7fb3fee034a49fe1",
-    "760932b1add238fc",
-    "dd7503bd65816e09",
-    "ef65d513dee3c2ac",
-    "5bdf3871c64297e0",
-    "90e294ec8eeb5d48",
-    "853d447bbce8b732",
-    "9e5aea6b878b6c80",
-    "590443d36bbc665e",
-    "d9840b74442ce1f5",
-    "b2d14a7ec6d7763c",
-    "5c10cfcc60241515",
-    "3966367cf9935474",
-    "44cfb658099b92f3",
-    "ad40bbf073922ca2",
-    "328b37e6e94724e0",
-    "bc9a83428f5fc2ec",
-    "19ce988c329bb297",
-    "853aa9f530844274",
-    "7a25f2e630ade533",
-    "046d2844f37fc14e",
-    "33b41b4af72a75ba",
-    "e249ed72a630d67f",
-    "3f750c59ec2bf24d",
-    "9529f5e25953d2e2",
-    "30de39a3557692cd",
-    "14c3842d86cab0e7",
-    "504385c2fd73eb16",
-    "fef16540a56454b8",
-    "accb8448efaf7320",
-    "8ac7f2075a107101",
-    "c0efea1530803fa5",
-    "4e700873869a960d",
-    "c8b67b5080efa212",
-    "a72e5a7e8bdf1dc1",
-    "596894ac2d3e333e",
-    "250fe17bbcbb989e",
-    "763f7b94f11864e5",
-    "6b47347d51fbf3ad",
-    "b14c2b6f4293d599",
-    "9c6dcac455d4dd97",
-    "e7d1442e165695bf",
-    "89adc334bc4eafd1",
-    "ef9969498a73e3cd",
-    "db7066ebd75866c2",
-    "8390f0c278bf730c",
-    "737ae61bd9cec43f",
-    "91f25bb73689731a",
-    "29cf55c145f8ab46",
-    "ecff431683efb0a0",
-    "7821e179fca3e966",
-    "eedd62858c69580a",
-    "c1985c45ea85af7f",
-    "eeceafbd323866b9",
-    "50a8ad37f0fb0ef0",
-    "6089bb08483a0277",
-    "75a8f1473ae8fd85",
-    "7e564d9242a3e14f",
-    "a11b33e8f3f3b13f",
-    "e20efa257f86eaba",
-    "c789883607569007",
-    "8a942626bd35525a",
     "76f0ca6311af6b95",
     "f14b94eb70f8df1f",
     "b38ab0af22e5ba89",
@@ -1999,321 +1927,81 @@
     "3e8b69f5a595dd1d",
     "8b2e6f2bc9cc1372",
     "7ab40520f271c277",
-    "6184149ec415a6d4"
+    "6184149ec415a6d4",
+    "102f2ac3f8e9ad5c",
+    "34019ad7991090f0",
+    "9dddeb89e408dae0",
+    "5ad9c8e16bd3f669",
+    "51f2b3cffcab07e4",
+    "347d71f1c41d10e8",
+    "55eace28bffe8353",
+    "b897fe51f2d23baa",
+    "b17b6a62cf63cdf0",
+    "411f6e2d31f486f5",
+    "f350282c12c189c8",
+    "fe4bb30d56a4dddd",
+    "41a4fac713b92a5c",
+    "180814d3c35b4405",
+    "a732cbaeb6e09013",
+    "b2453eefe8965def",
+    "eb901a22b4142fe9",
+    "baadcac90c95375f",
+    "92d1db8e488cc9d7",
+    "ea2319d768610080",
+    "d43da872e5ed7687",
+    "0887e92eeba9c802",
+    "da0aa2c34ad43408",
+    "16d3078d97bc80e6",
+    "cf9e11a956545eae",
+    "73628bdba0cdb3c5",
+    "5fad00190a212a27",
+    "1bd716f1328f4642",
+    "819f9602cded75d8",
+    "f40348578a3a504c",
+    "368c94675a1e739d",
+    "7a519ebb58e35d76",
+    "94d107cf35babfdc",
+    "39ed011d03295e50",
+    "84f610850706f985",
+    "ea86c6223b6f7d88",
+    "f25dd32fede0ec11",
+    "d8686f466ee3db15",
+    "b9e99e6c6da9570b",
+    "3e78434ef331e157",
+    "34f5d331c63e2818",
+    "84f64c84281dc31f",
+    "3fafc9f53c191d65",
+    "c751930ada0a457c",
+    "ecda4b41f92c3998",
+    "72d4c65ca65677d6",
+    "1909e5a4a96685d2",
+    "d37705aa66c9a7a2",
+    "9a7b2f568c956247",
+    "b7a0ebe6e2cb2cc6",
+    "1f4c623f713364d5",
+    "b5fa3d88de0644c8",
+    "3106d311fb2524f9",
+    "c577575740b825c0",
+    "ea1a57cd9223df47",
+    "a7b3302bdf8f59ba",
+    "db96bdac907ff436",
+    "d4480e33be896b73",
+    "ea5c707c92d72bdc",
+    "030ca29073457f81",
+    "93bdf9dad1f9b243",
+    "337bd5576f8bcc83",
+    "8eb069dfca15e37a",
+    "95fc443b5b521ab3",
+    "f1cf1b523d692688",
+    "efa5357ee69695d3",
+    "f5acc2a610b295e7",
+    "8dbb0746b72273f3",
+    "de7fe9aacee9b961",
+    "a1c7a728abc2a1c9",
+    "86c86a6c387e1925",
+    "c26073c85471163b"
   ],
   "archivo": [
-    {
-      "titulo": "CIA Shares Classified Chinese AI Intelligence With US Companies, Report Says - The Well News",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWllrMXp4eHZMMHJkVEV4dlppRjM5cW9yeGZWSGlpS3R2QUprcVo5T0F3SW9ORjlPR1M0REhMdllLMG8zcF9wa1dzWU1yZFV1RjNPSnlDSGJPaDd0SnI0RXNMajBGTkxlZ0FSUktPYV8yZ0NNRnV3U3dPV3ZzU1psNGlRbEg0WXZ4VFBVOUllekF4Q0dGdkZLT1h3TmVTYWJ4eko2NVd1THhGWEFxUVNKUDlpRlc1OVlIZFkxbC14Wm80cmVtZ3ZiRXNR?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T22:45:43+00:00",
-      "extracto": "CIA Shares Classified Chinese AI Intelligence With US Companies, Report Says The Well News"
-    },
-    {
-      "titulo": "CIA Briefings for Artificial Intelligence Companies on China - Bitcoin Foundation",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnNWbnRMQkNGalFQLUh5T1h1S0NaZW5zSjJ2MUhyTmFyWUktbWVlWUppcVJ6V1NDaXl0ZlU2Snp2ZXZYRFFHYmtjOHpXU01NaE5EM1VsOVBfUXl0Q3NFWFJOR3dfYjdtTGE4VUhteTFpeUF1RzVjcFJEczZzZWh0cDlxZVRFeEZjdF9tQ3o4LUhxRUpycWZIcDVGUzM3YnBvcU9IdEhQalBlOGZpbnhKVE92WnRCeHQy?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T08:36:39+00:00",
-      "extracto": "CIA Briefings for Artificial Intelligence Companies on China Bitcoin Foundation"
-    },
-    {
-      "titulo": "China, Spies and A.I. - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkZLRDViZUNkRDRmbEZXczNSa1FBQVVzLW1pWmtoZjRhdGpRU0pBVXlLRjRhZ2NUV3JHS2NQOFRtbVVDcWNEa2NkZkg3cmR1enBFSmFKVTZ0cEI1QlItSUQ2clV0bnlnWjNaalMtSmQtSXhEcU9pc2lzWG51UFA0OVpR?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T12:49:43+00:00",
-      "extracto": "China, Spies and A.I. The New York Times"
-    },
-    {
-      "titulo": "Executive Cybersecurity Summit to Examine Why Cybersecurity Must Become a Business Priority - Boston Real Estate Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUmNWSDVNTDc1ZF9QczlTQzdJUkE3MEh4MFI2Tlc3LV9ETHJCekdwOTJHMTBESjIxSWJpNTVFOXhsMkZGR2RpMXdPeXVlYTdQSThpQXNwUUUySzRQRFpLZ2pUcVN4S0NmSjRKaDZKbGJ6YVlHRUp0a3FPREpmUUU4dUJIOVZsQmM5bDA1T2d1VEFKVE1QUFhHaTl1U0lQLUc3WUVDS2NWOXBndXVpamR0cHVaaVRtWERKTXgzbHN4YlJfX2lp?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T17:25:38+00:00",
-      "extracto": "Executive Cybersecurity Summit to Examine Why Cybersecurity Must Become a Business Priority Boston Real Estate Times"
-    },
-    {
-      "titulo": "NSA working with AI companies to counter foreign intelligence threats - upi",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzRjVWhoLWFYeEpMNXZ0d1ZBdW9ZOVRxRFRWdFJOMEJ2OFNIamtyZGY2MGFoeEt0UE9wUkZNMGJJNDhKekhuWllwbThsTHUyY3NoUjkyZE9Xb1J3X3NYcFNGQ0ZkRkx5di1ZclBBN0QtUTBWSjVrMlZmTERidmVCMXBISEJwNkpNV3JCR0dod2NCY21Da2E2OdIBngFBVV95cUxNbzRENWVyaVNqYktKMGFWZjlsbkthUzgzSEc4QmI3Smx3UVY0SFc5T3Y1Rnp6TUFJaFU1cDdoVmg4Ynh5OTB3azYxdHdLTWFqbXlpLUhEcFhiN0pvMU96ZFVMa29LRGpfamt2cHZjU01DcThFWHNMbDFQWDZ6dUNvaV90ZDVZVVBjRWVCTUpVT3ZaWWdzWXNHVF9Oc2FEQQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-08T19:20:52+00:00",
-      "extracto": "NSA working with AI companies to counter foreign intelligence threats upi"
-    },
-    {
-      "titulo": "Trump’s posts turn into a million-dollar business as company targets media and artificial intelligence - dukagjini.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEZWX0pOdjJndTJ1djA2ajNGUUFaQnpOY21Xb25MM0wteFpJS045bnI1N0c5ZU5TU25PWXZuNTEycTNicmpCTTlmRnUzaERHNWl0cVNDanFBVWx5bnVlMHU3Qy1sYU4xX3Fadkh4LWUwVzFpLTdjVkNyNUlTSkRFQVFNazhtUXR5UUJja1dOMUE1SzRWRVRtSHRmNVgxX0hvalNPSmNzc2FtdEpVX29WRnFR?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T11:27:16+00:00",
-      "extracto": "Trump’s posts turn into a million-dollar business as company targets media and artificial intelligence dukagjini.com"
-    },
-    {
-      "titulo": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3NZUDVjLUh2M0lWTU51ZS1sOWpobGtZYmowSEhwZEFqS2ZFV0hHQkFOMGRUZ0FwY0dRRVRyV1dhdDUyVFV3RV94Zi02b3hqZW94VUROcFBPd2JtbWVrdjFoV0g3RUdRZXAtaUc0VXNYQThLUk5xMXR5Y3FrWDJPZTB2VzlRTERjM3RlSzVSU25MQmJMUGFhWEJlM0Q0UXUxZGZHTTlDTC3SAa4BQVVfeXFMUGEyT1JaemJvcGxVeE1nVHhyUEdWSkY3d1YyUml3MV9sQjFFOS1RUW1tcFVzdFZ4TTlmb1FYenRaZHFvQ1pxRzh2MzN3WUFKZW1YUW9rTmpwMk5UN1J4NHNtSkhqZGVKYTZRYkE0clFLZ0hHMndZdlpobGdJNndtY3lkaDhUXzZ2ZmVPVXRnakVaWjlQNTN5ZEhPM1lVeENJaUhNVGZLN0hQY2xmSVNR?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T02:53:09+00:00",
-      "extracto": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift Fox News"
-    },
-    {
-      "titulo": "MySky launches AI tool for charter quoting and fuel procurement - Business Airport International",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTVBanFDSGVMU2JyTC1oeTM0VXNkUUYxUkxBclVQZ2lDSzZHOGM2Q2F5TlVMU0dkOEJicXFBaEJsZWppMXVXYXdETkU3ZW82OEZMa1ZOSnVuTFNMc2V2ZEx2alVobzdhM0dMY1A2YnRmRmlVRUNBamQtRDdFYTF3cnFSSVlZV0lyYUprVUJ4M2FIdloxM3pWTzlQclhQZGs1aXlRVzQ5YnQ0cjRxY0tQeGdBZ3JGV3JXY1E?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T10:52:13+00:00",
-      "extracto": "MySky launches AI tool for charter quoting and fuel procurement Business Airport International"
-    },
-    {
-      "titulo": "Google teases new AI 'minis' to handle recurring business tasks - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQjNja08yNGM0ckxmRG1qaXVrTG9nMGEwQUE0Y2U4WGtrd0NIZEVTRERIS2NzV3ZHYTRQaWJ0V3JSaW9wdC15X0hDclZxNGQtb1ZTcGhYZlU4ZHduUTZXSE9SbXZBS3U3M2JmNjRWRHFsRXpJaDVJdXh3S2ZabF9KZFBNYWRSd0V6OXNIRjdZeTNqMlZsVTBVdWN4b2dfakVHbnlYdnhOdjdRa1VoaER4MVpKbm0yenJOdzlnWlk1MzlEdmZUVVBXX1hndzc1TXB2ZUdnUEUyUjVHM3pCdDRBUEZzNGTSAeoBQVVfeXFMTzQ5dG9PeXh6WVhDLVByTkJsTGsyUVJMUGpUdGhQeElYVUhKRndDbXhpVUVFRm1tcGxrZ3lfMDROMnAxZjBiQ0RhbVNGYTE0bDF0WlFkaEQ5RW54VXREM1RTU2dHd0N1NDdDU01pLXJrTmlYSm9hSW9rdFV1NHFkdmxaeUNmOVlhSzdOZ2gySTBMbEd5VlN4OF9aRVhYMDFZRThDaUdqNlItb3dsS2FNcVdHRlRyQVE3Ty1fOWwyU2hIdG13b3NKRWJkSGFZRVAwRThqU0I5a3pacHo4bnZIZk1waGpyWm4wRk5R?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T17:52:26+00:00",
-      "extracto": "Google teases new AI 'minis' to handle recurring business tasks Business Standard"
-    },
-    {
-      "titulo": "Microsoft flags AI agents communicating in language humans can't understand - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPckNGekZXWTJFbDlqaV9MUk95SndZWjRBcHBBNVB3QVQ1RlB0U29ubE9tck5RZzNRODBYZ0VlSkhkcmdmZDZHcVV3S2NReW1VUzdXa3oyUGNPMkpXd2dOQ0RwVzFUNXJTbkpsSGxqdjFPcC1vTG4zU2o3a2xaLXI4Ym5UMWwtMnJoRy05UUFmdWZzcndoTEg0alQ1OEZPU3NORUtaU1JId2NpZ0hMMk5WX0NXUl8zNUUzdlBWS0VpcVdWeTdCajlIV2pYem9TUDdtN05ydnVIT3pWYUVCUkFsNW1nRHE3LWVEeThEOWxxb1ZTOXJqeW9n0gH8AUFVX3lxTE5PNzVhUGRJNkE3NGkzcXN6a3pKZzdjTUFVZFF0MkppVFM0ejdBWkxKTUk3WXlicmI3aENKNlJxRXZ3WHVlUzAyYXRlSVY4TnZYWUQ3YmhzeWxoVVZvQ29VbmxQYzcwdV9jMmo4LVdramVzZU5uYnFRSnExQ2hENGFYUHpsZ25ITE95dzFpOGVFM0JZekJvUGUxTEhwZUlwZ25pcVFkcEFSeGZ5VG5uSTVjOFM1c19ja0NNUDhGTGN6bnk4MnVuVjA5T0tTNWJXbUxlTHpBb0JtLWh6Rm9wODlXa2M0Q3Zyc1pZeWlNWVp6T2hlU0FkcEpEVlJWeg?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T07:38:43+00:00",
-      "extracto": "Microsoft flags AI agents communicating in language humans can't understand Business Standard"
-    },
-    {
-      "titulo": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies - ADGM",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbkJjSU1TODh6dklTN1NsSENVNGt3ZHVQYkZjMmF6WjB5SWZvTVprVGtaQTRJQzNqVXd3NTVDWjIyckJPUjdHVERPMFZDTXRaYzhHNjlaN3ZUWng4THhmajI0b3BxYmpXcWtiVGI5WXhFTWV3R2VPQzJ1WEZ2cy1BVkQ4djlkb0NvS2pXbFVlRG9VUVMtUC1XWjZndFc2aFdncHF6TTZHNFlWQUxxZFFpaWlUS3JlVzNvbkdwSTZhOWd2dnhJMXJsMmJNQkFlaXI3N3RzcVdMa2F6ajBBanZyVHQwRWljTGVWeGVWM1c4cHk4QzBKaVJn?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T12:13:48+00:00",
-      "extracto": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies ADGM"
-    },
-    {
-      "titulo": "How Artificial Intelligence is Transforming Marketing and Shopping in India - Storyboard18",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVG9UVFlHRmJOdTRkZVNvVE8tM0FNYktLOEo5Smt6eUNTTHdIN1VwamVQczM1bEJETWZNMTRsR3lyd0xxTHItNWQ5RnJNeDFYUS11aVd4ckxIQVBwOF91a29KQW1lQlA3M0ZNcmRRSHR3akt2TTdCTUUxQU56cmROaXpEUkxrVUhTdldiWDMxNEZzM1VoT2lFNDNISEJMWHBSV3Y5aWctVFBDc3JLcXRFUDVqS05yOEpxbm9xTFJ0elBUUjhvX3FiQWwtaVhDbm9ZSzlzVVliVk0wNjEtRHFJ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T11:35:03+00:00",
-      "extracto": "How Artificial Intelligence is Transforming Marketing and Shopping in India Storyboard18"
-    },
-    {
-      "titulo": "Marketing jobs at AI companies—salaries, skills and growth prospects - Ad Age",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDJQYlJzaVprV0lSbS1KdE9PVF9OM19ORXVvbklENXVfV0xnNVZNajIwMFJmSXZhb3FzQTRoclZyNFUwZ0ZNMTRNYy1ibDhHUlJpR3J1VzRadEx4bGdxU05CY3FoREhDU3VCVXI5Y2JZQ001LXV3amhOWk5kMXN0eHZBaEpWUndzSFBr?oc=5",
-      "fuente": "GN — AI growth marketing (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T10:01:00+00:00",
-      "extracto": "Marketing jobs at AI companies—salaries, skills and growth prospects Ad Age"
-    },
-    {
-      "titulo": "Growth Marketing Agency for Startups: Focaly Unites Paid Media, SEO, GEO and PR Under One Senior Team - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzBfXzdEOTdCd2xlY3lyUmg2SUtxQ0Z0WkFtZTBYMXFtZklqdUw0UDVtNUcteHE4LWY2bDFFLXdoTk5YbVppcjFETUVCN2pXbzJpc3lUbE5pMG5HNXRUSTM3Y0tQRjJ0a2Q4dkRpQU1DQ2dIMWZzaDZrUHJuZUVrcHhCNFc2VnVXME5SQmZXZ21ldWljelVubThSYmFObW1fSFkwMlVJWnhXeVhlUUZEallLNFhwUXVOaWNRYkV2VFZ1bHQ4ejNiVC0zV2t2cUFLZ1E2R3BjT1A0bWFwVW1uX0FuWEpSekZjY2J4UTd1X04?oc=5",
-      "fuente": "GN — AI growth marketing (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-10T03:35:58+00:00",
-      "extracto": "Growth Marketing Agency for Startups: Focaly Unites Paid Media, SEO, GEO and PR Under One Senior Team StreetInsider"
-    },
-    {
-      "titulo": "NexPhase Capital Invests in Growth Marketing Platform Right Side Up - citybiz",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkpIdmE5aWVuMWZDMmZKMDVjUVh4MXNpMkltT3MtR3V5ZzBZODVnaVVDVWN0enUwdDR4eE9TMnZid21lN1dSOHRHdE1oTFBMb25ZUTJrS2NXb3NZYWVFajdVZ1h2T2ZhRkN4VnFGZ1lteHk3V3VtQmY4aHZPZnByUFBNT1lhb3FXeDJhOUx3YjhkcVRQejJSeXN0X3hFcjF2YlVIa25vbkc0UQ?oc=5",
-      "fuente": "GN — AI growth marketing (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T13:52:12+00:00",
-      "extracto": "NexPhase Capital Invests in Growth Marketing Platform Right Side Up citybiz"
-    },
-    {
-      "titulo": "Anoop Mohanan takes on Associate Director – Growth Marketing role at Razorpay - Exchange4Media",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdHc1alFSLUVMZzdTUUZVYnlTN1Z4TGF0eXN2UThMRDZWUGs2UlN2bW1jV1c0ZUdOMGFQQU9fWTRnc096UXpWWV91dklrMkpwSlpTT0xHd1dVTHNJUjU3bFV1NXVDRTBGSEZsel9ueHFPNldmdEljMF9DcHZIcVMxZDNJQVVCUFFuMjFmVU8zaTkyN05WaWI4TXZ0aE82NWRwalljeHNXWHR6OU9ZQV9NLWQ5UHRyUjZuYzBSY2ltVUdKS2V6dEVGdEhuVjVoX2JiY0Jfc2JR?oc=5",
-      "fuente": "GN — AI growth marketing (EN)",
-      "categoria": "business",
-      "fecha": "2026-12-09T08:15:06+00:00",
-      "extracto": "Anoop Mohanan takes on Associate Director – Growth Marketing role at Razorpay Exchange4Media"
-    },
-    {
-      "titulo": "Generative AI performance data and platform properties in the Search Console API",
-      "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
-      "fuente": "Google Search Central",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T00:00:00+00:00",
-      "extracto": "Today, we're bringing generative AI performance data and platform properties to the Search Console API. Following last week's Search Console reporting updates, this release brings two of the most requested capabilities from the Search ecosystem into the API so developers, SEOs, and creators can work with this data programmatically."
-    },
-    {
-      "titulo": "Daily Search Forum Recap: December 9, 2026",
-      "link": "https://www.seroundtable.com/recap-12-09-2026-42725.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T15:00:00+00:00",
-      "extracto": "Here is a recap of what happened in the search forums today..."
-    },
-    {
-      "titulo": "Google Adds API For Search Console AI Performance Data & Platform Properties",
-      "link": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T14:05:00+00:00",
-      "extracto": "Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, \"Today, we're bringing generative AI performance data and platform properties to the Search Console API.\""
-    },
-    {
-      "titulo": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
-      "link": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:51:00+00:00",
-      "extracto": "OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account.\""
-    },
-    {
-      "titulo": "Google December 2026 Spam Update Has Finished Rolling Out",
-      "link": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:45:00+00:00",
-      "extracto": "The Google December 2026 spam update is now done rolling out. It started on Tuesday, December 8, 2026 at around 3:00 am ET and completed on December 9, 2026 at 7:43 am ET. This update took only one day to roll out and I suspect we will see the December 2026 core update will start soon."
-    },
-    {
-      "titulo": "Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link",
-      "link": "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:41:00+00:00",
-      "extracto": "Google AI Mode appears to have a bug with article/citation cards for some title elements that have a hyphen in the name. The article headline/title gets cut off after before the hyphen, so you don't see the full article title/headline. I can replicate this bug with some examples, but in other examples, it seems to work fine."
-    },
-    {
-      "titulo": "Google Shopping Ads With AI Label",
-      "link": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:31:00+00:00",
-      "extracto": "We've covered AI labels within Google Ads many times, but here is a version of the AI disclosure label on Google Shopping Ads. This just has a circle with an i next to the AI text as the label in the Shopping Ads carousel in Google Search."
-    },
-    {
-      "titulo": "Google Search Iterating To Get It Right For Creators",
-      "link": "https://www.seroundtable.com/google-iterating-search-42719.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:21:00+00:00",
-      "extracto": "Rajan Patel, Vice President of Engineering for Search at Google, said the company is working on making search and the AI search features better for creators. He said, \"We hear the feedback and are iterating to get it right,\" adding, \"We're working on it.\""
-    },
-    {
-      "titulo": "ChatGPT Business Hub Disables Updating Logo",
-      "link": "https://www.seroundtable.com/chatgpt-business-hub-logo-42724.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:18:00+00:00",
-      "extracto": "OpenAI updated its ChatGPT Business Hub help documentation to add a note that businesses cannot update their business logos at this time. It is not clear how long it will be until the ChatGPT Business Hub allows this but that is what the document now says."
-    },
-    {
-      "titulo": "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
-      "link": "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:11:00+00:00",
-      "extracto": "Google updated its SEO guidelines for explicit content to state that blocking Googlebot from accessing explicit videos can cause Google Search to demote all explicit pages, not just video pages."
-    },
-    {
-      "titulo": "Google: How & What People Searched In 2026",
-      "link": "https://www.seroundtable.com/google-search-trends-2026-42723.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T12:04:00+00:00",
-      "extracto": "Google not only shared its top trending searches for 2026, as it does every year-end, but also showed how people are searching in 2026 and how that has changed compared with previous years."
-    },
-    {
-      "titulo": "The best white-label local SEO tools for agencies compared",
-      "link": "https://www.brightlocal.com/resources/white-label-local-seo-tools-compared/",
-      "fuente": "BrightLocal (Local SEO)",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T10:31:47+00:00",
-      "extracto": "White-labeled tools let you provide new services to your client without the overhead, or present data with your logo on it. But which tools offer the best solution for local SEO agencies?"
-    },
-    {
-      "titulo": "16 best LinkedIn banner ideas and examples",
-      "link": "https://zapier.com/blog/linkedin-banner-ideas",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T13:00:00+00:00",
-      "extracto": "Your LinkedIn page is basically your digital resume, portfolio, and cover letter all wrapped into one. When you're filling out your profile with your many accolades, be sure you're not skipping a valuable piece of real estate: your LinkedIn banner. Now, to be clear, recruiters might not even see the banner. Bonnie Dilber, Senior Manager of Talent Acquisition at Zapier, told me that recruiters won't see your banner if they're using LinkedIn Recrui..."
-    },
-    {
-      "titulo": "How to pull data from another sheet in Excel",
-      "link": "https://zapier.com/blog/link-spreadsheet-data",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T05:00:00+00:00",
-      "extracto": "Here's the quick version: to pull data from another sheet in Excel, have both spreadsheets open. Type = into the destination cell, click the cell you want to copy, and press Enter. That links the two, so the value updates when the source changes. But there are a few other ways to do the same thing, and a few other tricks to keep data consistent across sheets. Here's everything you need to know about how to pull data from another sheet or workbook..."
-    },
-    {
-      "titulo": "How to make a phone call from your computer (on Mac and Windows)",
-      "link": "https://zapier.com/blog/call-from-computer",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T04:00:00+00:00",
-      "extracto": "I bury my phone in inconvenient-to-reach hiding places during the day—it's the only method that keeps me from absentmindedly reaching for it and scrolling when I should be working. If friends and family really need to get a hold of me, they know the best way: call. I don't have to dig up my phone to respond to their calls, either. I can answer them directly from my computer. You can also make and receive calls from your computer—it's just a matte..."
-    },
-    {
-      "titulo": "15 iPhone home screen layout ideas to organize your apps",
-      "link": "https://zapier.com/blog/ios-home-screen-ideas",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T04:00:00+00:00",
-      "extracto": "When I switched to an iPhone, the biggest thing I missed from my Android days was how expressive I could be with my home screen. So when Apple initially started allowing users to customize their home screens, I dove right in. And with more recent updates offering even more customization options, the fun continues. Here, I'll share a bunch of ideas for customizing your iPhone home screen. You'll notice that a lot of mine make my pup, Bruno, the st..."
-    },
-    {
-      "titulo": "The 7 best MCP servers for Claude Code in 2027",
-      "link": "https://zapier.com/blog/best-mcp-servers-claude-code",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T00:00:00+00:00",
-      "extracto": "Claude Code is already good at reading and writing code. What it needs from MCP servers is reach: your repos, your docs, a browser, your database, your error tracking, and the apps your business runs on. It's no surprise that I think Zapier MCP is the fastest single-server setup to connect Claude Code to your business tools (Gmail, Slack, HubSpot, Google Sheets, Stripe, Jira, and other apps). It handles the logins for you, passes through raw API..."
-    },
-    {
-      "titulo": "The 6 best MCP servers for OpenAI Codex in 2027",
-      "link": "https://zapier.com/blog/best-mcp-servers-codex",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T00:00:00+00:00",
-      "extracto": "OpenAI Codex can plan a change, edit your files, and run the tests you need. MCP servers extend what it can see and touch beyond the repo: things like your issue tracker, current documentation, a browser, and the apps your business runs on. Zapier MCP gives Codex managed OAuth across apps and raw API passthrough for major apps in one command, with a free plan to start. It's the best place to start, and you can pair it with GitHub, Context7, and P..."
-    },
-    {
-      "titulo": "The key in the screenshot: one pasted credential, one very long week",
-      "link": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T20:22:34+00:00",
-      "extracto": "External secrets let you keep credentials in a vault and have n8n pull them in when a workflow runs, instead of storing the values inside n8n. This post starts with one leaked key, then adds three fixes, one layer at a time: an external vault, a vault shared with one"
-    },
-    {
-      "titulo": "Career Visibility Report by Trove",
-      "link": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T15:24:01+00:00",
-      "extracto": "See what AI tells people about you for free Discussion | Link"
-    },
-    {
-      "titulo": "Solid",
-      "link": "https://www.producthunt.com/products/solid-3",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T20:24:48+00:00",
-      "extracto": "Autonomymaxxing your business. Discussion | Link"
-    },
-    {
-      "titulo": "Nano Banana 3",
-      "link": "https://www.producthunt.com/products/nano-banana-3-6",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T17:04:50+00:00",
-      "extracto": "Google's image model with 8K output, transparency and layers Discussion | Link"
-    },
-    {
-      "titulo": "Cora by Canva",
-      "link": "https://www.producthunt.com/products/canva",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T21:09:47+00:00",
-      "extracto": "Canva's AI agent that builds whole projects, fully editable Discussion | Link"
-    },
     {
       "titulo": "Termi",
       "link": "https://www.producthunt.com/products/termi-3",
@@ -14439,6 +14127,318 @@
       "categoria": "dxw",
       "fecha": "2026-12-30T06:55:00+00:00",
       "extracto": "South Korea's Channel Corporation Unveils Personal AI Assistant 'MOMO,' Pursues Integration with 9 Companies BigGo Finance"
+    },
+    {
+      "titulo": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "fuente": "Hugging Face Blog",
+      "categoria": "releases",
+      "fecha": "2026-12-30T00:00:00+00:00",
+      "extracto": ""
+    },
+    {
+      "titulo": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-31T19:27:58+00:00",
+      "extracto": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "titulo": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2026-12-31T18:30:00+00:00",
+      "extracto": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "titulo": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2026-12-31T12:00:00+00:00",
+      "extracto": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [ ]"
+    },
+    {
+      "titulo": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "fuente": "Ahead of AI (Raschka)",
+      "categoria": "business",
+      "fecha": "2026-12-31T12:06:14+00:00",
+      "extracto": "A (Mostly) Technical Recap of 2026 s AI Highlights and My Predictions for 2027"
+    },
+    {
+      "titulo": "Comunicación, adaptación e inteligencia artificial: las habilidades que buscan las empresas - Crónica del Quindio",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkNIbEN0VlBGWklvSG1ZSXNXd1I3RWUteE93a0t1a211NF9wRkhDNXc5UWlMVzVSMjN3aUFSaUJEOHdHTFFUSGJhRzhWMWNiTFphc2lhZ3JEeC1QV0oxSndyM2NTUVIzWU5KOERLeEh4SS1DS1BGSXlBYWpEUjA5RGFSVEVGNklONVZPN1lnTmVZUHl5cXc?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T16:14:24+00:00",
+      "extracto": "Comunicación, adaptación e inteligencia artificial: las habilidades que buscan las empresas Crónica del Quindio"
+    },
+    {
+      "titulo": "La inteligencia artificial como aliada del pequeño comercio: cómo mejorar la presencia digital sin grandes inversiones - La Vanguardia",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTEd0QmszRG9iYm1jMnNIYkZvSlNmdnRLMmdTUXlVSzJQOXBhbXJrR1BoYVdOdUFmbjdwampLMnJXdC1fc0RZYllXakl4bHZYaDZfQmtTNU5kajFFTFJCaW9fRzhIcV91d2dYMFpiUlNCN09tSjBlUFU5cjBLWlRMYjZnRy1XekFEc2Z1ZjAxME1BRUl4bFFZVWVOVGN6WkdUOV93SC1RNThLc1NQdnhublFlaC1CRjRITndKb1hmTlNaZVhGYngydm5ZU2hzY0czODR4NU1FUUJQVEl6aTZWbTFfcHdSTnNtUjNPZU1FTGVGYkhRMDMwZ0RNVkhnUXg0dTJRdjhRZDMzQjRWRXpmdTRhdWlSdFBmYWxod9IBogJBVV95cUxPMXJEc1lCNlZFNEVMbEl5Z2NKZkNYYzV4bGFwaUJfU0Qya2NDbW5GdFVuWXpheUgtNEoxQlAyUW5kbXpPRnV2VHpicjVhZkR2N3pPWFFiR1RycHZTNDViRlBMeGRxUFNCWXh1d1VJTXBvanJsNDJSOGlYRklaUW5abDBiclBqVU53d0NVU2ZOZ28tQVRHaG1jSFZoNmUxd3ZMQ3h1TG1vcFc2elFDWEgyT0hCaVdmMVY0MG11azJIcld0eVIxVC1kaTFKTVdfSHNDU241SHpWMm52Nnd2YU80OGd5Y280ckh3T2VBMHhxbjB0V2FibkdKWVB6T3JMTjRoVEhJRWdMUHBqUWtLNWxJMUJud3FJY2ZXUGpMMVdlVXYtZw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T05:00:00+00:00",
+      "extracto": "La inteligencia artificial como aliada del pequeño comercio: cómo mejorar la presencia digital sin grandes inversiones La Vanguardia"
+    },
+    {
+      "titulo": "La IA en 2027 pone a prueba la adaptación empresarial - La Ecuación Digital",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHRFcWJaaFhlbTdMUDdvVTh5dUJjdHNMSDRSLXhFeWNzZGFkLWNOWFd5Y3JnLVdqMHRNN0JRcUt0d0ZMaEoycXp6U01ibEl1eUNxV2FkSkJ6TUlkU3hzUDk0dGxtakk5S1hyc0dicjlDY2ZwdEtPY1V1cW40dkJxd0VRalFua2tpbEQtY3lsTGo2cmIyUjZfUFFSLWhEMlNlOXljM3g5SQ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T11:40:20+00:00",
+      "extracto": "La IA en 2027 pone a prueba la adaptación empresarial La Ecuación Digital"
+    },
+    {
+      "titulo": "¿Cuáles serán los retos en IA de las empresas panameñas en 2027? - La Web de la Salud",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUhHRFgtai1vTkRPcFlFNzU2NkFERUtxbWN2aElrLWhEWUZDOWhLaXVMaFVyOV9HUjFtLXJZaDhQVzhRdnFrTFM4VGc4TXQxTl9OY0ZZeGRTeWpxSVp6LUNvVUR6ZTE2MnpvYjdwLV91OFYzZ2V4LXhReGhOYk5WOVlEQjFmaUtQYkJiWC1oY1dKUHNS?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T14:05:55+00:00",
+      "extracto": "¿Cuáles serán los retos en IA de las empresas panameñas en 2027? La Web de la Salud"
+    },
+    {
+      "titulo": "MBA UACh invita a su tradicional Summer Business School 2027: “La empresa en la era de la inteligencia artificial” - Universidad Austral de Chile",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMXlqbkM5TEw2ZU9OQm80RUhFQ1gxWllCdGVCSEIzWGJnSkVzN2RVazhfMUlVangwSjl6QWJvbHpHcVU2VnF0X1dBSWZuY09JNF9KMDV1a3RQMUNtOTM1YnFMazAtMmotb21KTURZZFJKb09EY2RDR05hbkNJZVJYVXNpTkJNcTh5Mk02X3RVMjFRSk93Nnl5NVhXWHpweG82VV9LWGl4dnJxMkVNc0FTVG13OFR3aVUwcFFnc1lfRFpkazdwWVhzbmRtUDYwRWlj?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T14:36:42+00:00",
+      "extracto": "MBA UACh invita a su tradicional Summer Business School 2027: “La empresa en la era de la inteligencia artificial” Universidad Austral de Chile"
+    },
+    {
+      "titulo": "Impacto de la inteligencia artificial: avances y retos para 2027 - Marketing4eCommerce México",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGxkZjQyeDlWTEhhSzJzWDEwVDVYT3JkTFVTNDcyTnVKRlNfeC03YkdmWno4NDFaYW1hVGt1aWNSZGppSGkwbkZWOVNtUHJnaUxabG83ZkJXb3EzYzMxRUxuZkxub211TXFJUnJ4bDlCb0VZWXBLdGNPcmhjTzBLNHM2ZG5MMFVtSFE?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T15:44:35+00:00",
+      "extracto": "Impacto de la inteligencia artificial: avances y retos para 2027 Marketing4eCommerce México"
+    },
+    {
+      "titulo": "Adobe pierde 78.000 millones en Bolsa por la IA mientras ingresa más - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVJuT1c3NVJJN185Mm5HMVZGVDluZDVuX1FfTXluR0dsOERjeG1uVlJlX2dTRU5WU0VxNnV6XzdkMUNDZDBoczRjZ1FPYmI4dnM4aWZ3OVJqbGJ3Wjd0dllaeXcyVUJBc09KSG9SUEZHWUJ0VzRQQVNFZGFDNVlibEhtX0ktYnRKanc?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T16:01:06+00:00",
+      "extracto": "Adobe pierde 78.000 millones en Bolsa por la IA mientras ingresa más Pasquale Pillitteri"
+    },
+    {
+      "titulo": "Inteligencia artificial e influencers: así cambiará la publicidad en internet durante 2027 - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRzgwT3h1TXRNeVdMeUpqWFdteW50R3NvRmRSQlhDZmZodFFJTVBoX3o5eHV0S1l5aTFhbFVCY0N4bklnZWQwVm5pcktteV9HTjNWR3RwUDMyeDRHeUw1dWl5YTNXdzRqX2kwc1NyemhDcnFBZ2w0UFltRkswSjR4NERSdm82aXZPQ3R6OHRYZXRFbkxFa0Rpalg2QnpfOG9UNHJaNTJxeER2SlBCOVdtOWNobmp1YlN3V0xVV1d0MDhnd0xsYVNRc3Fpa9IB5gFBVV95cUxOekk1MWZxSVJKRzdxaHhwVmp0RS1GV1VMOFgtR2VLbDBfODdzRkNtcDk3MEFQblk0Z0UxX0ZOcTA2RjA1QTBmMjBpV3ctV0ZyUzE1bDFLLVV3NnludmNxVXBOTE1zX090TzhFYzYzZ0h6alJGWE5jdHo0bFp4REgxLUlmMmRZdnJmOGdPZ3I4aWZWZmhCMV8yRnlOYWRBWlhDY2w5T1BzUW9TZm9naGRyYTF0cWRPcGJ4RlFYRXlRQTkxZDNoZVplRUVLb2RTWVNtQ1Y1bWc1NzhQUjFHY2FyM1pkZ05VQQ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T00:33:00+00:00",
+      "extracto": "Inteligencia artificial e influencers: así cambiará la publicidad en internet durante 2027 Infobae"
+    },
+    {
+      "titulo": "IA y empleo: una ganancia que hay que saber cómo usar - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSUVDcmhoUjRURmhOR3JxckJXa0RxY2NDUm14d0FxRGhkajJBMmM3dUFzMEMwUURUdnVpck1vR0owS3FYSXNiaElzMEU0WThPWHFwRmFNanJfbWlqQVZsOFMwbGhMa0lkWGJQblRLeGFMbm5jLXIwOXQ2S1dwbkQ4RmloYkFQQUViRHJ0dldfWHg4UFBIcjhRZ1N5TUfSAbcBQVVfeXFMTlRSVjNDZTMwZDdpeDJEeV9acXFBMlkyMFlFcExsZ0pEUFJpazJrRWNJYnJKbDBpX1gwaTZtZ0NIRHVQNERhdGlzMnBFTm4zRFJ6MUVTSmFKYkhzcnlKU1pDOEZRYklWeWNyMlRUTjlGRDFLQ2xhQjVNWUVvX2tmMTRYWG5zWld0bDRpaTJ5RjJkMllYSzFneUdHNzBEWl9RZVhNdUl4b0tvS2dDMTUxTHNSLXlySFdn?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T05:29:00+00:00",
+      "extracto": "IA y empleo: una ganancia que hay que saber cómo usar Infobae"
+    },
+    {
+      "titulo": "Marketing: por qué la inteligencia artificial devuelve el protagonismo al criterio humano y a la reputación - MisionesOnline",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEb0lrVU5kUDVMSC1WMkhlUTlTbWwtQWpqTVd2TmhrZTRlSFVBYTZ2SWZZSFgyeUdXWElWaXRqMGlJSTlfdEs5cmlSNlhDOE1jWUtnM2E2SXZWNVhONHdzLTdPbHd5VlJEU2NxSl9ZLXZNSzZFM1FSRThCd19lbVk?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T19:23:02+00:00",
+      "extracto": "Marketing: por qué la inteligencia artificial devuelve el protagonismo al criterio humano y a la reputación MisionesOnline"
+    },
+    {
+      "titulo": "Wang (Meta): la IA superará a los humanos creando empresas - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTFBvc09uZ01DbmJ3U3RfS0Nkb2tTaWtrb0pMdmRETzh5S25YdDhHWVJGSGl3YW1QS0tpTnFGa1pLb2loQzV5S2RiRFQ3b2h4UTRMajl1c0hFMTJKWFlVSWUzMTF0MmFIRjBXa2JTN3pBWDQySzBRRWdHb0ZFUTBYM3VyTmVrV250M25mRzloaw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T11:45:32+00:00",
+      "extracto": "Wang (Meta): la IA superará a los humanos creando empresas El Ecosistema Startup"
+    },
+    {
+      "titulo": "Las cinco tendencias tecnológicas que marcarán 2027, según Capgemini: así cambiarán las empresas y la inteligencia artificial - Business Insider España",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYTJENXUzRzR6V2pPMXNTaHhIVG92Sndqb2FzeFpuRTV1NVZYb25mOEloU015U1FBU1RIYUptWHNBWUZzeU5GSlRYZ2QtXzFETWY4b3hLbTdJVThCSXRBRGppQ1ltd00xVERuUlFMTEFHdU9BQUEzLUEwdWlWUldhZVNpakdsTFVTUWlkTjd3Y2RieFM0Uy1VVi1GQ0Uzd2otNjVZNl9jSHkxbUhaMHlqUGdkUTVNVF9VS3dSUU1DcG55aVZJQjVzZ1FvUlJiMkU1eUZyaS1CZWdDZ0sxSmpQeFdMWWk3S19TVVAwaXprSmdONHRUUGJaa3hFc0x1MzNqZV9LR2ZR0gGLAkFVX3lxTE1EZWFkVjFjMnk5Q2g2NEljY1lsNzM4a08wZzFtczl6SEZUTlNDWTdIMjFLZWRGZ0hERTZQa3MtanZOLTZMV2VSRkg1NzFsTi15cENQOHItN3Jza1B3WGhXNXVRMG1mUnZqMVVORUxjUE1HNVlXZDBkTUZKZHhHanY4YV9RT2psMW1iYWFQbENSMk9qUEtXaklVNnZIbGtJaVU0QUtTMlA1dTkxbDBXTUZDaDBmdS1fYXlrdG1sXzZCcW9pTVF2SGNXT3J2RHpwbW5QMDY0T25uUjRSbjBjdnR5eTBXSlplQ0tTMktsZEJRSllZZ0FPRTBhOVo3bmhhM1VVOWcyNUJ0QmFJRQ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T05:30:00+00:00",
+      "extracto": "Las cinco tendencias tecnológicas que marcarán 2027, según Capgemini: así cambiarán las empresas y la inteligencia artificial Business Insider España"
+    },
+    {
+      "titulo": "2026: el año en que la inteligencia artificial tuvo que empezar a rendir cuentas - Tierramarillano",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNektnTmF6d1Y1bUdqT2tDU21VZ3NCODhuM1Y0SXRoOGNybGVKbG1Na25raG54NV9vYjE2dFlURVJRUmJMMXN2Sl9rYXdKOGoyd3ZZdXViaWt6X1Z3THh6bUxPRjVRTE9DYU5Ld2FXelppNkNaRTVnaEFGZ1dVMUVZbWJGMGpraFlQQmVhaW5FMmtoM1lHTTF4NDBDeGY5MVFfR25kVWtsczg5WVVrZXVFY1g4X3QxNXNuTlE?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T13:06:56+00:00",
+      "extracto": "2026: el año en que la inteligencia artificial tuvo que empezar a rendir cuentas Tierramarillano"
+    },
+    {
+      "titulo": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-31T15:30:29+00:00",
+      "extracto": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own Los Angeles Times"
+    },
+    {
+      "titulo": "Nvidia reveals that artificial intelligence is no longer just an experiment in retail: 91% of companies are already using or evaluating it - Revista Merca2.0",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUzJkcHItbWlHUTZxbjd6c3RMdV9nckdNek5sbVFfVjFNNkYyVXB2ekl0RHFZQWtkVy1SUnhYd1Y4TkpOaWl1TWkwa21WbnNsak0yQzhTVEVscmtfalBiQW5yaEJaX09ldkhTRC02WWt1bWRDZWtxWlVfTGd3OHh5TEticGpiRl9uS2dxc1RXd2JTU1B1SjFZSS03aTNKWTJjTG44Ymp5bnVlblhsbm1iS0FyZ0MxR3A5RWFFOGRFTGlWUmJsVXRTeE5OR0toaC10UjlCRkw5QVk2RFExQkxMWC11MDBRM3AteUJmWGh5eTZnclk?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-31T09:52:24+00:00",
+      "extracto": "Nvidia reveals that artificial intelligence is no longer just an experiment in retail: 91% of companies are already using or evaluating it Revista Merca2.0"
+    },
+    {
+      "titulo": "10 industries to watch in 2027 as the global economy transforms - Ticker News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmpwaUh4Zko4SkFsZUQyQ2NGWmJ1b1F0RnY5amtxaDRKaElqS2ZZVG1qYVJiLWJLVndmLURmNkZGUkZreXJWeXhXalJHRG15TUpWX1doUTBiWXZxaDNSUE5JN3VwX3VvV2FaSkpsTnV1cDVTaEpXOFd1dnF3dW9xY2VxNWMzQU9PTXhuQXVQRQ?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-31T00:24:12+00:00",
+      "extracto": "10 industries to watch in 2027 as the global economy transforms Ticker News"
+    },
+    {
+      "titulo": "Beyond Artificial Intelligence: Are Humans Becoming Less Intelligent In The Age Of AI? - BusinessToday Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUVIzV1ZMbF9JdW9PbUR3aGdaeElGcnhVYmZ6THlGc0V5T3Roc1dVNWg5a1BMWTVCeDVhb3pQaGtybEVab3lISE1hbVA4aHd2MkVsVFVsalJUNkpIa0U4YWY2Nk9kYXJXQ2hKT1BhR01ieWFmLVdWcldBNU4tRkI3RHJVS3ZoNXctaFZ1d1haMmV2cmJ1VlNEOFpuN2ZtS1cxckFWSi1TUmtEaG1EcVFISXVUdWRCNEd3SkNQb1VHdjhqQk9tUmtPaA?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-31T06:20:45+00:00",
+      "extracto": "Beyond Artificial Intelligence: Are Humans Becoming Less Intelligent In The Age Of AI? BusinessToday Malaysia"
+    },
+    {
+      "titulo": "AI intelligence demand to rise sharply as token costs fall: Google exec - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPODZEcXk4MEplTWVxSVpIZlVxOHlCeDlBX1FEaWxBRDlGUHMxYjRkNC0yc2hiOXFaSk1aeDUzdGhTTmh0ZU1SdktWVWNfSUh5R3N5ZTR2ZlQ4dkxUM2QxV1N5UFpraWtXTW04d1ZHeDNCS1M1Z2xsOEJEVjY4MWFCZGlldlhhTFdPai1Rd285TnJxc05QVlNlclcxRXFlRW1Va1R1ZTgxdTloNGppUFNJNFlUX2xqMUxaa2V5bmN0LU5xQWlraHB5ZGFuLXJLaDN2bUtoWmVsTFpTbThqdnRBU3J3Q1RKclFTbVBBZnBPUHfSAfYBQVVfeXFMTnhpR29LSmhtTzNXaElQMnFaUUpMUTNkVW5NVFlNNUd2R3YzS2RPQzA5NHkzMGphRzZvQ2JDbnNrLXBsZVIybWFBd1F0OXpHR0lKRFRaT2hFaGhKYWo3bUFBaFI1Nl9XN2x1VkJwRktSNnRUMC0xWE5BNlV2T01WSURlcjdrUVVfakJZeUJqcEVlYXp6WXJpeUhqanY4UTI1MjF4TkE4cGtKYWRsQV9tNElsaFhUdlJBbTIxcGRKX1pFcW84a3g1WGl3YVFQTHNUS3hFakg0UkhRS2xncHB4MG52UW5NVnQ1RTUtMVlCVHRtcExoOUln?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-31T18:14:00+00:00",
+      "extracto": "AI intelligence demand to rise sharply as token costs fall: Google exec Business Standard"
+    },
+    {
+      "titulo": "Google New Year's Day 2027 Doodle",
+      "link": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T19:02:00+00:00",
+      "extracto": "Here is the New Year's Day 2027 Google Doodle that will go live on Google.com when the calendar flips over from 2026 to 2027. We already covered the Google New Year's Eve 2026 Doodle and here is the New Year's Day 2027 Google Doodle."
+    },
+    {
+      "titulo": "Daily Search Forum Recap: December 31, 2026",
+      "link": "https://www.seroundtable.com/recap-12-31-2026-42880.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T15:00:00+00:00",
+      "extracto": "Here is a recap of what happened in the search forums today..."
+    },
+    {
+      "titulo": "Google's John Mueller On Removing AI Content From Your Web Site",
+      "link": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:51:00+00:00",
+      "extracto": "John Mueller from Google provided advice on removing AI-generated content from your website. This was in response to a site that posted over 100,000 AI-generated pages and then began removing the content."
+    },
+    {
+      "titulo": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "link": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:41:00+00:00",
+      "extracto": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.\""
+    },
+    {
+      "titulo": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
+      "link": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:35:00+00:00",
+      "extracto": "OpenAI seems to be copying Google's new AI referrer URL, which is only shown in the Google UK search results. These are shown in the ChatGPT search results, which may imply OpenAI is still copying Google's Search results."
+    },
+    {
+      "titulo": "What We're Watching & Reading At The Search Engine Roundtable - 2026 Edition",
+      "link": "https://www.seroundtable.com/what-were-watching-reading-42853.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:31:00+00:00",
+      "extracto": "I've already shared who in the search community we are citing the most often, but beyond that, I wanted to share the websites and sources we are reading and sharing the most across the Search Engine Roundtable in 2026. Most of this content goes not just into stories I cover here but also the daily recaps I put together, which are the most comprehensive daily search marketing newsletter out there - so subscribe."
+    },
+    {
+      "titulo": "Top Contributors To The Search Engine Roundtable In 2026",
+      "link": "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:21:00+00:00",
+      "extracto": "The Search Engine Roundtable is made up of what you, the search community, are talking about. What are you, the search community, noticing in the search results, whether it be ranking changes, user interface changes, or beyond..."
+    },
+    {
+      "titulo": "Most Commented Search Engine Roundtable Articles - 2026 Edition",
+      "link": "https://www.seroundtable.com/most-commented-articles-2026-42851.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:11:00+00:00",
+      "extracto": "Here are the most popular articles on the Search Engine Roundtable by number of comments. In other words, these are the articles with the most comments posted in 2026."
+    },
+    {
+      "titulo": "Stem Fission by Meta",
+      "link": "https://www.producthunt.com/products/meta",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-30T12:14:35+00:00",
+      "extracto": "Split any song into vocals, drums, bass and the rest Discussion | Link"
+    },
+    {
+      "titulo": "0security",
+      "link": "https://www.producthunt.com/products/0security",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-30T17:01:50+00:00",
+      "extracto": "Open source AI agents that find and fix security holes Discussion | Link"
+    },
+    {
+      "titulo": "Unsloth Creative Studio",
+      "link": "https://www.producthunt.com/products/unsloth",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T04:02:02+00:00",
+      "extracto": "Create images, video and audio with local AI Discussion | Link"
+    },
+    {
+      "titulo": "blood-dav",
+      "link": "https://www.producthunt.com/products/blood-dav",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-30T13:38:47+00:00",
+      "extracto": "WebDAV in one binary. Written in Blood. Discussion | Link"
+    },
+    {
+      "titulo": "ConvoZen Highlights Multilingual AI Voice Agent Growth in India - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2VNNG5lRzc5MlBRaGFmS1FHVW5Va3VQODVONGdxMFp5bGJ2M2dxUlE2R0RwYUcxNG9tZ3Q1VlhnNnpxQWx1NzNnQWdobVhucUo3UndhRUJxRUVVT2lnRzB0aGhrYXFOR0FOUlBLUllDT0c5ZlRfQ1hPUVV1Mm1BdlZ1RGFTYlB1MXNIS1paMW5zVWVJbVdwcTB0UlVBVjdXbjNsUtIBqgFBVV95cUxQZ2JQX2Y3MHVHMjdHeU9xZWpyUVF4SXFuZjRCdmY1NVpNc2trd1FBbU5Vd2NPUm1CVnhfY2FPeHRvZW92dHpPV2VJWWR1a1BqLW14dnp0MGJPQkNidFNOTDVYUHg2N2d4VE0xcFBNU1FPUDU2SmoyLXZGbWFVcGFkMmRhQy1XWkZlVzVDQXlGYTFvS212SFYzM243Rk1sNnUtUUwwOS1tTGxvQQ?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:04:38+00:00",
+      "extracto": "ConvoZen Highlights Multilingual AI Voice Agent Growth in India TheWire.in"
+    },
+    {
+      "titulo": "Design the Planet Launches AI Search Visibility Services for Regional Businesses - KTBS 3",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaEFrVVpZMlc2VE1wMFBSRmNJakdKQ3ZMejFqaHVWeVNNb0NwMWJ4aEhCM0cxZ3JJZEpPN2dBVjR0amV1NjcxeWRWZHV3bHhlakpNNkhBMGVvQXRHMFNmakZIQ1ZodUIyN2xnclhYSjBzQkY2ek9wVHpRMUp5MTBCbTFGRTB1cG1pMlVDSi1FM2I3dFY4ajNfM1NwNkpTTEhxUWtmQkNEUmhsUGhxVzVhc3FkbllNU3F3Zkh5YjBIOUhIMGNZdnNnSnJxNXZFRXgtaHhMeGk3WEl5czJ6TGVMTk85dks1dFluajN6Z2tfem5YLTBaeVNNNUNNUFNoMHFtRFdiakdjS2d4dFBQRUQw?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T02:38:06+00:00",
+      "extracto": "Design the Planet Launches AI Search Visibility Services for Regional Businesses KTBS 3"
+    },
+    {
+      "titulo": "AI search visibility audit services: what to buy - ContentGrip",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfNjh1VmNzUW5QU05QT2xqel9BVWVLckJYVDVfMW1jNUpVc3VybmRQSWJGd0t4VWRTckdrbXVUUktBOWpCLTRsdFFRX1p5X0hiczE5b19ZVlVtSFRTU3VSZlNlNGpEUWQtd1N1M3JHa3llQQ?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T12:49:25+00:00",
+      "extracto": "AI search visibility audit services: what to buy ContentGrip"
+    },
+    {
+      "titulo": "Design the Planet Launches AI Search Visibility Services for Regional Businesses - Northeast Mississippi Daily Journal",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNa00xZG1fV1JYM25BTHJ6YlBrUEQ3MFk4QW9UUjh2VkUyc29iYjBHQ1FoanlqUkVvRGdBNUxvajMxUlI5WkhpNVpRLVd0SGxpb0ZHNEVkVmF5d3ZuLUlUX2hYazJULTdobHFFXzctTWdwN3FNVDUwZFIyOEV5ZHYzenZNRlpncHJ5NkdydWxjLURhTUd6WWNnZVUtdWJZYjlvRE5YSC1lT0VuMENKOXdCdXRaSG1yNUpQR2xYSW9wZFVhNlJjclRRQldqQndBTkdfVi1pVWNQN0VIcm40N0ttRkwxV204cnQwRFlFbmFZX0dhclBjR3o4cS0xeVR0Y1pITlhUclE1R3FBSHlvMzNmbDQwdU0?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T02:38:06+00:00",
+      "extracto": "Design the Planet Launches AI Search Visibility Services for Regional Businesses Northeast Mississippi Daily Journal"
     }
   ]
 }
