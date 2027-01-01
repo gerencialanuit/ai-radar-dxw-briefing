@@ -1,80 +1,5 @@
 {
   "vistos": [
-    "29d881ac6189eb1d",
-    "66c3d611f0def7a7",
-    "25629edb03aa1382",
-    "1bea0156f7642239",
-    "c1ef8c1715ffda79",
-    "d3c75a03d8b36176",
-    "736ec04c41408deb",
-    "a6701d5c1bbb4474",
-    "a33e351efbacfa0f",
-    "144960c34a588c08",
-    "db160dd2bc157b30",
-    "e475ba27959ba429",
-    "81e0d67d5d33b48a",
-    "33f4220201ec6cf6",
-    "2270336de3b47afe",
-    "e5c7176d757686be",
-    "7ef7bf50a7f4d8a1",
-    "8e5ea471341976bc",
-    "c341395a89ecb1cf",
-    "42c55a701a151259",
-    "7e7d9a4311c56756",
-    "cf65c0ba077dc733",
-    "6f7380fe255fa395",
-    "f0d052c1100154a4",
-    "221e71971f95cc39",
-    "e64378160934ce7f",
-    "5573e2363bf00edf",
-    "3fe712023b83ccda",
-    "31275dd69788da01",
-    "ef8b1292aee30116",
-    "a32ab49de743a50c",
-    "19d35d0a3b73355f",
-    "96c48dde8e58e01b",
-    "d0459b38ad4ee989",
-    "87e49fd6a34f829b",
-    "8f1295214e748ba8",
-    "955595aa83138386",
-    "51b404458f2d390e",
-    "4803b32a7e5033e5",
-    "9bd3d20edde1a39c",
-    "55a152ff8136a258",
-    "4bb4d1b14ebdfde6",
-    "c779fd0a30cfb75e",
-    "9daf84b5ef281ec8",
-    "7e39879dea5f94c5",
-    "cd47fd521dc8ae1e",
-    "80d302cf9ae187e1",
-    "21dc6a47f7b28b18",
-    "9c7d1b151ccf3b98",
-    "a4f8a3662d2801ae",
-    "5b0eb9d072b1992f",
-    "ad091af08125326b",
-    "a8dc02bfd046c9eb",
-    "06cab448fed74895",
-    "613dfec954427e4a",
-    "d0d7109705b71559",
-    "0947c2b905f8a993",
-    "32424daf2141fb53",
-    "a1a0d0f62982deca",
-    "d4259eeed3d3426d",
-    "951746c9ddf9eebe",
-    "312f2843d4b465c5",
-    "0eac9d706bb21c71",
-    "c66b86339e0a705d",
-    "b8303984a0b30f79",
-    "fa2162b51e42d559",
-    "f22b105dc1e46473",
-    "ec890d9a123c7e44",
-    "b49d49ce7d6d33a6",
-    "8a4614acbdf6e30c",
-    "5de4fc0c26989a9d",
-    "c18597ca5e2ea80f",
-    "1c11f1e2d7b8bfd7",
-    "3ff72e3ebd46f2e8",
-    "d3be06ea4a0667f5",
     "ad72b5bbe3d5bb49",
     "b76aa8f48b7e5502",
     "22dd475d8b43f784",
@@ -1999,445 +1924,84 @@
     "2020eaa2a29ba64a",
     "dacf79a4ac45557d",
     "28d7aac09f31cd1e",
-    "8b00c679c7a3e4ac"
+    "8b00c679c7a3e4ac",
+    "89adc334bc4eafd1",
+    "ef9969498a73e3cd",
+    "db7066ebd75866c2",
+    "8390f0c278bf730c",
+    "29cf55c145f8ab46",
+    "9817c7403799b158",
+    "a0a8d0eb19650056",
+    "e494aba2ed05c324",
+    "b9e991443f396415",
+    "f97381ab2eb36f32",
+    "a9f7da27b70c3f56",
+    "f1964a0c26c821b4",
+    "c8e04cb381f86351",
+    "aabd8fa2ed216521",
+    "0510ad4d086d660e",
+    "95c317556b2e5fe8",
+    "007bd245166aa2aa",
+    "ed8f1768d3e4fe87",
+    "cf242a53bc2fad0a",
+    "30dc8abc5bbeb8f1",
+    "c67ab5ce6b491626",
+    "97de32776c41dc98",
+    "236f11bcd0b939ba",
+    "bee8ceb204501bcd",
+    "c47f2f3a8f36f969",
+    "f88124296d9f3fe1",
+    "d33aa77a08326bb0",
+    "439cc48bb1efce40",
+    "56a9e6450e24c280",
+    "d3949134ac03919d",
+    "25b283b69f4a065b",
+    "edfdaa8f15e85a10",
+    "623a897356fbd3e8",
+    "c94a202836f4cefd",
+    "148467c408199287",
+    "6167bdfbf27647d5",
+    "dbc11b3cdffb3a2d",
+    "42607996b67c2fcb",
+    "1c04893fe334e819",
+    "3c175247f78faedd",
+    "41d787979f598113",
+    "938a1e5491feecf2",
+    "c4ed1669cd49b0e8",
+    "a60723a3a3ca6cfb",
+    "8650fda0c383c8cb",
+    "daad8b530c2917ab",
+    "9bd9626e4efd46a7",
+    "db8b64e93b7a2b09",
+    "3d5a3a3330ef98ad",
+    "56f4307a196ecbf5",
+    "31812d3b63171aef",
+    "a146b00fed241572",
+    "422dfdf15fc780a2",
+    "76f22447f0ee8fc8",
+    "59ee117bb31884a2",
+    "5ed6247403ebb6bc",
+    "7dc5a7bb11f4e44a",
+    "ef65d513dee3c2ac",
+    "040368f00e5da979",
+    "2f4dce7127f4bcbe",
+    "2dc8b93ba4761998",
+    "53ed94b26ebbf161",
+    "14bd95abd76bb06e",
+    "5c10cfcc60241515",
+    "b2d14a7ec6d7763c",
+    "328b37e6e94724e0",
+    "44cfb658099b92f3",
+    "e3a110ddee3e39c1",
+    "64ddfc9d9f91bd08",
+    "0d1959b800d35599",
+    "3d27f997ab92e058",
+    "19ce988c329bb297",
+    "a1c230fad7d0dedd",
+    "046d2844f37fc14e",
+    "16092bb8c8b2ffce"
   ],
   "archivo": [
-    {
-      "titulo": "The role of voice AI and crypto payments in tomorrow’s small business - finchannel",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3kyVjJHNC1MZUEteko2SjgzdzN2WURvdXZqRGNUaGRRZjc5UVZfMVVORGJnWUhKbXdwLTF0Rk9vUnpBajJFQ29VODBoU1VCWVZFaFZHYUZhZnFuRXdRX05uMzhqcHFpTTNFeDdzNG9SWkQ4Q2ozNjktTTZ6MF9rYTJwX1c0cmhjb3dqUjFCSHU2RFFlX3Z2dGhmdW9YY0pTMFZlVUtHdVhmVWJZeGl6My11T3A?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T00:06:57+00:00",
-      "extracto": "The role of voice AI and crypto payments in tomorrow’s small business finchannel"
-    },
-    {
-      "titulo": "Kardome gives developers on-device voice AI with contextual awareness - Techzine Global",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWtNWEdXb214TGo4TlNiR2tKWndkZnFWVmVMTmt3M2hQX1R5TmhaVHUydVI5Yk9VRVNsVjNXOUdXM3drZXVXazlFajJLMFkwZlJQdVBob0JuTnlxR1gwcWNrdXZBYzNUemRZU1RhUy1zV1VxTVVfU1BhQmlYbVY3cVdreHRPSDE4ejFpSnlUcXRMZVdoRGtuSk52RjZyV3c?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T12:49:52+00:00",
-      "extracto": "Kardome gives developers on-device voice AI with contextual awareness Techzine Global"
-    },
-    {
-      "titulo": "Vocalbeats.AI Introduces Owll Agent on Mac, Turning Meeting Knowledge into Actionable Work - Macau Business",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWRNOHhXZXg2Wk52SDB5cjhqTTh0Y21WOUtZN3RLbE1rZDBweVUzWW5FNHNld01IV01WNWhGR2Z0azJtYXZ6dU9CaEVJSmVQaG5pYTZpSThVT25tZzhrZXBCSzlnYkFxQnZSU3JBUGpfT2tad1J2VVRNQjg3YURQS181TWV3WkFYbXRNc0h5a3l6QzhfclZYOVVRMWc2RGtFWW5nLXNFMjFQZ2tMak5VaDJSWGl6Z00?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-12-10T02:45:58+00:00",
-      "extracto": "Vocalbeats.AI Introduces Owll Agent on Mac, Turning Meeting Knowledge into Actionable Work Macau Business"
-    },
-    {
-      "titulo": "RingCentral Deepens BT Partnership to Put Agentic Voice AI to Work for UK Businesses - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFhIcnVNeXo2QXR0NXRLc3hGbmRSQTZ6X0NOWUwzTzY0b3hLTVVDc1NBci1xSVYxTjNDV3BWVGZrT0JEajZCckRLZ1ZtMGN3WF9ISmtuWHdCdkpESDJwS1UzQ1NHWlk5V05BaG5HRFR0ekNWVUlwMVF5anRyLUpmMmhEU0c3OUNtc2RNelNHNDNFTWs1MW9rWnFLNUYyYlR1TmVxeA?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T13:00:00+00:00",
-      "extracto": "RingCentral Deepens BT Partnership to Put Agentic Voice AI to Work for UK Businesses Yahoo Finance"
-    },
-    {
-      "titulo": "OpenAI, Microsoft, and Nvidia initiative for AI agent interoperability - Techzine Global",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRFpUNFFHSW5wNjlhOGhETnBLQk1oOUVsTlRsdlRQRVJtYWNreE5xajRFaGlJV2U0UklhLUF6eThZOXJya21qS18xbkI5WnZJUHpJU3VZcmxNSGM2cm5aQkkwVlpna1doR0oycm42Nk5Ma0Z1ZGp2Rjk2RUc5dXBIX01DWWtDX0J2aXV1YjRYY0JkREMtbndON0kzT2FxWTA5Y3ZOQ0I5dmhmNERYd3BOV0wwZC0yWE9uenc?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T07:34:00+00:00",
-      "extracto": "OpenAI, Microsoft, and Nvidia initiative for AI agent interoperability Techzine Global"
-    },
-    {
-      "titulo": "Twilio predicts voice & AI identity shifts by 2027 - IT Brief Australia",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWFBNHJ0RkxETkhtUDdTZ1BSRXpncndTdzRvTXgxc21uMVBEN21KSnJINHVBLWFSblZTYjZNZ2Y1b085Vk9RRE14ZUJRS0tWOHhqX3BEVWVWc2RycXFBVm5YWk1rOXJWUFRoSlNkaTRMZXVKM2VDZ29SaUNZajBOeHlSNA?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T04:06:06+00:00",
-      "extracto": "Twilio predicts voice & AI identity shifts by 2027 IT Brief Australia"
-    },
-    {
-      "titulo": "Outdoor projects lead home services project growth on Yelp as AI helps pros win more jobs - Yelp",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xakk2STVkaGllX1k1LW1hWWpEdjVmcVVQTEJvb2k1NGZJS1gwMEl1U29HTVR1RjJ6OG1oY19QU19WWnZEem1vdU1zSFBRUUVGVk5MU3FZbHJjOEsyclF6ekZGcDV0NXo4MnNySlNjZ2Y?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T14:50:46+00:00",
-      "extracto": "Outdoor projects lead home services project growth on Yelp as AI helps pros win more jobs Yelp"
-    },
-    {
-      "titulo": "ServMan Returns to Independent Ownership, Now as ServMan Pro - Kitsap Sun",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWZqY1YzYl93WDZkcUtEdS1jVzA0R3c3OTgxc3FaUDYtT0dhWEJkc2tTeUIyNzdtLVZWS25EUjZmVWxfQVlGOWNPOUNMZ3hJNm9WVlN6amdlbTQ2amw0VlhQVUFybmtZYi1uQkhfV3lXeGMyQmhXUk1IYnM4VTNtSXlOX29oODlyblc3b2M5WWViQlZoZmJCdWo4WnpqS2VtaUxVUTNZV29USE5vVWd2VTZ5MA?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T21:40:14+00:00",
-      "extracto": "ServMan Returns to Independent Ownership, Now as ServMan Pro Kitsap Sun"
-    },
-    {
-      "titulo": "KEYTO Group Launches Robotics and AI Initiative for Home Services - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbllNa0VwdUdZeHMySDl5TnlTc2pIOHNYT2VGcEliNHVsMHFKOGpnSzhPeFU3aEFpWmg1RW9uSVNpZ1k2T2g5UlE4dHZwaVVQWXBGYWE0UW43UkRDd054QWY5bzZtSWxfd1FKVUQ3YjFiZENweVNvRUs5bFZaMG5ET1ZnZkFfTHRVMFBkWFhCUVlVS0U4dGxrdzVVbWFPMVlwVW9WbVkzTkU3VlNRSnRxLVZTV2kxME43d0lMVi1SaThySWNIY1E?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T07:35:00+00:00",
-      "extracto": "KEYTO Group Launches Robotics and AI Initiative for Home Services TradingView"
-    },
-    {
-      "titulo": "Catalina In-Home Services Partners with Marketing for the Future, LLC to Transform Its Digital Presence Through SEO, AEO, GEO, and PPC - Palm Beach Daily News",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMThWbkR2YXhOU1JOWVZ4RVM0VURaT2hyTDRBakIyQlBNX1lqUXAxNTROZk5nTzBhbzQwMWV0bkRYVFlYX1BoRnhSNHFheHJQYlRoQ3pUb2tTcG1rUk5neEFBRjhicEN4Yk0xN2xHNC14UXJQUnRGSVhKdE1oOC00Y1FMZE5BTG9KYWt5eXdwZmY1eEVNekw5M1BOWlFEbkIxMERnbDFsVlFnYWE5enpTcnNEc0FiRkJpU04zSHp0NVhhNVlmX01YWVltMzFMNWxNU2ozdXpJVGs2aFNKeWg0VTNzLW9GT3BiSmxsek0tWHdmdFJoUE5VRG5KbE8tdWxsNVh2Q05WUVRGR2lWQ09EdU9lLVpuS3YxanRMZzVR?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T00:47:03+00:00",
-      "extracto": "Catalina In-Home Services Partners with Marketing for the Future, LLC to Transform Its Digital Presence Through SEO, AEO, GEO, and PPC Palm Beach Daily News"
-    },
-    {
-      "titulo": "KEYTO Group launches KEYTO Robotics to explore the future of home services - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVWhZcWlqNHZZbmlSVDRPSVJweTVpVk9CZ2ZqdFFMcmFqR29vTGUzTFV4eG9mY0YwLVhwRlBYMGE0VFFLYmptT0xEYTRENTNfbDFIN0VPRGwxZG5FZTdWa0c3SUo1d1U5aVFESjU3djV0TklQNXJTelIxZ2ItYlYwUnNZYTBWM1hNME43c1VlcUVhdldfajJrOWV2RElUdEJ3bjJtb2RUeEdfaVVaUVNWVVR4MU9fQjJpOThfc0NKYmFmelJSbVoteGxWM1AyRVZsRVo3a1V4UQ?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T07:35:00+00:00",
-      "extracto": "KEYTO Group launches KEYTO Robotics to explore the future of home services TradingView"
-    },
-    {
-      "titulo": "netpulse AG Reveals New Measurement Findings on AI Search Visibility for Swiss Businesses - Detroit Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSzdCY3YwSzd3NXVSOTZ0TWc3eDZjM0Vwd29qMGRDTkdGUlFWOFBzMkhjYjhfNWNZcTNxZl8xTjRadktfTUhXTVB5YjNwbXFoT0M1bzVIbF9EYVhxQWdTUWR1cm9sbWhVOFZWd1hKUXNPdGRBSVkyOEtTWEhIY3pzVkJpNXFJUTR3SXdJblozaHFHTmxzUWlxOXV4OGpYbHppb1BVbWtUUEE2X1JwcnZ6ZkZsOXZTMFJHS1VMd05CSlV1RFpnOGphaXE2SHNoTVBodmRYQ2J3?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T15:53:05+00:00",
-      "extracto": "netpulse AG Reveals New Measurement Findings on AI Search Visibility for Swiss Businesses Detroit Free Press"
-    },
-    {
-      "titulo": "Cited Agencies Study Finds 69% of US Agencies Selling AI Search Visibility Are Never Named by AI - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdzhOdnpGNGJUb2NpMFB5cTVwU3NiRExYZExlRkxFMS0wYVludkdIX1pZcnNjVFdNRER1akJBdU1ibnVPR1JTUG9BRl9Nazc4blZqVjU3Qk02NWJmcFdCOHlyZ01VUl9UQmlXb0xHaVdfR2lYa0lsbDl4NmdPYkhJYTdoUmRVaHJsbDJsdkFpN0ExRXNHQkpPRHVPNUVuNHVnbTRFTGlBVEI3R3NuQzRsSUN1MHM4a1JOQTU2R21jQUZacjVILWxaQjNfVXJTWkdiZjFZUXZxTHhNRzQ4cU9EMw?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T13:55:09+00:00",
-      "extracto": "Cited Agencies Study Finds 69% of US Agencies Selling AI Search Visibility Are Never Named by AI USA Today"
-    },
-    {
-      "titulo": "PR Volt and OtterlyAI Partner to Connect Earned Media with AI Search Visibility - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZLXBTcTdWaVBtVlMxbEZjVU5SWWR5Z3hqd3NZUmVRNzV2c2NzNDJENlkyNWNEeFJpQ2lXdlBQMTExeUxMWjFlc3pIZlRfQ3d5Q3BXcnByYWJJS1FiY0RrdWFoMA?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T13:40:19+00:00",
-      "extracto": "PR Volt and OtterlyAI Partner to Connect Earned Media with AI Search Visibility StreetInsider"
-    },
-    {
-      "titulo": "netpulse AG Reveals New Measurement Findings on AI Search Visibility for Swiss Businesses - Indianola Independent Advocate",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNd2oxRGc2LXpqVWxkTkRDZDhMdUFXSC13SzBraVE4UlN5dkE4QWJVbTBRZTk0SHVYZFhVcE1CV3U5cGNHNEgxaGZ4d0FHNHZrTWthLWphWmZIdnd6RGRtQTVBNlRLTThGMnh4Ym4xM0dTTWdoYUhPS0NiMXREdG9FUEYyQ2VTbzR5N3NFaUxWSENvaFp6elZkY0psWDFRcUg4YWotUzdfYk9Jc05zQkYyaS1sRDBVZUZvYmFOWlBTeTlVd3M1Z0hzbGRTa2J2MnkzcWpRRlJLWkhOUlM3LVkyUllJQmc0WlN2Y3pwTEhLY0cyZEdlMXpaeUZ0SzZMMlBhbkRBTFZoNi13R0k1cXAxQ0JWdGhQcVdvWnFjV2I1aUtsSTJpTUE?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T21:02:18+00:00",
-      "extracto": "netpulse AG Reveals New Measurement Findings on AI Search Visibility for Swiss Businesses Indianola Independent Advocate"
-    },
-    {
-      "titulo": "Why Editorial Coverage Is Becoming Essential to AI Search Visibility - TechBullion",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObk1JejhMeDVwUWVfc2p1QTRJdFV1QldCSUg1dW1jek5jT21IMzZ5YWpnQ1hpeEk2V0xJbTIwY01JRUxURk1fTTlNaVphRTBIb2RHVGl1NzRzTEtYcVZyMUJlMHFSWWpDcGhpM2E2Wm1oNWxIM3BGNVFiRWR4TGl6SU80a0FtRlNuNl9oOTV0WEtYNF8yc25ybQ?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T06:34:50+00:00",
-      "extracto": "Why Editorial Coverage Is Becoming Essential to AI Search Visibility TechBullion"
-    },
-    {
-      "titulo": "Can ChatGPT Find Your Website? A Guide to AI Search Visibility - PC Tech Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXdfNmY1c1J0UlB3V2ktRmQycWo1allYY3R1dWo4cG8wUlUzcTlaMF82WkZYdkFnNUwxZkgxNzdvb3FjQ0pGMDEyVDlVZGVZY0FTQWFqZjdnV2RKNi1vT2IxcWFsalRzMFFGUkFYQ1lkUTMzZW1yV1VRc19mdVUzQ3U2MlJGOWtSc1U2ZXFQVGtqbmRNTkpDYTdBR0ZKQzBTQm1z?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-09T11:39:34+00:00",
-      "extracto": "Can ChatGPT Find Your Website? A Guide to AI Search Visibility PC Tech Magazine"
-    },
-    {
-      "titulo": "Climaty AI launches Climaty Pulse to track brand visibility in AI search - Campaign Middle East",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWVGMjdXRFRmS1M5MHRkZ25CWnB1R1dyT0d1bkVDMzZmWXR2UVFhQ2xPZWF0TUhtSlhNQXRIdjBaSHpJOC1Xd2hDVkRTQ0U5aEcyaU5UOVlFazZ2N0ZaZnNPejlwVjhVLThQTHY5WjdOTWR2WTU4U0NraHFjN19ZamJkdEM?oc=5",
-      "fuente": "GN — AEO / GEO / AI search",
-      "categoria": "dxw",
-      "fecha": "2026-12-08T11:00:22+00:00",
-      "extracto": "Climaty AI launches Climaty Pulse to track brand visibility in AI search Campaign Middle East"
-    },
-    {
-      "titulo": "What Happens When AI Plays Minecraft for a Month? | #chatgpt #gemini #claude",
-      "link": "https://www.youtube.com/watch?v=RKXUIGbAkqY",
-      "fuente": "Fact Casso",
-      "categoria": "youtube",
-      "fecha": "2026-12-08T07:39:40+00:00",
-      "extracto": "\"What Happens When AI Plays Minecraft for a Month?\" | #chatgpt #gemini #claude What happens when ChatGPT, Gemini, and ...",
-      "vistas": 459937,
-      "miniatura": "https://i.ytimg.com/vi/RKXUIGbAkqY/hqdefault.jpg"
-    },
-    {
-      "titulo": "ChatGPT vs Claude: Dart through Paris V2 #shorts",
-      "link": "https://www.youtube.com/watch?v=Xe8EAAI3Vb4",
-      "fuente": "Georg",
-      "categoria": "youtube",
-      "fecha": "2026-12-03T18:54:53+00:00",
-      "extracto": "Comment PARIS and I'll DM you the prompt + step-by-step guide Made with Seedance 2.5 on @higgsfield.ai #HiggsfieldCreator ...",
-      "vistas": 468514,
-      "miniatura": "https://i.ytimg.com/vi/Xe8EAAI3Vb4/hqdefault.jpg"
-    },
-    {
-      "titulo": "AI Cracked the Riemann Hypothesis? No One Understands It",
-      "link": "https://www.youtube.com/watch?v=3LFvIv5T_0c",
-      "fuente": "Juliandailys",
-      "categoria": "youtube",
-      "fecha": "2026-12-06T17:00:35+00:00",
-      "extracto": "Astrophysicist David Kipping says the new AI-built Lean proof of the Riemann hypothesis, a problem open since 1859, is so huge ...",
-      "vistas": 359661,
-      "miniatura": "https://i.ytimg.com/vi/3LFvIv5T_0c/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude got pushed into a forbidden room. Then it lied.",
-      "link": "https://www.youtube.com/watch?v=5tSqVOc1OYA",
-      "fuente": "Unprompted",
-      "categoria": "youtube",
-      "fecha": "2026-12-07T01:00:26+00:00",
-      "extracto": "A simulated house robot run by Claude was told to stay out of one room. The researchers pushed it in. Then its owner asked.",
-      "vistas": 377623,
-      "miniatura": "https://i.ytimg.com/vi/5tSqVOc1OYA/hqdefault.jpg"
-    },
-    {
-      "titulo": "RTX 3050 is 18% faster after hidden power limit removed",
-      "link": "https://www.youtube.com/watch?v=4HFtYMXnWt0",
-      "fuente": "Deadrig Gaming",
-      "categoria": "youtube",
-      "fecha": "2026-12-06T13:15:11+00:00",
-      "extracto": "Renowned overclocker SkatterBencher bypassed hidden power limit of RTX 3050 with the help of Claude AI and gained 18% ...",
-      "vistas": 440209,
-      "miniatura": "https://i.ytimg.com/vi/4HFtYMXnWt0/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude refuses to believe the other AI is AI",
-      "link": "https://www.youtube.com/watch?v=TpKDM0wmJZ0",
-      "fuente": "I had an idea",
-      "categoria": "youtube",
-      "fecha": "2026-12-04T06:05:37+00:00",
-      "extracto": "Nora says she's an AI. Claude would like to correct her. Nora by Nuance Labs. Claude by Anthropic. Claude's avatar and video ...",
-      "vistas": 449227,
-      "miniatura": "https://i.ytimg.com/vi/TpKDM0wmJZ0/hqdefault.jpg"
-    },
-    {
-      "titulo": "Cómo hacer un video que vende en 7 pasos (con Claude)",
-      "link": "https://www.youtube.com/watch?v=oQO_YOSn4ck",
-      "fuente": "GeroParrado",
-      "categoria": "youtube",
-      "fecha": "2026-12-03T13:21:35+00:00",
-      "extracto": "Grabarte con el celular y subirlo no alcanza: la gente pasa de largo en el primer segundo. Estos son los 7 pasos para que tu ...",
-      "vistas": 243197,
-      "miniatura": "https://i.ytimg.com/vi/oQO_YOSn4ck/hqdefault.jpg"
-    },
-    {
-      "titulo": "Nano Banana 3 Just Changed Claude Web Design Forever",
-      "link": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
-      "fuente": "Nate Herk | AI Automation",
-      "categoria": "youtube",
-      "fecha": "2026-12-09T00:28:30+00:00",
-      "extracto": "FREE scrollcraft design skill: ...",
-      "vistas": 193865,
-      "miniatura": "https://i.ytimg.com/vi/7DuqiSJj5kA/hqdefault.jpg"
-    },
-    {
-      "titulo": "I Created a Game with Claude Code 5.2! 🤯 AI Game Development Is Next Level! 🚀 #gaming #ai",
-      "link": "https://www.youtube.com/watch?v=ay5_8pNWRBI",
-      "fuente": "MrSauron",
-      "categoria": "youtube",
-      "fecha": "2026-12-07T05:36:39+00:00",
-      "extracto": "What happens when AI meets game development? In this video, I use Claude Code 5.2 to build an exciting playable game ...",
-      "vistas": 125617,
-      "miniatura": "https://i.ytimg.com/vi/ay5_8pNWRBI/hqdefault.jpg"
-    },
-    {
-      "titulo": "Nvidia just killed Claude Code and Codex",
-      "link": "https://www.youtube.com/watch?v=kG6bSrnGEDo",
-      "fuente": "PedramAI",
-      "categoria": "youtube",
-      "fecha": "2026-12-05T03:41:46+00:00",
-      "extracto": "Nvidia just killed Claude Code and Codex. It launched Nemotron 4, a 100% open source and free AI tool. You get a giant context ...",
-      "vistas": 188749,
-      "miniatura": "https://i.ytimg.com/vi/kG6bSrnGEDo/hqdefault.jpg"
-    },
-    {
-      "titulo": "xQc builds a GTA/Rob Run inspired City with ULTRA Claude code #xqc #roblox #claude #gamedevelopment",
-      "link": "https://www.youtube.com/watch?v=ELXlVrC_axo",
-      "fuente": "CLIPPSTA",
-      "categoria": "youtube",
-      "fecha": "2026-12-09T02:45:52+00:00",
-      "extracto": "",
-      "vistas": 119207,
-      "miniatura": "https://i.ytimg.com/vi/ELXlVrC_axo/hqdefault.jpg"
-    },
-    {
-      "titulo": "Gemini 5 Preview HUGE Leak, MiniMax M4, NEW Claude Opus Sonnet Next Checkpoint! AI NEWS",
-      "link": "https://www.youtube.com/watch?v=LZspKhOyqCM",
-      "fuente": "WorldofAI",
-      "categoria": "youtube",
-      "fecha": "2026-12-03T07:44:39+00:00",
-      "extracto": "Let Claude Code, Cursor or ChatGPT read and write on your Miro board with Miro's MCP Server → https://miro.pxf.io/m4mkgO ...",
-      "vistas": 124345,
-      "miniatura": "https://i.ytimg.com/vi/LZspKhOyqCM/hqdefault.jpg"
-    },
-    {
-      "titulo": "I ve Used CAD for 20 Years. This Claude + SolidCraft Test Blew My Mind",
-      "link": "https://www.youtube.com/watch?v=1mPNgVZgA4U",
-      "fuente": "DraftID",
-      "categoria": "youtube",
-      "fecha": "2026-12-08T05:45:16+00:00",
-      "extracto": "I gave Claude one hand-drawn sketch and it built the part in SolidCraft, the free, open source CAD program. In this Claude and ...",
-      "vistas": 87467,
-      "miniatura": "https://i.ytimg.com/vi/1mPNgVZgA4U/hqdefault.jpg"
-    },
-    {
-      "titulo": "CCDV-P Comic Quiz · 250 Practice Questions with Answers (2 h 35 min)",
-      "link": "https://www.youtube.com/watch?v=rBrekQe6e8g",
-      "fuente": "AI Systems Decoded",
-      "categoria": "youtube",
-      "fecha": "2026-12-06T07:09:01+00:00",
-      "extracto": "250 practice questions for the Claude Certified Developer – Professional (CCDV-P) exam, in one video (2 h 35 min). The quiz ...",
-      "vistas": 6031,
-      "miniatura": "https://i.ytimg.com/vi/rBrekQe6e8g/hqdefault.jpg"
-    },
-    {
-      "titulo": "Apple Watch版Claudeの使い方とレビュー。iPhoneなしで話しかけたら、手首が「秘書」になった。",
-      "link": "https://www.youtube.com/watch?v=YOLeasQUFXw",
-      "fuente": "Leo Tohyama",
-      "categoria": "youtube",
-      "fecha": "2026-12-03T22:13:29+00:00",
-      "extracto": "移動中や手がふさがっているときに、わざわざiPhoneを出さずにAIへ相談できたらと思ったことはありませんか？ Apple Watch版 ...",
-      "vistas": 199905,
-      "miniatura": "https://i.ytimg.com/vi/YOLeasQUFXw/hqdefault.jpg"
-    },
-    {
-      "titulo": "Как мы спасаемся от бана в Claude по его же правилам #shorts",
-      "link": "https://www.youtube.com/watch?v=R6Ty8XV59yE",
-      "fuente": "Нейронки Петра",
-      "categoria": "youtube",
-      "fecha": "2026-12-04T15:02:39+00:00",
-      "extracto": "Claude перебанил нам все учётки, и теперь надо крутить головой на камеру. Ещё и зарубежный документ показывать за ...",
-      "vistas": 115852,
-      "miniatura": "https://i.ytimg.com/vi/R6Ty8XV59yE/hqdefault.jpg"
-    },
-    {
-      "titulo": "I Built an Entire Marketing Campaign Using Claude + Dreamina AI!",
-      "link": "https://www.youtube.com/watch?v=cua_vk4YYBI",
-      "fuente": "Learning Screen",
-      "categoria": "youtube",
-      "fecha": "2026-12-05T10:25:49+00:00",
-      "extracto": "Try Dreamina: ...",
-      "vistas": 72929,
-      "miniatura": "https://i.ytimg.com/vi/cua_vk4YYBI/hqdefault.jpg"
-    },
-    {
-      "titulo": "One AI Tool That Can Create Almost Anything ! Getimg Ai",
-      "link": "https://www.youtube.com/watch?v=cRVBsYsScXQ",
-      "fuente": "VIRAL AI TOOLS ",
-      "categoria": "youtube",
-      "fecha": "2026-12-04T15:49:43+00:00",
-      "extracto": "Discover **getimg.ai**, an all-in-one AI platform that lets you create stunning AI images, cinematic videos, music, voiceovers, and ...",
-      "vistas": 51620,
-      "miniatura": "https://i.ytimg.com/vi/cRVBsYsScXQ/hqdefault.jpg"
-    },
-    {
-      "titulo": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-10T15:00:00+00:00",
-      "extracto": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
-      "titulo": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-10T14:00:00+00:00",
-      "extracto": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-    },
-    {
-      "titulo": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-10T12:00:00+00:00",
-      "extracto": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-    },
-    {
-      "titulo": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-12-10T08:00:00+00:00",
-      "extracto": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
-      "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
-      "fuente": "Anthropic News (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-12-10T00:00:00+00:00",
-      "extracto": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
-    },
-    {
-      "titulo": "Work has a new rhythm with Claude Duet",
-      "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-12-10T00:00:00+00:00",
-      "extracto": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next."
-    },
-    {
-      "titulo": "v2.1.345",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "fuente": "Claude Code — Releases",
-      "categoria": "releases",
-      "fecha": "2026-12-10T22:04:55+00:00",
-      "extracto": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast Added automatic model swi..."
-    },
-    {
-      "titulo": "New updates to SynthID Detector",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T17:00:00+00:00",
-      "extracto": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-    },
-    {
-      "titulo": "Playground is expanding to more countries and languages around the world.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T17:00:00+00:00",
-      "extracto": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-    },
-    {
-      "titulo": "Search Live adds new visual responses for your voice conversations.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T17:00:00+00:00",
-      "extracto": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-    },
-    {
-      "titulo": "Our work with the Farm Bureau to support U.S. farmers",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T16:00:00+00:00",
-      "extracto": "A barn in a grass field"
-    },
-    {
-      "titulo": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "fuente": "Google DeepMind",
-      "categoria": "releases",
-      "fecha": "2026-12-10T17:06:40+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "fuente": "Google DeepMind",
-      "categoria": "releases",
-      "fecha": "2026-12-10T13:59:25+00:00",
-      "extracto": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-    },
-    {
-      "titulo": "The Open Data Behind Nemotron Models",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T19:15:09+00:00",
-      "extracto": ""
-    },
     {
       "titulo": "Training the next Olmo with Google Cloud TPUs",
       "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
@@ -14457,6 +14021,406 @@
       "extracto": "Corrida na chuva em 12 termos: da malha detalhada à gota escorrendo na lente, cada um muda a cena na sua frente. Tudo feito ...",
       "vistas": 436321,
       "miniatura": "https://i.ytimg.com/vi/AmQvTX4XUzs/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "fuente": "TechCrunch AI",
+      "categoria": "news",
+      "fecha": "2027-01-01T18:00:00+00:00",
+      "extracto": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+    },
+    {
+      "titulo": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2027-01-01T16:56:47+00:00",
+      "extracto": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [ ]"
+    },
+    {
+      "titulo": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "fuente": "The Verge — AI",
+      "categoria": "news",
+      "fecha": "2027-01-01T13:00:00+00:00",
+      "extracto": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [ ]"
+    },
+    {
+      "titulo": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "fuente": "Ars Technica AI",
+      "categoria": "news",
+      "fecha": "2027-01-01T12:00:59+00:00",
+      "extracto": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
+      "titulo": "La IA empuja a las empresas a recuperar antiguos métodos de búsqueda de talento - La Vanguardia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWgxTFU5QWpqM1pHMER2ajkwczFoM3hjaWNGUGxwdUFpdjh1dzNZWUoyXzdjM2J1SVNQbjlQazRXX1p5eUxOLTRNWE9SSTRlUUNKRF8wZlAwakFDVmoyOVpHRFFnSy1xd0h2QVFZSlZ2UnBDQkpQUnkySjBVeWlndnZGTTQ2OV9KZHp4amNSOS02ZzRnVm56TWQ1aWdVcjlkWUtSWFZDTjdoUHhHOGdlbFpLWU9YN1lCd3pvajlDRWpxUdIBxwFBVV95cUxQQ1FoX0xqR0tzMlg4WkZyZC1Rb05aWHY2Nl9WSGdIR2FDaWVQLVBwQmJNQ05sbTM5Y3V1YmdNTWUwTmlNQVl3ZjBGMi1VaUMzMkROcTBOQnlGZmRiTG1JLVRPMi1WaU8xRnd1QkNmMFhRMlNnRVZRVGVYSmY5Q3U0MF9GeFB2Q1BKWWdBUXY3VENia3NIT2UxS0M2bm0zMUVQQ2d0Vk4zNDVDRG9hd3B3ZkRSNURIOXR4YnNTOGJIS0RycXVhS1Rr?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T05:00:00+00:00",
+      "extracto": "La IA empuja a las empresas a recuperar antiguos métodos de búsqueda de talento La Vanguardia"
+    },
+    {
+      "titulo": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027 - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdHcxcWxOZzBHdHVpNjYwek1mY0NfSWo4NkRhUnVRSXVkMlVrN2lNR1UxSFFZSnM2dVJkb0ppQW8zSVVISTd1b0lxNWswZUlDc3NRZG9WcmtrRDgtZm9SMjBoTlB2eHcxb2k2R1ZBQ0lBeDY2OXF5WEZOMjFMRDdUTDJnajFZblZnZU9LUFRPZ29ablpYZlUtNWtvQWw5eWZldVVlUFRNb0FRd2IxTm5zZlI5cjZZNGpHdHZqY3hJU0ZJLUp6eVVfNTY1cXJYdjBlVGVLZ1Jnd9IB6wFBVV95cUxQWGJmbHlqWC1TNy03SkxBMk1NNmNqb1RUdVZvaG93RWlZTmpBSmRaY3lQdmx4RThMMGFlbjQ0VHBXeE8zV19jWWNfbDFnMFpqa1JNOHJLWEFBOThLSmxjQ211aGN4UnRpVk94cmNHUDhhMGVYWDdtTDNEVlRhTHB6UnVwSFp0VzQtakpYdFg1V3ZMM25tS2ptelQ3cXVROGI3UlNhOWVEbGVWLTFaTldfQ1p1bm5XRWYwS1MwamVkNm4zQ2hIdlZPekdRLUVTUFlZNnY4R05fdWQtTy0tVzBwZzAzTnRLM0s2UFhN?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T04:15:00+00:00",
+      "extracto": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027 EL PAÍS"
+    },
+    {
+      "titulo": "Inteligencia Artificial en 2027 según quienes la construyen - Impacto TIC",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDNmam9LSmxCQlAtZ2xzNjhqT05fM2VOTUNNQ3ZCSDhOamFvYS1fOWJ5OXI0cU1RS0loWl9YRW9rel9QUzBNeVQtTkdDQ2xwYzE3SVpSUl90UGJHdng1ekh2VDNqamtraVowWmpBRU80NTJLOF9vVnMxOTQzMU1LUUJWWlJsS2NkVHpSM1NHOGNGVnpOdFJ0UGlfS3cxQQ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-12-31T14:12:25+00:00",
+      "extracto": "Inteligencia Artificial en 2027 según quienes la construyen Impacto TIC"
+    },
+    {
+      "titulo": "El 44% de las grandes empresas españolas prevé recortar empleos rutinarios por la inteligencia artificial - El Boletín",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHVlTnZub0tsQXgwemNNR1A1MHRhd05mYVhZUmtwU2xQU3FERW1GdzhwTk1FNm5UcldVMDlXd3p0TjlkWXpPem4zaEhIQTQwUlQ0eTRjZVBoSWFlQndNVjF2LXJHWldWd19qcVlkWWxjdkM1R2FSVHJJN0h4QVRoQjlYSVIxcmREZ20wdm9qc25jcXd1U0JyT01YTmUzQW9JWHpDXzdWd1hLWXNIZmd1QVBLLWVMREJ2c3VINm0zaWRSZV9qWWdtNVdnb9IB0AFBVV95cUxQSmVjWEQ4dzc3NG1EQnFETlZjc1E5V1lYSERxU3BuYmQ5ak0tajVGMTZ6T2k5Sjd2bXVnaHAwaE9veUo0UGhIaTNlWFU0RlFmcWhSMnRydDV4aVM0SmR3dEFldnNmWnBuaEl0Z0NDT0ZQUXRsaTdkRXBMbzdZaHdWZE1BMGE4QlJTZ0MwYkI5bFV0YkxRT1hCS0JDOXR0SDlHcU9PZVpseFVOZ015cW82ZEI3Rk9IZVBXN0VrT2ZiRlB3UDFuSWxxU05Nczl1OHlr?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T16:45:45+00:00",
+      "extracto": "El 44% de las grandes empresas españolas prevé recortar empleos rutinarios por la inteligencia artificial El Boletín"
+    },
+    {
+      "titulo": "PAN pide revisar políticas industriales ante incorporación de inteligencia artificial - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR3F2c3dYYVN3bUUxZXlYUlFkYjBkOEhhVzQzRnlkejF6Y3NOWkMzX0xoMUJnVkRwRTlwSEU2enA1UjJ5Ym45RjVLYm5wejlVQkxRNTRlU1RDVUZxbjZwaWRxU0NyXzdURDZiRlhycnphckRWU3Z2SnZyRGM4MFFZOS1tOGpDLWV0OERSbVpOUHNGZDlRN211MkdEeE9xTzh6S0EtUVNTSS01V2FlaWpDeE1RT2tkNVJvaWpla3U5Wm1MNF9kQW1v0gHiAUFVX3lxTE9yYy1hZzlYV0tabUhHRUxkNG5mZm1MaFlMSjZJeGxyRDNrUjhjR3o1NjJjM1FOanF0c09GdDc3SXlScVdfUW5xMzgtUVJxZE9uNGpFYWJFTkNZUi1uZ0RzQXZvc0JyYzRWdUJ5R1BHbFd5YTBkRnB1SjQ3UFlfWFpYSEVWX3NhdFBaUE41UHQza2k5QV9US0ctYnI0RTIybFBwQ2dEVVFpd2RxeHlBbmlCZXZhRVhxdFJiTU9KSlQtTWxzRzZGa052WFg4NjlrMFBiZUZxOUo1U3JkOG56R0xYd0E?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T04:00:00+00:00",
+      "extracto": "PAN pide revisar políticas industriales ante incorporación de inteligencia artificial Infobae"
+    },
+    {
+      "titulo": "Nueva York exige a las empresas de inteligencia artificial informar incidentes graves en 72 horas - Cadena 3 Argentina",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMjVtVG9zV0hSZFZKVmdXek8wdldSeHNHMmM4djNjQlNSS3lqczYwa0VYdnNpdC1acWZmeVYwWXlZWm4waTIwbERzam03MldjY1NfN21uTy1sY1V1cWgwQzZjTGVaMmVhYjYwVW5OSmQ4V2ZGNUtCYkxtb2sxV1RyODRMZHZIandiNDBZSGdHM3BaaVlSaWVpV2VTdVduYWNDMjBlSXlWbHhhMUFRTVpEVlNSX1hXOHRpWUZ0MVJlNXB1eUlsWDB6Y3pCdzlrUlF6M05veTBBZ25ZeFpkN2NOTdIB5gFBVV95cUxOaHRPRk4ybWt3MGVadTRleVpkT0pRMUpNbGplamc5UGVPZmVnRk02VDJmYTdQN0stNDl4dXFrNzdKX3NQdjB0SmNIMjJBRlo1QTlzUG4xMFlMT0dNeS0wSE1FZ1hYa1hHT0dBWUEwTjNaUnV2Qmp2OXBfa0RCVG53QURGUVNQRVpJVTBBU29FcS1XUjN6cU45aHBtbFJmVkdyV294YmRzajFNd0RKZEVYR1NtZEVNUzh5ZXRScEhVN1E3NUxWQjN2NWp6YTU3Y3lsTFo5V0xuVDZWd1hOWWxXNkxFSWpKdw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T14:43:15+00:00",
+      "extracto": "Nueva York exige a las empresas de inteligencia artificial informar incidentes graves en 72 horas Cadena 3 Argentina"
+    },
+    {
+      "titulo": "CES 2027 abre el calendario del 2027: conoce la agenda de las grandes empresas tecnológicas - El Comercio Perú",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNbTFhYWJQaFhEOVFBNmx4M1dBa3htaTdVakttcmZ3NWdzUEo3QXBZMDZHcG05N3B0QTk1ZkVEZFpSOVJRS1BTX1Fac0tQMWtjWHE3ZGxwNGNfdnRKZVMzaDhYMlhTcW85a0Ntb0x2eHNXYWhTTG5yRjhQV1dQbGVKYmlqenRJNkdabHJxNXY5WVZSNVZXQURZNEtfN2pTQWViMjFYb3duQ1NPY3g5ZDFxTG5SUjRqTTVTS1VuMTVqRUJqSFdHenRWN0N2b0RCTFpHY1E2X3JhRWdaQ2xoVFBjOGtUejB1dnUwTmNjOE9VSmd0bzFYUjgzX25VQ0tRaUxRa3FndXBkb2ZLMzlYR25iTFpUY1dLZ19Xclg2UTBkM0N0MEE4OHVDWGl30gG-AkFVX3lxTE1qVm9YZHpwSUVJcHdDd3AxR0t3VDFxOFlMMndicEhWa1BuTzU2cGRHeEt6U1NqM1BxU291cy1nb1VnSmJxU3hPUklNQzhiWVJvN2ZqT3BIQlVZZ3lYcnZQei0yWUZNUDVvaTZIM1J5Q1ZEYU0xdHJPNHZzZFhZVWV6eEdiTTYyUUtCcXBrRDFVVGJ5MS1pdGpOMGhWeDB4R1FKSVNDVVFLUlVpTVp6cndMbkVkWG1SRkVrQnpfcVFNNm85WElaUW12Mm41QmlnbXZoTFlmMnluSzhDNWVQZ1NuZjNaSTdidmE1MF9rZ1BWM042SEFpY2E4N2pFRkw2dXptTl9aejUxXzBnYkRTdEpRV0pjNnR0SEtRR3Y2SXdMN2txanFjQ2FGTm1oNEY3aHJfY2NXRU1Ncy1jNU9HUQ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T13:00:00+00:00",
+      "extracto": "CES 2027 abre el calendario del 2027: conoce la agenda de las grandes empresas tecnológicas El Comercio Perú"
+    },
+    {
+      "titulo": "Inteligencia artificial puso en jaque a su empresa pero logró multiplicar sus ingresos - iProfesional",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS3ZjaWpOeE43ZmdyOEl0V1dRdWJiWmRGY05iS3AzQ2loUVVRV2xTZ1JqSmRxQ0xPSzcwNzNnMUNIWUV3OEFNWEw1NjRvblUyNWlXcE1SOVVqb0l1WEg3c1dYWWZWbl9OR1JtdElkMjZxQnZZOUd6REVCY0RPNGM3RDlFaDhVbU1MYkk1Y1Z3YkFSOEUwVjNkLWhyMkhSVDlfcXZ6MjIxNmRSdUpkVHpncEtrZnNETFotN2o5Y1B2UkRkQ3lkRk1VVGtTQdIB0AFBVV95cUxNMkV1SVg2UTNlZXZheHNzb2F0S21RY0tBejRjdWo5QWZpLUhBdDFzRjF5R0RidHpvbFZRekFJNm54RlBoaG9TcUQ1bDNISU9VUF9tOHdNVkJjRnROWUh6M1RJV2N0T1FXWDJZanRsV3YxajFEQU91ZlhJRTNHMW4wT1AtN2VRcDh4LVBCb0RjMWFYRmw2N1FSSVhhbnBIMUl4OVByektKbkVNcW5IMlRXVkpEZUw0WUdTN09QZ0xYdWJFaWNCQTlEUUcwVllXOVli?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2027-01-01T11:50:00+00:00",
+      "extracto": "Inteligencia artificial puso en jaque a su empresa pero logró multiplicar sus ingresos iProfesional"
+    },
+    {
+      "titulo": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027 - Colorado Newsline",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T11:07:45+00:00",
+      "extracto": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027 Colorado Newsline"
+    },
+    {
+      "titulo": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence - EL PAÍS English",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T11:17:26+00:00",
+      "extracto": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence EL PAÍS English"
+    },
+    {
+      "titulo": "Top Democrat Jeffries Calls for AI Development Pause, Report Says - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnpEbUdkXzdFTFhuYUN6TER6Y3BZaDhLN3NQWkZGRXVPeUVsWE1IQXdWZS1Hcmg2VV9QVmpTV2tDWHhCNnVYOWpmZTJPZWJneGprSnF0bHdyTmkxcFFMcnRKQVZhZ2FlRGpfNGtRSjlmYzEyTG5BWjM1V2I2YmhzaEY2QmhSOE9NZGZLZXJnQmZDWlRBSDA0aEVwTDg4NGI1YzdzaldoT0FVeEdFMVFOcg?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T17:38:20+00:00",
+      "extracto": "Top Democrat Jeffries Calls for AI Development Pause, Report Says Bloomberg"
+    },
+    {
+      "titulo": "artificial intelligence and IP Articles - Nevada Business Magazine",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GSDIyM1V2bWE0cnVSeUVNU3I5U2NkcHh3ejFjdW0xXzNBeGdUR25wNzZxVmtOS25ldjdRYzk0dEdYRHNNYTBiX3ppb0ZIWWlhQ3F6U2ZyMlZtQ24xQ0dhQjBKX2JXOWVsNXIzM2dhcw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T10:51:10+00:00",
+      "extracto": "artificial intelligence and IP Articles Nevada Business Magazine"
+    },
+    {
+      "titulo": "Cambodian scam compound exposes AI's role in human trafficking - The Business Journal",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalN0ZWFmck5rQ05hODYxaG9TQVRtUkpIR25qZ0xBMkZFREQ0T0VjMUpXUDhLWHMtbGhUazlUUXp3UV81WkYwUDBSVGVYcFNyLUNQR19sTVpOUXRnaWRlc3BpcnJqbW5xWXVFQVhXc1hCZmRBZlVlcERlQnhuczd3aERycnc5dw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2026-12-31T22:31:06+00:00",
+      "extracto": "Cambodian scam compound exposes AI's role in human trafficking The Business Journal"
+    },
+    {
+      "titulo": "AI's $1.4 trillion spending race, Anthropic's Wall Street debut, Google's chip ambitions and growing cybe - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxNTDBISnk2azg3TERpNmRGc0k2U204d2o5elJpNWVRblJlSWxTUGlTdVBDbE5nN2pIQzgyaFliVnQzWm5pdWk3dXo5NThrcU0xbklqYlpEb2s2RnptclFmX01LcVY4S0o1UWpZSmx3N1JFUEppSWxFV1hkb0QwTzJIbnQtWG8xMHBHbmFQVzY5WDF2VUpSdkVVWFNkTG5Pa1ZEa2w0QnRacVhEVzRhWm5rWXRCWlZMUmlGN29BYUpReXloeHgyZzlsMWthR3dsM0pnMThLLU5RWmhDNmNHejByX0c4c2o4MnoxOWp4d1BYaVVwRWNmbXhyT3dZRnc4TEZjWUhUNEJGWFk4RmQyYXlpcG1NY3BmSk5XTFRIQnpnMHBtTGVHY2hteTluZWFxN2hucG5ENFBhMkoxeGdVYUxtbnBXd2F4cVM5T29UbXdDeFlhR0dvSzlrQWVyZ1FnN0V6clJFNGtiNk5ablQ3Rk1LX1Nsc0o5QV9MUE1oVWVRbVAtZDJDcnNGRVFNSFlBZkhWUHZvQWZGbFdaNjVkVHJYajVER0dMUTVmUXpDazVLZkdCeThUS2F6ZU1DclNFZi1ONTAtYnhqY1RKemtRai1XMjdseXJ2bFVBcFhCb3RjZ0daNFFUVFBoSGpPeHNVdFZPUmFKR1BEMUhaQjdySTNEdS1nanZSY3ZXNU1FTlpwWFY0TGt2ZzRyadIBngRBVV95cUxOX0JlVjZJYkI3WlVRcmIyb2FhQ1RjemRmYWZ5OUJHV1Y1WGFaMlhnaWVDcnNZZzY4SHdYMmkzdlNPU1pibTFydHJYT0ZnOTh2Y2FsaXRTeWtnckVRTFE5R3pkTGd6akthQ2RaWUxLZDYwTmVDRE5oa09TNWNZdF9wM2Q5NEMxNGU0b1ZJX1YtUkxBWWpadFFSVzFMcDJ5X0M5dHFPYjdSRDlheU1qTHV6ZEczNzBQNUR0VU5RNjNzeDh4Y1c1ZlJZYzY2M0tTT1paMGNmRXd5ZUxmUUZmNVJMcXZnOTN3aXJ0SmZNRmZfTXBac2hvVi1POXkwTWRzQ21DRG16NnhNeVY3akRfUFo3TGZJTW50NDktLV9ZbUVlU0wyTVNSbzg2WUwtSVItYzJZbm5iVjREVXQtaEhqVnh2RXY2RUc4Y1ZtWDZsX2pGbUR5VUVWSHpCb256OHBOdFplWEpRTzlLVmpEc09JWjZnRXZsUmNKVXQ3ZFk5SldJU2VQTUdwYl9feFRXbEJFRVRIWUhsOVdHMi1LcU9VSEFDU3dyRFg4OVhjak1MTDBNUWgzVnljV2VzR0lQN0ZyUUllY3AxMk5UYW0yQVZDR042U1hkdUdWU1VlODk3c3hPVGNnVEhJM1d4ajBqYXA3VlQ4S0t6RWY1Ynk2Q2VtSGFHS2VFVUREU1ltWmZMMV8yS2JCWEJtTFV6QzA0M2FIdw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T06:32:00+00:00",
+      "extracto": "AI's $1.4 trillion spending race, Anthropic's Wall Street debut, Google's chip ambitions and growing cybe The Times of India"
+    },
+    {
+      "titulo": "China proposes strict AI controls to curb 'extreme risks' in draft law - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVFN2TUVoQ0dQM3MyUWgtZHRrVUREcE1Bc1lRNDQwSWVYdTVRZ0ZMQkNlc1RERjB3bm1ILUF2cGNhWG5Zb2EydmxLY1B5MGhwQ0l5TnYxNUJrdzZ3Q2syQXcwMmxEemFrM2xHZkQtUk9lTmdwU2pOem5xYmFodVhTWGZEMWstTmxNQk4tbzZnWGc1T3Fid29UNGl3cFl3TkhyNjY4dGJDcVVYWHJmbGR6UUF6QzJOVHdvUWpiQmF3V2VuYm9sMV8tSGFwTm5TU2hocVpIaDZOT0FKSDYxNEFfUWlqSlJ3d1pSTDJaOWlB0gHzAUFVX3lxTE1RN05BeE1mRjNaNXZHVmxXXzdxOUMtTUxYajA0ZXNnZjY0b2JDeF9FRzV3bFlWdmkwYWh5SmdxZDhrb0I5N2t3ZG53RXc4cG5vaUhoOU8xdndqX2lGN081MlNjWHYxdzRGSmhUcHhWTmlsUVo0eUw5eElWNU9TbTBzZlVJWUY2Tms3bmtvdzlaNHZfS3BXeXNLWmh4dUEtcFJfSXBMNWYtbjRnNmdXMFhnV0lpYXhXd3pNUzk2c0tkSnR4SUtHMVpUQXFXaU9QRzJMNjlHemV1WDRjUlNlS0NUaEdyWGZmM0s2Y0hEUkRpdzJNbw?oc=5",
+      "fuente": "GN — AI & business news (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T17:30:52+00:00",
+      "extracto": "China proposes strict AI controls to curb 'extreme risks' in draft law Business Standard"
+    },
+    {
+      "titulo": "Nigel Stevens - Founder and CEO, Organic Growth Marketing - yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8weW5RR1E1N3E2Wk5mSlFPSTVXVVhzbG9xbFRKdkwtNVVwb01QbnN0N0RTYWNzTXhJTnNONXRhNHFkUHRZOE42SA?oc=5",
+      "fuente": "GN — AI growth marketing (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T17:01:34+00:00",
+      "extracto": "Nigel Stevens - Founder and CEO, Organic Growth Marketing yespress.io"
+    },
+    {
+      "titulo": "TripleDart - yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlT3VhTVN4Um9qUFlSOVZkRXZWOTFxMHdlZVlZcEN6LVp5LWpHbVZvMWN4MV9MVTJaTXFOdnFyUmZHTVRk?oc=5",
+      "fuente": "GN — AI growth marketing (EN)",
+      "categoria": "business",
+      "fecha": "2027-01-01T05:48:11+00:00",
+      "extracto": "TripleDart yespress.io"
+    },
+    {
+      "titulo": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+      "link": "https://www.seroundtable.com/video-01-01-2027-42882.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T13:01:00+00:00",
+      "extracto": "In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting..."
+    },
+    {
+      "titulo": "Google's John Mueller Working On New Year's Day 2027, Again",
+      "link": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
+      "fuente": "Search Engine Roundtable",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T11:35:00+00:00",
+      "extracto": "John Mueller, the Google Search Relations team lead, is once again responding to SEOs and webmasters on New Year's. He does this pretty much every year, like he also does on Christmas, to see if any of the industry needs help during the holidays."
+    },
+    {
+      "titulo": "10 Big Things in Local 2026",
+      "link": "https://www.nearmedia.co/10-big-things-in-local-2026/",
+      "fuente": "Near Media (Local search)",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T03:15:58+00:00",
+      "extracto": "2026 was a crazy year; there's no indication anything is slowing down."
+    },
+    {
+      "titulo": "Xiaomi-Robotics-2",
+      "link": "https://www.producthunt.com/products/xiaomi",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T20:38:58+00:00",
+      "extracto": "One AI model for 200+ real-world robot tasks Discussion | Link"
+    },
+    {
+      "titulo": "Blober.io",
+      "link": "https://www.producthunt.com/products/blober-io",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-30T21:22:33+00:00",
+      "extracto": "Move files between 25+ clouds, iCloud and Proton included Discussion | Link"
+    },
+    {
+      "titulo": "StarVessel",
+      "link": "https://www.producthunt.com/products/starvessel",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T14:08:46+00:00",
+      "extracto": "A coding agent that shows what went into each model request Discussion | Link"
+    },
+    {
+      "titulo": "Lucebox",
+      "link": "https://www.producthunt.com/products/lucebox",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T16:40:55+00:00",
+      "extracto": "Run your coding agents on a box under your desk Discussion | Link"
+    },
+    {
+      "titulo": "Skope",
+      "link": "https://www.producthunt.com/products/skope-4",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T08:56:40+00:00",
+      "extracto": "Give your AI agent taste in design Discussion | Link"
+    },
+    {
+      "titulo": "Audial Audio to MIDI",
+      "link": "https://www.producthunt.com/products/audialmusic-ai",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T15:37:45+00:00",
+      "extracto": "Turn any stem into MIDI. 94% of drum notes right. Discussion | Link"
+    },
+    {
+      "titulo": "DoTell",
+      "link": "https://www.producthunt.com/products/dotell",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T23:26:03+00:00",
+      "extracto": "An endless canvas where AI maps out your ideas Discussion | Link"
+    },
+    {
+      "titulo": "Autumn",
+      "link": "https://www.producthunt.com/products/autumn-5",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T13:03:30+00:00",
+      "extracto": "Open-source Skydive alternative: control Windows by voice Discussion | Link"
+    },
+    {
+      "titulo": "VM Bridge",
+      "link": "https://www.producthunt.com/products/vm-bridge",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T22:59:05+00:00",
+      "extracto": "Run Google Antigravity on cloud VMs that sleep when idle Discussion | Link"
+    },
+    {
+      "titulo": "Hum",
+      "link": "https://www.producthunt.com/products/hum-9",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T22:43:33+00:00",
+      "extracto": "Let your agents talk to each other Discussion | Link"
+    },
+    {
+      "titulo": "Spotyum",
+      "link": "https://www.producthunt.com/products/spotyum",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T19:05:48+00:00",
+      "extracto": "See food in a video? Get its name, then order or cook it Discussion | Link"
+    },
+    {
+      "titulo": "Kelvin",
+      "link": "https://www.producthunt.com/products/kelvin-2",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T06:34:19+00:00",
+      "extracto": "Design circuit boards by hand or by prompt Discussion | Link"
+    },
+    {
+      "titulo": "Graphify",
+      "link": "https://www.producthunt.com/products/graphify-4",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T16:40:49+00:00",
+      "extracto": "Shared context for your team and AI coding agents Discussion | Link"
+    },
+    {
+      "titulo": "Grumbo",
+      "link": "https://www.producthunt.com/products/grumbo",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T17:44:21+00:00",
+      "extracto": "A goblin that forces you back to work when your agent’s done Discussion | Link"
+    },
+    {
+      "titulo": "mindmirror",
+      "link": "https://www.producthunt.com/products/mindmirror-4",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T18:49:02+00:00",
+      "extracto": "A Mac notes app where your agent answers in the note Discussion | Link"
+    },
+    {
+      "titulo": "Omi TeamUp",
+      "link": "https://www.producthunt.com/products/omi-teamup",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T14:42:42+00:00",
+      "extracto": "AI teammates with their own computer Discussion | Link"
+    },
+    {
+      "titulo": "DevRevenue",
+      "link": "https://www.producthunt.com/products/devrevenue",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T03:19:51+00:00",
+      "extracto": "Monetize your Chrome extensions, no backend needed Discussion | Link"
+    },
+    {
+      "titulo": "meadow",
+      "link": "https://www.producthunt.com/products/meadow-4",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T10:40:09+00:00",
+      "extracto": "a computer in a link to build small apps & share them Discussion | Link"
+    },
+    {
+      "titulo": "ZipTwig",
+      "link": "https://www.producthunt.com/products/ziptwig",
+      "fuente": "Product Hunt",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T23:31:28+00:00",
+      "extracto": "Self-hosted short links on your own domain Discussion | Link"
+    },
+    {
+      "titulo": "RD Digital Agency Publishes 6 Checks To Protect Branches From Google Business Profile Suspensions - MenaFN",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc09xXzI2TFFnRkdNQ2xhQU1FV3ZVVjRlZEhZVTA2aWpyek50eWtJYlhVSFlpMk1wOWJaWGZxQnVwQmN2dVBDVy11OVJBaGJIOUFJcTR3QkszMjRHQ2ZJaGY5djFpVjdhT0RfMGYwWU1reU82Q05WcGJZTEx6eGhpa01HUmo0bkpuYWgxdGpQNjdpUHY4MmJ2SkFjWkhqTnNDcVNyWWVOMm9uanRnNzhHZ1BPU2J4Z21zNTJCRF83NUxLcTdtdGc?oc=5",
+      "fuente": "GN — Google Business Profile",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T10:15:27+00:00",
+      "extracto": "RD Digital Agency Publishes 6 Checks To Protect Branches From Google Business Profile Suspensions MenaFN"
+    },
+    {
+      "titulo": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckpmbDlBaS1MYUJMTVUzNlFPanZBS2lCbnRZNnRncGE1NGRHZjFGTVR3VFZtLUozWEZHSlpKRWtXTTQyUGQxeE9HSGlyalR1SnBVRThfX1F6ci04MmRLakRYejNSRHVabW1CZ3h6M1ZfTEdjbk5BeXBvdVRIMEg2TGw1VEZ4OW5GVXk3RklUMHdxbVNkYjB6TmZGdF9SYjZoT2dJMkhZSDNnRlFtd2IxR21RS09mSzg?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T10:34:00+00:00",
+      "extracto": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Nasdaq"
+    },
+    {
+      "titulo": "The Voice AI Agency Stack in 2027: AI Voice Agent Platform, Client Portal and Billing - TechBullion",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHJsaUcyNVV1OVRJRUJJekd4QlN6d2xENUNnSVpTXzRnb0xJMTY4OEs3Unh2bTFQQ0k5U1oyMjdlc04wa0VNanh6U2tOTzYtZzM4ZTFWdDl1dmd3WEZkQ2xGck1ONG9IdGhXR1U5YVV3Vkd2WXVKYy1Sb1FlVmtHLU0weXh0eFBpNDJHS0VybUxLaVhvdE02TEZHY2hJaS1ZU203Z0FNLTVGUnlX?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T11:33:16+00:00",
+      "extracto": "The Voice AI Agency Stack in 2027: AI Voice Agent Platform, Client Portal and Billing TechBullion"
+    },
+    {
+      "titulo": "Peach AI Voice Agent Books 20 of 22 Contractor Calls, Exposing Handoff and Voice Security Gaps + Video - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwMG9nek51RDdpSUZQQ1RxZFZZMEpsV0tNbGdmRkY4SHVzTHFEWUR1TjdvczlUNzhIdWtZ?oc=5",
+      "fuente": "GN — Voice AI agents",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T01:54:51+00:00",
+      "extracto": "Peach AI Voice Agent Books 20 of 22 Contractor Calls, Exposing Handoff and Voice Security Gaps + Video Howl.Link"
+    },
+    {
+      "titulo": "Best AEO Agencies 2027: Prompt Insider Names the Top 10 Answer Engine Optimization Agencies - EIN News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSU94SU9WSngzVnNwVnJRc2ZyTVB3VnVUU1ZIbjB3ZS1adzBNUlZ5WWdyaE5iMUNXU0FydkxCVWlKTGQwQXV1enJkRnJrc3Izc3k3YXl4UmtzM1ByRFBHMmdLcTBVWjUxejFDYjJPNXdHQ0ZjeU41bUxwd1dOV1hZUkMtZXhNbDRCNnUzZnlNanpNY2N1ZVNTdGJ6Yi1PV2NaNHVpV2U1UjNRR05UY2M0ZTlvYy00dVhqUm9UclN1QUdIaFpSX2RSUVB5c0E?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T16:00:00+00:00",
+      "extracto": "Best AEO Agencies 2027: Prompt Insider Names the Top 10 Answer Engine Optimization Agencies EIN News"
+    },
+    {
+      "titulo": "Design the Planet Launches AI Search Visibility Services for Regional Businesses - Canton Daily Ledger",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZC1Hal92NVlXUGVXMUtrcndSS19PN2hqUjRuRGZRbUJWNXR0ZDhiYXdjbVFLUFkzVHlBM0hFR1JDSzN0eGw3T040YWo5cFFXLW11ZUluSG1EU2V0bmxvRUZFdVBQczZvV1IwM0EyYTVSOUxlYmZIMnhvOVFvYUJYOXFFblhPQWQzQ09tMDZ0OWQ5RnVqdFRpSlU1V0pOZTM1QndLRVBTbHU3ODBIdkJLODQ5UjZ6eHI0eDNvY0s3b3JPUzE0UlRRZnVpRkMweFpFNF9kbkp2RVd5dw?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2026-12-31T03:02:03+00:00",
+      "extracto": "Design the Planet Launches AI Search Visibility Services for Regional Businesses Canton Daily Ledger"
+    },
+    {
+      "titulo": "Best AEO Tools 2027: Prompt Insider Announces Top 5 Answer Engine Optimization Platforms - EIN Presswire",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSW8zeGg0OWdaaTVtbTJ3TXBNRDVZYXBBWlB6Qy14cXFrY3dFQ1E5T3VRTHViNy1CSWdwb3JCd0VyV3RSbGlhV2lKZms3ODZ5RDFDWlVhVUxjeDhCaG5yTUZVTzlnVTg4Y1hwV3NvdzZtbjBQbk5hQXo2WXFEMXhuTVQwMDZ1RVRkQW5jcmVDTVhmUXFzaDI4MzdHVE5ScXVSRW9DZGZuM3JEU1pTZ1dlLVVTamU2OTg0UUsyZTJaa0FxZXlYbjlQN1JLUzNMY2s?oc=5",
+      "fuente": "GN — AEO / GEO / AI search",
+      "categoria": "dxw",
+      "fecha": "2027-01-01T20:00:00+00:00",
+      "extracto": "Best AEO Tools 2027: Prompt Insider Announces Top 5 Answer Engine Optimization Platforms EIN Presswire"
     }
   ]
 }
