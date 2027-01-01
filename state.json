@@ -1,8 +1,5 @@
 {
   "vistos": [
-    "ad72b5bbe3d5bb49",
-    "b76aa8f48b7e5502",
-    "22dd475d8b43f784",
     "9285b69be50ccb89",
     "107d33d4809a50e8",
     "45f3769b223d074b",
@@ -1999,33 +1996,12 @@
     "19ce988c329bb297",
     "a1c230fad7d0dedd",
     "046d2844f37fc14e",
-    "16092bb8c8b2ffce"
+    "16092bb8c8b2ffce",
+    "6f79fbbc25ec3958",
+    "e48e4397a06d381e",
+    "86b5a46b355b8f7b"
   ],
   "archivo": [
-    {
-      "titulo": "Training the next Olmo with Google Cloud TPUs",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T15:05:52+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T09:18:08+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Phonon TTS now speaks 15 languages",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-12-10T00:00:00+00:00",
-      "extracto": ""
-    },
     {
       "titulo": "Accelerating Color’s beta development with open models",
       "link": "https://huggingface.co/blog/color-speech",
@@ -14421,6 +14397,36 @@
       "categoria": "dxw",
       "fecha": "2027-01-01T20:00:00+00:00",
       "extracto": "Best AEO Tools 2027: Prompt Insider Announces Top 5 Answer Engine Optimization Platforms EIN Presswire"
+    },
+    {
+      "titulo": "This Motorbike Race Isn t Real. It s All Code 🏍️",
+      "link": "https://www.youtube.com/watch?v=wSpDMxgOVSQ",
+      "fuente": "Wunjo AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T21:20:56+00:00",
+      "extracto": "I asked AI for a realistic motorbike race and got bricks on a grey road. Ten words turned it into this, one layer at a time, with Claude ...",
+      "vistas": 358881,
+      "miniatura": "https://i.ytimg.com/vi/wSpDMxgOVSQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Create AI Videos for Free With Wan 2.2 + Claude | ComfyUI MCP Integration",
+      "link": "https://www.youtube.com/watch?v=HF3DRjMsXZI",
+      "fuente": "Zeeshan AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T13:00:28+00:00",
+      "extracto": "What if you could generate AI videos locally on your own computer without paying for monthly subscriptions or generation credits?",
+      "vistas": 3035,
+      "miniatura": "https://i.ytimg.com/vi/HF3DRjMsXZI/hqdefault.jpg"
+    },
+    {
+      "titulo": "One dart through Monaco 1962: Claude Opus 4.5 vs Opus 5.6",
+      "link": "https://www.youtube.com/watch?v=LwOgMqbpcSg",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T15:51:00+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Happy Wan on @higgsfield.ai ...",
+      "vistas": 513971,
+      "miniatura": "https://i.ytimg.com/vi/LwOgMqbpcSg/hqdefault.jpg"
     }
   ]
 }
